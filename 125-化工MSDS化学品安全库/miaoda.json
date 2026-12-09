@@ -1,0 +1,10 @@
+{
+  "build": {
+    "builder": "RAILPACK"
+  },
+  "deploy": {
+    "startCommand": "node server.js",
+    "healthcheckPath": "/healthz",
+    "healthcheckTimeout": 600
+  }
+}
