@@ -2,7 +2,7 @@
 // Generated from PRD #28 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 28, "name": "教师代课与调课审批系统", "domain": "02", "pain": "跨班级课表冲突检查、代课课时费自动统计", "base": "NocoBase + 日历组件", "arch": "admin", "features": ["跨班级课表冲突检查", "代课课时费自动统计"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 28, "name": "教师代课与调课审批系统", "domain": "02", "pain": "跨班级课表冲突检查、代课课时费自动统计", "base": "Camunda", "arch": "admin", "features": ["跨班级课表冲突检查", "代课课时费自动统计"], "oss": [["Camunda", "https://github.com/camunda/camunda-bpm-platform"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

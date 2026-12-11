@@ -2,7 +2,7 @@
 // Generated from PRD #123 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 123, "name": "职业卫生与员工体检档案", "domain": "05", "pain": "接害岗位清单、定期职业病体检提醒与复查", "base": "RuoYi", "arch": "admin", "features": ["接害岗位清单", "定期职业病体检提醒与复查"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 123, "name": "职业卫生与员工体检档案", "domain": "05", "pain": "接害岗位清单、定期职业病体检提醒与复查", "base": "Omeka", "arch": "portal", "features": ["接害岗位清单", "定期职业病体检提醒与复查"], "oss": [["Omeka", "https://github.com/omeka/Omeka"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

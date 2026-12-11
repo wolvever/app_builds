@@ -2,7 +2,7 @@
 // Generated from PRD #74 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 74, "name": "宠物医院寄养与美容排班", "domain": "03", "pain": "笼位占用视图、喂食/遛狗打卡、主子照片推送", "base": "Next.js + Supabase", "arch": "booking", "features": ["笼位占用视图", "喂食/遛狗打卡", "主子照片推送"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 74, "name": "宠物医院寄养与美容排班", "domain": "03", "pain": "笼位占用视图、喂食/遛狗打卡、主子照片推送", "base": "Novu", "arch": "booking", "features": ["笼位占用视图", "喂食/遛狗打卡", "主子照片推送"], "oss": [["Novu", "https://github.com/novuhq/novu"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #237 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 237, "name": "产业园区企业入驻与退租审批", "domain": "10", "pain": "工商注册地址挂靠、装修/消防/物业多部门联审", "base": "Flowable + RuoYi", "arch": "admin", "features": ["工商注册地址挂靠", "装修/消防/物业多部门联审"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"], ["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 237, "name": "产业园区企业入驻与退租审批", "domain": "10", "pain": "工商注册地址挂靠、装修/消防/物业多部门联审", "base": "Flowable", "arch": "admin", "features": ["工商注册地址挂靠", "装修/消防/物业多部门联审"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

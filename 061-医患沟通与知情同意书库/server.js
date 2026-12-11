@@ -2,7 +2,7 @@
 // Generated from PRD #61 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 61, "name": "医患沟通与知情同意书库", "domain": "03", "pain": "各科室专科模板、电子签名留存与归档", "base": "Documenso（开源电子签）", "arch": "admin", "features": ["各科室专科模板", "电子签名留存与归档"], "oss": [["Documenso", "https://github.com/documenso/documenso"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 61, "name": "医患沟通与知情同意书库", "domain": "03", "pain": "各科室专科模板、电子签名留存与归档", "base": "Documenso", "arch": "admin", "features": ["各科室专科模板", "电子签名留存与归档"], "oss": [["Documenso", "https://github.com/documenso/documenso"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

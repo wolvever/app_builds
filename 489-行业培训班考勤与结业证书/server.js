@@ -2,7 +2,7 @@
 // Generated from PRD #489 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 489, "name": "行业培训班考勤与结业证书", "domain": "19", "pain": "线下培训扫码打卡、结业考试与电子证书防伪查询", "base": "Next.js + 证书模板", "arch": "form", "features": ["线下培训扫码打卡", "结业考试与电子证书防伪查询"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 489, "name": "行业培训班考勤与结业证书", "domain": "19", "pain": "线下培训扫码打卡、结业考试与电子证书防伪查询", "base": "Chamilo", "arch": "form", "features": ["线下培训扫码打卡", "结业考试与电子证书防伪查询"], "oss": [["Chamilo", "https://github.com/chamilo/chamilo-lms"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

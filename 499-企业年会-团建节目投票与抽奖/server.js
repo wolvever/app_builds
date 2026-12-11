@@ -2,7 +2,7 @@
 // Generated from PRD #499 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 499, "name": "企业年会/团建节目投票与抽奖", "domain": "20", "pain": "现场大屏弹幕、实时投票、防作弊抽奖", "base": "Next.js + WebSocket", "arch": "dashboard", "features": ["现场大屏弹幕", "实时投票", "防作弊抽奖"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 499, "name": "企业年会/团建节目投票与抽奖", "domain": "20", "pain": "现场大屏弹幕、实时投票、防作弊抽奖", "base": "GoView", "arch": "dashboard", "features": ["现场大屏弹幕", "实时投票", "防作弊抽奖"], "oss": [["GoView", "https://github.com/dromara/go-view"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

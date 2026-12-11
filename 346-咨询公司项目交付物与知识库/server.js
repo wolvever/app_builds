@@ -2,7 +2,7 @@
 // Generated from PRD #346 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 346, "name": "咨询公司项目交付物与知识库", "domain": "14", "pain": "脱敏行业报告归档、按标签检索复用框架", "base": "Wiki.js / Outline", "arch": "knowledge", "features": ["脱敏行业报告归档", "按标签检索复用框架"], "oss": [["Wiki.js", "https://github.com/requarks/wiki"], ["Outline", "https://github.com/outline/outline"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 346, "name": "咨询公司项目交付物与知识库", "domain": "14", "pain": "脱敏行业报告归档、按标签检索复用框架", "base": "BookStack", "arch": "knowledge", "features": ["脱敏行业报告归档", "按标签检索复用框架"], "oss": [["BookStack", "https://github.com/BookStackApp/BookStack"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

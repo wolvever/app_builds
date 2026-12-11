@@ -2,7 +2,7 @@
 // Generated from PRD #246 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 246, "name": "事业单位固定资产盘点系统", "domain": "10", "pain": "扫码盘点、部门调拨、报废审批与财政报表", "base": "Snipe-IT 改造 / RuoYi", "arch": "admin", "features": ["扫码盘点", "部门调拨", "报废审批与财政报表"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"], ["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 246, "name": "事业单位固定资产盘点系统", "domain": "10", "pain": "扫码盘点、部门调拨、报废审批与财政报表", "base": "Ralph", "arch": "admin", "features": ["扫码盘点", "部门调拨", "报废审批与财政报表"], "oss": [["Ralph", "https://github.com/allegro/ralph"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

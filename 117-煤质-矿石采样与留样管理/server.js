@@ -2,7 +2,7 @@
 // Generated from PRD #117 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 117, "name": "煤质/矿石采样与留样管理", "domain": "05", "pain": "样品编码盲样化、留样到期清理提醒", "base": "Directus", "arch": "admin", "features": ["样品编码盲样化", "留样到期清理提醒"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 117, "name": "煤质/矿石采样与留样管理", "domain": "05", "pain": "样品编码盲样化、留样到期清理提醒", "base": "Senaite", "arch": "admin", "features": ["样品编码盲样化", "留样到期清理提醒"], "oss": [["Senaite", "https://github.com/senaite/senaite.core"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #493 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 493, "name": "企业印章与证照外借审批台", "domain": "20", "pain": "营业执照原件/公章外带申请、归还倒计时", "base": "Flowable + NocoBase", "arch": "admin", "features": ["营业执照原件/公章外带申请", "归还倒计时"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 493, "name": "企业印章与证照外借审批台", "domain": "20", "pain": "营业执照原件/公章外带申请、归还倒计时", "base": "Flowable", "arch": "admin", "features": ["营业执照原件/公章外带申请", "归还倒计时"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

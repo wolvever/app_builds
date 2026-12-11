@@ -2,7 +2,7 @@
 // Generated from PRD #363 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 363, "name": "新能源车企门店展车调拨台", "domain": "15", "pain": "展车配置/颜色/电池健康度追踪、跨店调拨审批", "base": "NocoBase", "arch": "admin", "features": ["展车配置/颜色/电池健康度追踪", "跨店调拨审批"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 363, "name": "新能源车企门店展车调拨台", "domain": "15", "pain": "展车配置/颜色/电池健康度追踪、跨店调拨审批", "base": "OSPOS", "arch": "admin", "features": ["展车配置/颜色/电池健康度追踪", "跨店调拨审批"], "oss": [["OSPOS", "https://github.com/opensourcepos/opensourcepos"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

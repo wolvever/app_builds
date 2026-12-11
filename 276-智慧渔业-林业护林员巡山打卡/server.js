@@ -2,7 +2,7 @@
 // Generated from PRD #276 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 276, "name": "智慧渔业/林业护林员巡山打卡", "domain": "11", "pain": "离线 GPS 打卡、火情/盗伐上报", "base": "Next.js PWA 模板", "arch": "mobile", "features": ["离线 GPS 打卡", "火情/盗伐上报"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 276, "name": "智慧渔业/林业护林员巡山打卡", "domain": "11", "pain": "离线 GPS 打卡、火情/盗伐上报", "base": "Traccar", "arch": "dashboard", "features": ["离线 GPS 打卡", "火情/盗伐上报"], "oss": [["Traccar", "https://github.com/traccar/traccar"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

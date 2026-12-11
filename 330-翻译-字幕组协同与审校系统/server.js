@@ -2,7 +2,7 @@
 // Generated from PRD #330 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 330, "name": "翻译/字幕组协同与审校系统", "domain": "13", "pain": "视频轴拆分、初翻/校对状态流、按字数计费", "base": "Next.js 协同模板", "arch": "admin", "features": ["视频轴拆分", "初翻/校对状态流", "按字数计费"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 330, "name": "翻译/字幕组协同与审校系统", "domain": "13", "pain": "视频轴拆分、初翻/校对状态流、按字数计费", "base": "Teable", "arch": "admin", "features": ["视频轴拆分", "初翻/校对状态流", "按字数计费"], "oss": [["Teable", "https://github.com/teableio/teable"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

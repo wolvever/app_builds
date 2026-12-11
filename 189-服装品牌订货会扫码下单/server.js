@@ -2,7 +2,7 @@
 // Generated from PRD #189 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 189, "name": "服装品牌订货会扫码下单", "domain": "08", "pain": "代理商现场看样扫码、实时统计各款起订量", "base": "Next.js H5 + 实时大屏", "arch": "dashboard", "features": ["代理商现场看样扫码", "实时统计各款起订量"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 189, "name": "服装品牌订货会扫码下单", "domain": "08", "pain": "代理商现场看样扫码、实时统计各款起订量", "base": "nopCommerce", "arch": "admin", "features": ["代理商现场看样扫码", "实时统计各款起订量"], "oss": [["nopCommerce", "https://github.com/nopSolutions/nopCommerce"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #391 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 391, "name": "临床试验（CRA）监查访视报告", "domain": "16", "pain": "中心访视打卡、问题清单（Action Items）闭环", "base": "NocoBase + Flowable", "arch": "mobile", "features": ["中心访视打卡", "问题清单（Action Items）闭环"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 391, "name": "临床试验（CRA）监查访视报告", "domain": "16", "pain": "中心访视打卡、问题清单（Action Items）闭环", "base": "OpenClinica", "arch": "mobile", "features": ["中心访视打卡", "问题清单（Action Items）闭环"], "oss": [["OpenClinica", "https://github.com/OpenClinica/OpenClinica"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

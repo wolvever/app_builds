@@ -2,7 +2,7 @@
 // Generated from PRD #372 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 372, "name": "汽车俱乐部/车友会自驾游报名", "domain": "15", "pain": "车辆编队、手台频率分配、保险与免责协议签署", "base": "Formbricks + Documenso", "arch": "form", "features": ["车辆编队", "手台频率分配", "保险与免责协议签署"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["Documenso", "https://github.com/documenso/documenso"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 372, "name": "汽车俱乐部/车友会自驾游报名", "domain": "15", "pain": "车辆编队、手台频率分配、保险与免责协议签署", "base": "eventyay", "arch": "admin", "features": ["车辆编队", "手台频率分配", "保险与免责协议签署"], "oss": [["eventyay", "https://github.com/fossasia/eventyay"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #145 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 145, "name": "工程投标保证金与保函台账", "domain": "06", "pain": "投标项目追踪、保证金退还逾期预警", "base": "NocoBase", "arch": "admin", "features": ["投标项目追踪", "保证金退还逾期预警"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 145, "name": "工程投标保证金与保函台账", "domain": "06", "pain": "投标项目追踪、保证金退还逾期预警", "base": "Focalboard", "arch": "admin", "features": ["投标项目追踪", "保证金退还逾期预警"], "oss": [["Focalboard", "https://github.com/mattermost/focalboard"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

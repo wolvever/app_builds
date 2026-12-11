@@ -2,7 +2,7 @@
 // Generated from PRD #327 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 327, "name": "短剧制作剧本评估与选角库", "domain": "13", "pain": "演员资料/试戏视频库、剧本集数与卡点评估", "base": "Directus", "arch": "admin", "features": ["演员资料/试戏视频库", "剧本集数与卡点评估"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 327, "name": "短剧制作剧本评估与选角库", "domain": "13", "pain": "演员资料/试戏视频库、剧本集数与卡点评估", "base": "PeerTube", "arch": "portal", "features": ["演员资料/试戏视频库", "剧本集数与卡点评估"], "oss": [["PeerTube", "https://github.com/Chocobozzz/PeerTube"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

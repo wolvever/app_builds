@@ -2,7 +2,7 @@
 // Generated from PRD #494 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 494, "name": "行政礼品与商务伴手礼库存", "domain": "20", "pain": "采购入库、按客户等级审批领用、防流失", "base": "NocoBase", "arch": "admin", "features": ["采购入库", "按客户等级审批领用", "防流失"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 494, "name": "行政礼品与商务伴手礼库存", "domain": "20", "pain": "采购入库、按客户等级审批领用、防流失", "base": "SuiteCRM", "arch": "admin", "features": ["采购入库", "按客户等级审批领用", "防流失"], "oss": [["SuiteCRM", "https://github.com/salesagility/SuiteCRM"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

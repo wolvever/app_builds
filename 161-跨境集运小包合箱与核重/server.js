@@ -2,7 +2,7 @@
 // Generated from PRD #161 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 161, "name": "跨境集运小包合箱与核重", "domain": "07", "pain": "客户认领包裹、拍照核验、计泡算运费", "base": "Next.js + Supabase", "arch": "admin", "features": ["客户认领包裹", "拍照核验", "计泡算运费"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 161, "name": "跨境集运小包合箱与核重", "domain": "07", "pain": "客户认领包裹、拍照核验、计泡算运费", "base": "Fecmall", "arch": "admin", "features": ["客户认领包裹", "拍照核验", "计泡算运费"], "oss": [["Fecmall", "https://github.com/fecshop/yii2_fecshop"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

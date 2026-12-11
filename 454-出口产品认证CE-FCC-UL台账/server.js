@@ -2,7 +2,7 @@
 // Generated from PRD #454 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 454, "name": "出口产品认证（CE/FCC/UL）台账", "domain": "18", "pain": "各国认证证书归档、型号关联、年费提醒", "base": "Directus", "arch": "admin", "features": ["各国认证证书归档", "型号关联", "年费提醒"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 454, "name": "出口产品认证（CE/FCC/UL）台账", "domain": "18", "pain": "各国认证证书归档、型号关联、年费提醒", "base": "Supabase", "arch": "admin", "features": ["各国认证证书归档", "型号关联", "年费提醒"], "oss": [["Supabase", "https://github.com/supabase/supabase"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #398 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 398, "name": "实验室电子实验记录本（ELN）", "domain": "16", "pain": "轻量级实验步骤模板、数据附件归档、防篡改", "base": "Outline / Directus", "arch": "knowledge", "features": ["轻量级实验步骤模板", "数据附件归档", "防篡改"], "oss": [["Outline", "https://github.com/outline/outline"], ["Directus", "https://github.com/directus/directus"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 398, "name": "实验室电子实验记录本（ELN）", "domain": "16", "pain": "轻量级实验步骤模板、数据附件归档、防篡改", "base": "eLabFTW", "arch": "knowledge", "features": ["轻量级实验步骤模板", "数据附件归档", "防篡改"], "oss": [["eLabFTW", "https://github.com/elabftw/elabftw"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

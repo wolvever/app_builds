@@ -2,7 +2,7 @@
 // Generated from PRD #395 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 395, "name": "药企 GMP 培训与 SOP 签收台", "domain": "16", "pain": "新版 SOP 发布、员工强制阅读考试与电子签", "base": "Moodle + Documenso", "arch": "form", "features": ["新版 SOP 发布", "员工强制阅读考试与电子签"], "oss": [["Moodle", "https://github.com/moodle/moodle"], ["Documenso", "https://github.com/documenso/documenso"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 395, "name": "药企 GMP 培训与 SOP 签收台", "domain": "16", "pain": "新版 SOP 发布、员工强制阅读考试与电子签", "base": "Moodle", "arch": "form", "features": ["新版 SOP 发布", "员工强制阅读考试与电子签"], "oss": [["Moodle", "https://github.com/moodle/moodle"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

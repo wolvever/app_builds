@@ -2,7 +2,7 @@
 // Generated from PRD #331 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 331, "name": "活动公关礼仪/模特通告预约", "domain": "13", "pain": "模卡展示、身高形象筛选、通告确认与结算", "base": "Strapi + Next.js", "arch": "booking", "features": ["模卡展示", "身高形象筛选", "通告确认与结算"], "oss": [["Strapi", "https://github.com/strapi/strapi"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 331, "name": "活动公关礼仪/模特通告预约", "domain": "13", "pain": "模卡展示、身高形象筛选、通告确认与结算", "base": "Tendenci", "arch": "booking", "features": ["模卡展示", "身高形象筛选", "通告确认与结算"], "oss": [["Tendenci", "https://github.com/tendenci/tendenci"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

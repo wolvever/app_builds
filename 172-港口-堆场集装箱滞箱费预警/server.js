@@ -2,7 +2,7 @@
 // Generated from PRD #172 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 172, "name": "港口/堆场集装箱滞箱费预警", "domain": "07", "pain": "免箱期倒计时提醒、超期费用自动预估", "base": "NocoBase", "arch": "admin", "features": ["免箱期倒计时提醒", "超期费用自动预估"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 172, "name": "港口/堆场集装箱滞箱费预警", "domain": "07", "pain": "免箱期倒计时提醒、超期费用自动预估", "base": "Invoice Ninja", "arch": "admin", "features": ["免箱期倒计时提醒", "超期费用自动预估"], "oss": [["Invoice Ninja", "https://github.com/invoiceninja/invoiceninja"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #168 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 168, "name": "保税仓核注清单与账册核对", "domain": "07", "pain": "海关账册与实物库存差异比对工具", "base": "Directus + 脚本模板", "arch": "admin", "features": ["海关账册与实物库存差异比对工具"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 168, "name": "保税仓核注清单与账册核对", "domain": "07", "pain": "海关账册与实物库存差异比对工具", "base": "JeecgBoot", "arch": "admin", "features": ["海关账册与实物库存差异比对工具"], "oss": [["JeecgBoot", "https://github.com/jeecgboot/JeecgBoot"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

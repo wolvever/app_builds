@@ -2,7 +2,7 @@
 // Generated from PRD #278 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 278, "name": "宠物食品/零食代工打样管理", "domain": "11", "pain": "配方适口性测试反馈、包材打样进度", "base": "Teable / NocoBase", "arch": "admin", "features": ["配方适口性测试反馈", "包材打样进度"], "oss": [["Teable", "https://github.com/teableio/teable"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 278, "name": "宠物食品/零食代工打样管理", "domain": "11", "pain": "配方适口性测试反馈、包材打样进度", "base": "Formbricks", "arch": "form", "features": ["配方适口性测试反馈", "包材打样进度"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #351 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 351, "name": "认证咨询（ISO/高新）辅导台", "domain": "14", "pain": "企业体系文件准备度打分、审核老师排期", "base": "NocoBase", "arch": "admin", "features": ["企业体系文件准备度打分", "审核老师排期"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 351, "name": "认证咨询（ISO/高新）辅导台", "domain": "14", "pain": "企业体系文件准备度打分、审核老师排期", "base": "Supabase", "arch": "admin", "features": ["企业体系文件准备度打分", "审核老师排期"], "oss": [["Supabase", "https://github.com/supabase/supabase"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

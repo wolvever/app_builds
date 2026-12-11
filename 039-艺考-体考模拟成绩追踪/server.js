@@ -2,7 +2,7 @@
 // Generated from PRD #39 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 39, "name": "艺考/体考模拟成绩追踪", "domain": "02", "pain": "每次模考分项成绩曲线、目标院校差距分析", "base": "Metabase + Supabase", "arch": "dashboard", "features": ["每次模考分项成绩曲线", "目标院校差距分析"], "oss": [["Metabase", "https://github.com/metabase/metabase"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 39, "name": "艺考/体考模拟成绩追踪", "domain": "02", "pain": "每次模考分项成绩曲线、目标院校差距分析", "base": "Leantime", "arch": "dashboard", "features": ["每次模考分项成绩曲线", "目标院校差距分析"], "oss": [["Leantime", "https://github.com/Leantime/leantime"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

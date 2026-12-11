@@ -2,7 +2,7 @@
 // Generated from PRD #252 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 252, "name": "基层减负表单统一填报门户", "domain": "10", "pain": "多部门报表合并填报、一次录入多表复用", "base": "Directus + Formbricks", "arch": "portal", "features": ["多部门报表合并填报", "一次录入多表复用"], "oss": [["Directus", "https://github.com/directus/directus"], ["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 252, "name": "基层减负表单统一填报门户", "domain": "10", "pain": "多部门报表合并填报、一次录入多表复用", "base": "Next.js", "arch": "portal", "features": ["多部门报表合并填报", "一次录入多表复用"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #64 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 64, "name": "体检中心团检定制报价单", "domain": "03", "pain": "按企业预算动态组合体检项、自动算折扣与利润", "base": "Next.js CPQ 报价模板", "arch": "admin", "features": ["按企业预算动态组合体检项", "自动算折扣与利润"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 64, "name": "体检中心团检定制报价单", "domain": "03", "pain": "按企业预算动态组合体检项、自动算折扣与利润", "base": "Actual", "arch": "admin", "features": ["按企业预算动态组合体检项", "自动算折扣与利润"], "oss": [["Actual", "https://github.com/actualbudget/actual"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

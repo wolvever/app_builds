@@ -2,7 +2,7 @@
 // Generated from PRD #49 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 49, "name": "校园失物招领与认领平台", "domain": "02", "pain": "拍照发布、AI 标签检索、线下核验领走", "base": "Next.js + 视觉检索模板", "arch": "admin", "features": ["拍照发布", "AI 标签检索", "线下核验领走"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 49, "name": "校园失物招领与认领平台", "domain": "02", "pain": "拍照发布、AI 标签检索、线下核验领走", "base": "Dify", "arch": "admin", "features": ["拍照发布", "AI 标签检索", "线下核验领走"], "oss": [["Dify", "https://github.com/langgenius/dify"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

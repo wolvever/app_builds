@@ -2,7 +2,7 @@
 // Generated from PRD #419 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 419, "name": "客户工单升级与产研排期池", "domain": "17", "pain": "客服收集客户吐槽、关联需求池、自动同步进展", "base": "Plane / GLPI", "arch": "admin", "features": ["客服收集客户吐槽", "关联需求池", "自动同步进展"], "oss": [["Plane", "https://github.com/makeplane/plane"], ["GLPI", "https://github.com/glpi-project/glpi"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 419, "name": "客户工单升级与产研排期池", "domain": "17", "pain": "客服收集客户吐槽、关联需求池、自动同步进展", "base": "osTicket", "arch": "admin", "features": ["客服收集客户吐槽", "关联需求池", "自动同步进展"], "oss": [["osTicket", "https://github.com/osTicket/osTicket"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

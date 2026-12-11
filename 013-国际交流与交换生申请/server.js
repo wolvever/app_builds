@@ -2,7 +2,7 @@
 // Generated from PRD #13 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 13, "name": "国际交流与交换生申请", "domain": "01", "pain": "外方院校名额、学分转换预审、出国政审流", "base": "RuoYi + 工作流模板", "arch": "admin", "features": ["外方院校名额", "学分转换预审", "出国政审流"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 13, "name": "国际交流与交换生申请", "domain": "01", "pain": "外方院校名额、学分转换预审、出国政审流", "base": "RuoYi", "arch": "admin", "features": ["外方院校名额", "学分转换预审", "出国政审流"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #386 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 386, "name": "轮胎翻新/大车队轮胎全周期", "domain": "15", "pain": "轮胎编号追踪、换位/修补/磨耗深度记录", "base": "Directus", "arch": "admin", "features": ["轮胎编号追踪", "换位/修补/磨耗深度记录"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 386, "name": "轮胎翻新/大车队轮胎全周期", "domain": "15", "pain": "轮胎编号追踪、换位/修补/磨耗深度记录", "base": "Gin-Vue-Admin", "arch": "admin", "features": ["轮胎编号追踪", "换位/修补/磨耗深度记录"], "oss": [["Gin-Vue-Admin", "https://github.com/flipped-aurora/gin-vue-admin"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

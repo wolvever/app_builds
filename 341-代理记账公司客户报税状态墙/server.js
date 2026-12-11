@@ -2,7 +2,7 @@
 // Generated from PRD #341 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 341, "name": "代理记账公司客户报税状态墙", "domain": "14", "pain": "几百家小微企业零申报/个税/年报进度一键监控", "base": "Teable / Appsmith", "arch": "admin", "features": ["几百家小微企业零申报/个税/年报进度一键监控"], "oss": [["Teable", "https://github.com/teableio/teable"], ["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 341, "name": "代理记账公司客户报税状态墙", "domain": "14", "pain": "几百家小微企业零申报/个税/年报进度一键监控", "base": "Actual", "arch": "admin", "features": ["几百家小微企业零申报/个税/年报进度一键监控"], "oss": [["Actual", "https://github.com/actualbudget/actual"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

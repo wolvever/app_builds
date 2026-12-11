@@ -2,7 +2,7 @@
 // Generated from PRD #393 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 393, "name": "药企学术会议（卫星会）合规审", "domain": "16", "pain": "讲者劳务费标准校验、签到表核验、防商业贿赂", "base": "Flowable + RuoYi", "arch": "admin", "features": ["讲者劳务费标准校验", "签到表核验", "防商业贿赂"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"], ["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 393, "name": "药企学术会议（卫星会）合规审", "domain": "16", "pain": "讲者劳务费标准校验、签到表核验、防商业贿赂", "base": "OpenProject", "arch": "admin", "features": ["讲者劳务费标准校验", "签到表核验", "防商业贿赂"], "oss": [["OpenProject", "https://github.com/opf/openproject"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

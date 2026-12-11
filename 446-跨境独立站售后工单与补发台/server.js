@@ -2,7 +2,7 @@
 // Generated from PRD #446 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 446, "name": "跨境独立站售后工单与补发台", "domain": "18", "pain": "英语/小语种工单 AI 辅助回复、海外仓补发审核", "base": "Appsmith + Dify", "arch": "admin", "features": ["英语/小语种工单 AI 辅助回复", "海外仓补发审核"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"], ["Dify", "https://github.com/langgenius/dify"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 446, "name": "跨境独立站售后工单与补发台", "domain": "18", "pain": "英语/小语种工单 AI 辅助回复、海外仓补发审核", "base": "FreeScout", "arch": "admin", "features": ["英语/小语种工单 AI 辅助回复", "海外仓补发审核"], "oss": [["FreeScout", "https://github.com/freescout-help-desk/freescout"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

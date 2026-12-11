@@ -2,7 +2,7 @@
 // Generated from PRD #277 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 277, "name": "农批市场摊位租赁与检测公示", "domain": "11", "pain": "摊位费催缴、每日农残快检结果大屏公示", "base": "RuoYi + 大屏模板", "arch": "dashboard", "features": ["摊位费催缴", "每日农残快检结果大屏公示"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 277, "name": "农批市场摊位租赁与检测公示", "domain": "11", "pain": "摊位费催缴、每日农残快检结果大屏公示", "base": "Apache ECharts", "arch": "dashboard", "features": ["摊位费催缴", "每日农残快检结果大屏公示"], "oss": [["Apache ECharts", "https://github.com/apache/echarts"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

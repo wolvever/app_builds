@@ -2,7 +2,7 @@
 // Generated from PRD #453 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 453, "name": "外贸客户分级与公海回收规则", "domain": "18", "pain": "长期未跟进客户自动掉公海、撞单查重", "base": "RuoYi 轻量 CRM", "arch": "admin", "features": ["长期未跟进客户自动掉公海", "撞单查重"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 453, "name": "外贸客户分级与公海回收规则", "domain": "18", "pain": "长期未跟进客户自动掉公海、撞单查重", "base": "Twenty", "arch": "admin", "features": ["长期未跟进客户自动掉公海", "撞单查重"], "oss": [["Twenty", "https://github.com/twentyhq/twenty"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

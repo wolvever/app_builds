@@ -2,7 +2,7 @@
 // Generated from PRD #407 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 407, "name": "医疗器械售后装机与临床培训", "domain": "16", "pain": "设备装机验收单、医院操作人员培训签到留档", "base": "Appsmith + Documenso", "arch": "admin", "features": ["设备装机验收单", "医院操作人员培训签到留档"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"], ["Documenso", "https://github.com/documenso/documenso"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 407, "name": "医疗器械售后装机与临床培训", "domain": "16", "pain": "设备装机验收单、医院操作人员培训签到留档", "base": "Forma LMS", "arch": "form", "features": ["设备装机验收单", "医院操作人员培训签到留档"], "oss": [["Forma LMS", "https://github.com/formalms/formalms"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

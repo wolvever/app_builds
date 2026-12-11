@@ -2,7 +2,7 @@
 // Generated from PRD #402 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 402, "name": "生物制药洁净室环境监测台账", "domain": "16", "pain": "尘埃粒子/浮游菌定时录入、警戒限/行动限告警", "base": "Directus + Metabase", "arch": "dashboard", "features": ["尘埃粒子/浮游菌定时录入", "警戒限/行动限告警"], "oss": [["Directus", "https://github.com/directus/directus"], ["Metabase", "https://github.com/metabase/metabase"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 402, "name": "生物制药洁净室环境监测台账", "domain": "16", "pain": "尘埃粒子/浮游菌定时录入、警戒限/行动限告警", "base": "Sentry", "arch": "dashboard", "features": ["尘埃粒子/浮游菌定时录入", "警戒限/行动限告警"], "oss": [["Sentry", "https://github.com/getsentry/sentry"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

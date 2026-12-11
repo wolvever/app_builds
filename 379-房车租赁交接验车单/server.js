@@ -2,7 +2,7 @@
 // Generated from PRD #379 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 379, "name": "房车租赁交接验车单", "domain": "15", "pain": "水电/燃气/厨具 50 项清单核对、电子签确认", "base": "Formbricks + Documenso", "arch": "form", "features": ["水电/燃气/厨具 50 项清单核对", "电子签确认"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["Documenso", "https://github.com/documenso/documenso"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 379, "name": "房车租赁交接验车单", "domain": "15", "pain": "水电/燃气/厨具 50 项清单核对、电子签确认", "base": "DocuSeal", "arch": "admin", "features": ["水电/燃气/厨具 50 项清单核对", "电子签确认"], "oss": [["DocuSeal", "https://github.com/docusealco/docuseal"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

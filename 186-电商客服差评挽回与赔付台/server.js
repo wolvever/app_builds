@@ -2,7 +2,7 @@
 // Generated from PRD #186 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 186, "name": "电商客服差评挽回与赔付台", "domain": "08", "pain": "支付宝小额打款审批、黑名单拦截、原因归类", "base": "Appsmith", "arch": "admin", "features": ["支付宝小额打款审批", "黑名单拦截", "原因归类"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 186, "name": "电商客服差评挽回与赔付台", "domain": "08", "pain": "支付宝小额打款审批、黑名单拦截、原因归类", "base": "Shopizer", "arch": "admin", "features": ["支付宝小额打款审批", "黑名单拦截", "原因归类"], "oss": [["Shopizer", "https://github.com/shopizer-ecommerce/shopizer"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

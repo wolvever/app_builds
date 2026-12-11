@@ -2,7 +2,7 @@
 // Generated from PRD #105 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 105, "name": "化验室 LIMS 样品检测台账", "domain": "05", "pain": "原料/中控/成品化验单录入、自动生成 COA 质检单", "base": "NocoBase + PDF 模板", "arch": "admin", "features": ["原料/中控/成品化验单录入", "自动生成 COA 质检单"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 105, "name": "化验室 LIMS 样品检测台账", "domain": "05", "pain": "原料/中控/成品化验单录入、自动生成 COA 质检单", "base": "Senaite", "arch": "admin", "features": ["原料/中控/成品化验单录入", "自动生成 COA 质检单"], "oss": [["Senaite", "https://github.com/senaite/senaite.core"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

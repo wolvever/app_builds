@@ -2,7 +2,7 @@
 // Generated from PRD #309 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 309, "name": "艺术品画廊藏品库与私洽单", "domain": "12", "pain": "作品高清图/尺寸/ provenance、一键生成报价 PDF", "base": "Strapi + PDF 模板", "arch": "portal", "features": ["作品高清图/尺寸/ provenance", "一键生成报价 PDF"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 309, "name": "艺术品画廊藏品库与私洽单", "domain": "12", "pain": "作品高清图/尺寸/ provenance、一键生成报价 PDF", "base": "Invoice Ninja", "arch": "portal", "features": ["作品高清图/尺寸/ provenance", "一键生成报价 PDF"], "oss": [["Invoice Ninja", "https://github.com/invoiceninja/invoiceninja"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #177 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 177, "name": "司乘人员回单拍照 OCR 归档", "domain": "07", "pain": "纸质签收单拍照识别单号、自动关联运单", "base": "Dify + Directus", "arch": "admin", "features": ["纸质签收单拍照识别单号", "自动关联运单"], "oss": [["Dify", "https://github.com/langgenius/dify"], ["Directus", "https://github.com/directus/directus"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 177, "name": "司乘人员回单拍照 OCR 归档", "domain": "07", "pain": "纸质签收单拍照识别单号、自动关联运单", "base": "JeecgBoot", "arch": "admin", "features": ["纸质签收单拍照识别单号", "自动关联运单"], "oss": [["JeecgBoot", "https://github.com/jeecgboot/JeecgBoot"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

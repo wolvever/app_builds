@@ -2,7 +2,7 @@
 // Generated from PRD #366 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 366, "name": "汽车租赁公司违章处理与押金", "domain": "15", "pain": "租车期间违章查询提醒、押金扣减与退还", "base": "Directus", "arch": "admin", "features": ["租车期间违章查询提醒", "押金扣减与退还"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 366, "name": "汽车租赁公司违章处理与押金", "domain": "15", "pain": "租车期间违章查询提醒、押金扣减与退还", "base": "lamp-cloud", "arch": "admin", "features": ["租车期间违章查询提醒", "押金扣减与退还"], "oss": [["lamp-cloud", "https://github.com/zuihou/lamp-cloud"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

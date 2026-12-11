@@ -2,7 +2,7 @@
 // Generated from PRD #500 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 500, "name": "员工匿名吐槽箱与合理化建议", "domain": "20", "pain": "匿名提交、管理层公开回复、采纳建议发积分", "base": "Formbricks + Next.js", "arch": "form", "features": ["匿名提交", "管理层公开回复", "采纳建议发积分"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 500, "name": "员工匿名吐槽箱与合理化建议", "domain": "20", "pain": "匿名提交、管理层公开回复、采纳建议发积分", "base": "ToolJet", "arch": "admin", "features": ["匿名提交", "管理层公开回复", "采纳建议发积分"], "oss": [["ToolJet", "https://github.com/ToolJet/ToolJet"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

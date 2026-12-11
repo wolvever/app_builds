@@ -2,7 +2,7 @@
 // Generated from PRD #255 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 255, "name": "市政工程占道施工审批台账", "domain": "10", "pain": "施工路段地图标注、工期到期预警、恢复验收", "base": "Next.js + 地图模板", "arch": "admin", "features": ["施工路段地图标注", "工期到期预警", "恢复验收"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 255, "name": "市政工程占道施工审批台账", "domain": "10", "pain": "施工路段地图标注、工期到期预警、恢复验收", "base": "Flowable", "arch": "admin", "features": ["施工路段地图标注", "工期到期预警", "恢复验收"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

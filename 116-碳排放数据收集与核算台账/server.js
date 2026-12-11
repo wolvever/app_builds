@@ -2,7 +2,7 @@
 // Generated from PRD #116 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 116, "name": "碳排放数据收集与核算台账", "domain": "05", "pain": "范围1/2/3能耗录入、排放因子自动换算", "base": "NocoBase + 计算模板", "arch": "admin", "features": ["范围1/2/3能耗录入", "排放因子自动换算"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 116, "name": "碳排放数据收集与核算台账", "domain": "05", "pain": "范围1/2/3能耗录入、排放因子自动换算", "base": "openEMS", "arch": "dashboard", "features": ["范围1/2/3能耗录入", "排放因子自动换算"], "oss": [["openEMS", "https://github.com/OpenEMS/openems"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

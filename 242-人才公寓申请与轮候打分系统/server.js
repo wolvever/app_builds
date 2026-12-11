@@ -2,7 +2,7 @@
 // Generated from PRD #242 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 242, "name": "人才公寓申请与轮候打分系统", "domain": "10", "pain": "学历/社保/紧缺工种自动算分、房源选房", "base": "Next.js + Supabase", "arch": "booking", "features": ["学历/社保/紧缺工种自动算分", "房源选房"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 242, "name": "人才公寓申请与轮候打分系统", "domain": "10", "pain": "学历/社保/紧缺工种自动算分、房源选房", "base": "PropertyWebBuilder", "arch": "booking", "features": ["学历/社保/紧缺工种自动算分", "房源选房"], "oss": [["PropertyWebBuilder", "https://github.com/etewiah/property_web_builder"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

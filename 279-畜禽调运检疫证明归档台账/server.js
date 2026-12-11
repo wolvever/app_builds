@@ -2,7 +2,7 @@
 // Generated from PRD #279 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 279, "name": "畜禽调运检疫证明归档台账", "domain": "11", "pain": "跨省调运车辆洗消记录、检疫证拍照留存", "base": "Directus", "arch": "admin", "features": ["跨省调运车辆洗消记录", "检疫证拍照留存"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 279, "name": "畜禽调运检疫证明归档台账", "domain": "11", "pain": "跨省调运车辆洗消记录、检疫证拍照留存", "base": "Yudao", "arch": "admin", "features": ["跨省调运车辆洗消记录", "检疫证拍照留存"], "oss": [["Yudao", "https://github.com/YunaiV/ruoyi-vue-pro"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

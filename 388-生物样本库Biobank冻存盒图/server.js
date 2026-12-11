@@ -2,7 +2,7 @@
 // Generated from PRD #388 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 388, "name": "生物样本库（Biobank）冻存盒图", "domain": "16", "pain": "-80℃ 冰箱/液氮罐架位可视化、样本出入库", "base": "Next.js + 网格交互模板", "arch": "admin", "features": ["-80℃ 冰箱/液氮罐架位可视化", "样本出入库"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 388, "name": "生物样本库（Biobank）冻存盒图", "domain": "16", "pain": "-80℃ 冰箱/液氮罐架位可视化、样本出入库", "base": "Apache ECharts", "arch": "dashboard", "features": ["-80℃ 冰箱/液氮罐架位可视化", "样本出入库"], "oss": [["Apache ECharts", "https://github.com/apache/echarts"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

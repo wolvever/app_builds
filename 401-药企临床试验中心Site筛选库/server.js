@@ -2,7 +2,7 @@
 // Generated from PRD #401 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 401, "name": "药企临床试验中心（Site）筛选库", "domain": "16", "pain": "全国医院科室床位数、伦理周期、历史入组率", "base": "Teable / NocoBase", "arch": "admin", "features": ["全国医院科室床位数", "伦理周期", "历史入组率"], "oss": [["Teable", "https://github.com/teableio/teable"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 401, "name": "药企临床试验中心（Site）筛选库", "domain": "16", "pain": "全国医院科室床位数、伦理周期、历史入组率", "base": "Open Hospital", "arch": "admin", "features": ["全国医院科室床位数", "伦理周期", "历史入组率"], "oss": [["Open Hospital", "https://github.com/informatici/openhospital-gui"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

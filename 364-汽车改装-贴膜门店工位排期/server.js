@@ -2,7 +2,7 @@
 // Generated from PRD #364 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 364, "name": "汽车改装/贴膜门店工位排期", "domain": "15", "pain": "贴膜/改色工位预约、施工进度拍照发车主", "base": "Cal.com + H5 门户", "arch": "booking", "features": ["贴膜/改色工位预约", "施工进度拍照发车主"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 364, "name": "汽车改装/贴膜门店工位排期", "domain": "15", "pain": "贴膜/改色工位预约、施工进度拍照发车主", "base": "OSPOS", "arch": "booking", "features": ["贴膜/改色工位预约", "施工进度拍照发车主"], "oss": [["OSPOS", "https://github.com/opensourcepos/opensourcepos"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

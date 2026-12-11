@@ -2,7 +2,7 @@
 // Generated from PRD #131 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 131, "name": "施工现场质量安全巡检（实测实量）", "domain": "06", "pain": "图纸打点标缺陷、整改限期闭环、扣款单生成", "base": "Appsmith + 标注模板", "arch": "admin", "features": ["图纸打点标缺陷", "整改限期闭环", "扣款单生成"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 131, "name": "施工现场质量安全巡检（实测实量）", "domain": "06", "pain": "图纸打点标缺陷、整改限期闭环、扣款单生成", "base": "openMAINT", "arch": "admin", "features": ["图纸打点标缺陷", "整改限期闭环", "扣款单生成"], "oss": [["openMAINT", "https://github.com/tecnoteca/openmaint"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

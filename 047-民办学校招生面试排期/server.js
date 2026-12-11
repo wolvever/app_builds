@@ -2,7 +2,7 @@
 // Generated from PRD #47 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 47, "name": "民办学校招生面试排期", "domain": "02", "pain": "面试官分组、叫号屏、现场打分与录取状态", "base": "Cal.com + 实时大屏模板", "arch": "booking", "features": ["面试官分组", "叫号屏", "现场打分与录取状态"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 47, "name": "民办学校招生面试排期", "domain": "02", "pain": "面试官分组、叫号屏、现场打分与录取状态", "base": "Cal.com", "arch": "booking", "features": ["面试官分组", "叫号屏", "现场打分与录取状态"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

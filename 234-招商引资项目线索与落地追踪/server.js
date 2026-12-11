@@ -2,7 +2,7 @@
 // Generated from PRD #234 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 234, "name": "招商引资项目线索与落地追踪", "domain": "10", "pain": "洽谈/签约/拿地/投产全周期看板、领导督办", "base": "NocoBase", "arch": "dashboard", "features": ["洽谈/签约/拿地/投产全周期看板", "领导督办"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 234, "name": "招商引资项目线索与落地追踪", "domain": "10", "pain": "洽谈/签约/拿地/投产全周期看板、领导督办", "base": "Taiga", "arch": "dashboard", "features": ["洽谈/签约/拿地/投产全周期看板", "领导督办"], "oss": [["Taiga", "https://github.com/taigaio/taiga"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #229 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 229, "name": "家族办公室（FO）多资产台账", "domain": "09", "pain": "房产/股权/艺术品/海外保单非标资产汇总", "base": "NocoBase + Metabase", "arch": "dashboard", "features": ["房产/股权/艺术品/海外保单非标资产汇总"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["Metabase", "https://github.com/metabase/metabase"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 229, "name": "家族办公室（FO）多资产台账", "domain": "09", "pain": "房产/股权/艺术品/海外保单非标资产汇总", "base": "NetBox", "arch": "admin", "features": ["房产/股权/艺术品/海外保单非标资产汇总"], "oss": [["NetBox", "https://github.com/netbox-community/netbox"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

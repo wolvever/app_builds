@@ -2,7 +2,7 @@
 // Generated from PRD #44 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 44, "name": "校园电视台/广播站排播", "domain": "02", "pain": "节目投稿审核、排期表、设备借用", "base": "Directus", "arch": "booking", "features": ["节目投稿审核", "排期表", "设备借用"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 44, "name": "校园电视台/广播站排播", "domain": "02", "pain": "节目投稿审核、排期表、设备借用", "base": "LibreNMS", "arch": "booking", "features": ["节目投稿审核", "排期表", "设备借用"], "oss": [["LibreNMS", "https://github.com/librenms/librenms"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

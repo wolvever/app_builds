@@ -2,7 +2,7 @@
 // Generated from PRD #83 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 83, "name": "委外加工发料与回货对账", "domain": "04", "pain": "发料损耗率核算、外协厂进度填报、月结对账单", "base": "ERPNext / NocoBase", "arch": "admin", "features": ["发料损耗率核算", "外协厂进度填报", "月结对账单"], "oss": [["ERPNext", "https://github.com/frappe/erpnext"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 83, "name": "委外加工发料与回货对账", "domain": "04", "pain": "发料损耗率核算、外协厂进度填报、月结对账单", "base": "Akaunting", "arch": "admin", "features": ["发料损耗率核算", "外协厂进度填报", "月结对账单"], "oss": [["Akaunting", "https://github.com/akaunting/akaunting"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

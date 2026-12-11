@@ -2,7 +2,7 @@
 // Generated from PRD #449 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 449, "name": "出口退税单证备案齐套检查", "domain": "18", "pain": "报关单/进项发票/提单/收汇水单四单比对", "base": "NocoBase", "arch": "admin", "features": ["报关单/进项发票/提单/收汇水单四单比对"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 449, "name": "出口退税单证备案齐套检查", "domain": "18", "pain": "报关单/进项发票/提单/收汇水单四单比对", "base": "Dolibarr", "arch": "admin", "features": ["报关单/进项发票/提单/收汇水单四单比对"], "oss": [["Dolibarr", "https://github.com/Dolibarr/dolibarr"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

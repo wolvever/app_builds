@@ -2,7 +2,7 @@
 // Generated from PRD #426 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 426, "name": "客户成功（CSM）健康度预警台", "domain": "17", "pain": "监控大客户登录频次/功能使用率、续费风险告警", "base": "NocoBase + n8n", "arch": "admin", "features": ["监控大客户登录频次/功能使用率", "续费风险告警"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["n8n", "https://github.com/n8n-io/n8n"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 426, "name": "客户成功（CSM）健康度预警台", "domain": "17", "pain": "监控大客户登录频次/功能使用率、续费风险告警", "base": "Sentry", "arch": "dashboard", "features": ["监控大客户登录频次/功能使用率", "续费风险告警"], "oss": [["Sentry", "https://github.com/getsentry/sentry"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

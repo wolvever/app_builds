@@ -2,7 +2,7 @@
 // Generated from PRD #442 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 442, "name": "跨境电商亚马逊/独立站选品库", "domain": "18", "pain": "竞品数据/毛利测算/专利排查、老板审批立项", "base": "Teable / NocoBase", "arch": "admin", "features": ["竞品数据/毛利测算/专利排查", "老板审批立项"], "oss": [["Teable", "https://github.com/teableio/teable"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 442, "name": "跨境电商亚马逊/独立站选品库", "domain": "18", "pain": "竞品数据/毛利测算/专利排查、老板审批立项", "base": "Fecmall", "arch": "admin", "features": ["竞品数据/毛利测算/专利排查", "老板审批立项"], "oss": [["Fecmall", "https://github.com/fecshop/yii2_fecshop"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

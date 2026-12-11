@@ -2,7 +2,7 @@
 // Generated from PRD #203 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 203, "name": "商超进场费与堆头费核销台", "domain": "08", "pain": "拍照核验堆头陈列是否达标、触发费用支付", "base": "Appsmith", "arch": "admin", "features": ["拍照核验堆头陈列是否达标", "触发费用支付"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 203, "name": "商超进场费与堆头费核销台", "domain": "08", "pain": "拍照核验堆头陈列是否达标、触发费用支付", "base": "Fecmall", "arch": "admin", "features": ["拍照核验堆头陈列是否达标", "触发费用支付"], "oss": [["Fecmall", "https://github.com/fecshop/yii2_fecshop"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

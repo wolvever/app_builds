@@ -2,7 +2,7 @@
 // Generated from PRD #170 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 170, "name": "仓库库位热力图与呆滞预警", "domain": "07", "pain": "可视化展示库位占用率与超期未动销货品", "base": "Next.js + ECharts", "arch": "dashboard", "features": ["可视化展示库位占用率与超期未动销货品"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Apache ECharts", "https://github.com/apache/echarts"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 170, "name": "仓库库位热力图与呆滞预警", "domain": "07", "pain": "可视化展示库位占用率与超期未动销货品", "base": "AJ-Report", "arch": "dashboard", "features": ["可视化展示库位占用率与超期未动销货品"], "oss": [["AJ-Report", "https://github.com/anji-plus/report"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

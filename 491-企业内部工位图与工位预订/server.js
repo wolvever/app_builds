@@ -2,7 +2,7 @@
 // Generated from PRD #491 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 491, "name": "企业内部工位图与工位预订", "domain": "20", "pain": "混合办公模式下可视化选座、新员工工位分配", "base": "Next.js + SVG 平面图", "arch": "admin", "features": ["混合办公模式下可视化选座", "新员工工位分配"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 491, "name": "企业内部工位图与工位预订", "domain": "20", "pain": "混合办公模式下可视化选座、新员工工位分配", "base": "AJ-Report", "arch": "dashboard", "features": ["混合办公模式下可视化选座", "新员工工位分配"], "oss": [["AJ-Report", "https://github.com/anji-plus/report"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

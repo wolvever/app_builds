@@ -2,7 +2,7 @@
 // Generated from PRD #440 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 440, "name": "广交会/海外展现场名片与询盘", "domain": "18", "pain": "扫码录客户、拍展品图关联、展后一键发跟进信", "base": "Next.js H5 + Dify", "arch": "mobile", "features": ["扫码录客户", "拍展品图关联", "展后一键发跟进信"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Dify", "https://github.com/langgenius/dify"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 440, "name": "广交会/海外展现场名片与询盘", "domain": "18", "pain": "扫码录客户、拍展品图关联、展后一键发跟进信", "base": "Twenty", "arch": "admin", "features": ["扫码录客户", "拍展品图关联", "展后一键发跟进信"], "oss": [["Twenty", "https://github.com/twentyhq/twenty"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

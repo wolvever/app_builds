@@ -2,7 +2,7 @@
 // Generated from PRD #409 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 409, "name": "药企稳定性考察箱取样提醒", "domain": "16", "pain": "3/6/9/12/24 个月留样取样日历、防漏检", "base": "NocoBase + n8n", "arch": "admin", "features": ["3/6/9/12/24 个月留样取样日历", "防漏检"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["n8n", "https://github.com/n8n-io/n8n"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 409, "name": "药企稳定性考察箱取样提醒", "domain": "16", "pain": "3/6/9/12/24 个月留样取样日历、防漏检", "base": "RuoYi-Cloud", "arch": "admin", "features": ["3/6/9/12/24 个月留样取样日历", "防漏检"], "oss": [["RuoYi-Cloud", "https://github.com/yangzongzhuan/RuoYi-Cloud"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

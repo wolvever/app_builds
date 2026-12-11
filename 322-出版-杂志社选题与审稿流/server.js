@@ -2,7 +2,7 @@
 // Generated from PRD #322 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 322, "name": "出版/杂志社选题与审稿流", "domain": "13", "pain": "作者投稿、三审三校进度、稿费标准自动核算", "base": "Flowable + Directus", "arch": "admin", "features": ["作者投稿", "三审三校进度", "稿费标准自动核算"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"], ["Directus", "https://github.com/directus/directus"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 322, "name": "出版/杂志社选题与审稿流", "domain": "13", "pain": "作者投稿、三审三校进度、稿费标准自动核算", "base": "pig", "arch": "admin", "features": ["作者投稿", "三审三校进度", "稿费标准自动核算"], "oss": [["pig", "https://github.com/pig-mesh/pig"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

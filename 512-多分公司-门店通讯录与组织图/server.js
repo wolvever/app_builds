@@ -2,7 +2,7 @@
 // Generated from PRD #512 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 512, "name": "多分公司/门店通讯录与组织图", "domain": "20", "pain": "定制化展示非标汇报线、项目制虚拟团队视图", "base": "Directus + 组织图模板", "arch": "admin", "features": ["定制化展示非标汇报线", "项目制虚拟团队视图"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 512, "name": "多分公司/门店通讯录与组织图", "domain": "20", "pain": "定制化展示非标汇报线、项目制虚拟团队视图", "base": "Leantime", "arch": "admin", "features": ["定制化展示非标汇报线", "项目制虚拟团队视图"], "oss": [["Leantime", "https://github.com/Leantime/leantime"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

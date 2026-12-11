@@ -2,7 +2,7 @@
 // Generated from PRD #334 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 334, "name": "客户满意度（NPS）结案回访", "domain": "13", "pain": "项目结束自动发匿名问卷、低分预警给合伙人", "base": "Formbricks + n8n", "arch": "form", "features": ["项目结束自动发匿名问卷", "低分预警给合伙人"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["n8n", "https://github.com/n8n-io/n8n"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 334, "name": "客户满意度（NPS）结案回访", "domain": "13", "pain": "项目结束自动发匿名问卷、低分预警给合伙人", "base": "LimeSurvey", "arch": "form", "features": ["项目结束自动发匿名问卷", "低分预警给合伙人"], "oss": [["LimeSurvey", "https://github.com/LimeSurvey/LimeSurvey"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

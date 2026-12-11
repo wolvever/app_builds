@@ -2,7 +2,7 @@
 // Generated from PRD #57 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 57, "name": "医院不良事件匿名上报", "domain": "03", "pain": "护理/用药/跌倒分类上报、根因分析（RCA）流", "base": "Formbricks + Flowable", "arch": "form", "features": ["护理/用药/跌倒分类上报", "根因分析（RCA）流"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 57, "name": "医院不良事件匿名上报", "domain": "03", "pain": "护理/用药/跌倒分类上报、根因分析（RCA）流", "base": "Open Hospital", "arch": "admin", "features": ["护理/用药/跌倒分类上报", "根因分析（RCA）流"], "oss": [["Open Hospital", "https://github.com/informatici/openhospital-gui"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

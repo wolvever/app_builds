@@ -2,7 +2,7 @@
 // Generated from PRD #375 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 375, "name": "汽车零部件主机厂 PPAP 资料库", "domain": "15", "pain": "供应商提交生产件批准资料、质量工程师审核", "base": "Directus", "arch": "admin", "features": ["供应商提交生产件批准资料", "质量工程师审核"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 375, "name": "汽车零部件主机厂 PPAP 资料库", "domain": "15", "pain": "供应商提交生产件批准资料、质量工程师审核", "base": "go-admin", "arch": "admin", "features": ["供应商提交生产件批准资料", "质量工程师审核"], "oss": [["go-admin", "https://github.com/go-admin-team/go-admin"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

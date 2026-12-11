@@ -2,7 +2,7 @@
 // Generated from PRD #284 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 284, "name": "会展主办方展位图与招商台", "domain": "12", "pain": "CAD 展位图可视化点选、已售/预留状态同步", "base": "Next.js + SVG 交互模板", "arch": "admin", "features": ["CAD 展位图可视化点选", "已售/预留状态同步"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 284, "name": "会展主办方展位图与招商台", "domain": "12", "pain": "CAD 展位图可视化点选、已售/预留状态同步", "base": "AJ-Report", "arch": "dashboard", "features": ["CAD 展位图可视化点选", "已售/预留状态同步"], "oss": [["AJ-Report", "https://github.com/anji-plus/report"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

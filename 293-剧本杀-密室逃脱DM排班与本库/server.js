@@ -2,7 +2,7 @@
 // Generated from PRD #293 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 293, "name": "剧本杀/密室逃脱 DM 排班与本库", "domain": "12", "pain": "DM 擅长剧本标签、场次排班、道具损耗补货", "base": "Directus", "arch": "booking", "features": ["DM 擅长剧本标签", "场次排班", "道具损耗补货"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 293, "name": "剧本杀/密室逃脱 DM 排班与本库", "domain": "12", "pain": "DM 擅长剧本标签、场次排班、道具损耗补货", "base": "MRBS", "arch": "booking", "features": ["DM 擅长剧本标签", "场次排班", "道具损耗补货"], "oss": [["MRBS", "https://github.com/meeting-room-booking-system/mrbs"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

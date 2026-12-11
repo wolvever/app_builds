@@ -2,7 +2,7 @@
 // Generated from PRD #160 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 160, "name": "货代订舱与单证齐套追踪", "domain": "07", "pain": "报关单/提单/箱单进度看板、截关时间预警", "base": "Teable / NocoBase", "arch": "dashboard", "features": ["报关单/提单/箱单进度看板", "截关时间预警"], "oss": [["Teable", "https://github.com/teableio/teable"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 160, "name": "货代订舱与单证齐套追踪", "domain": "07", "pain": "报关单/提单/箱单进度看板、截关时间预警", "base": "DataEase", "arch": "dashboard", "features": ["报关单/提单/箱单进度看板", "截关时间预警"], "oss": [["DataEase", "https://github.com/dataease/dataease"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

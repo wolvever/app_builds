@@ -2,7 +2,7 @@
 // Generated from PRD #342 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 342, "name": "知识产权代理专利年费监控", "domain": "14", "pain": "几千件专利缴费日倒计时、自动发邮件催客户", "base": "NocoBase + n8n", "arch": "admin", "features": ["几千件专利缴费日倒计时", "自动发邮件催客户"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["n8n", "https://github.com/n8n-io/n8n"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 342, "name": "知识产权代理专利年费监控", "domain": "14", "pain": "几千件专利缴费日倒计时、自动发邮件催客户", "base": "AppFlowy", "arch": "knowledge", "features": ["几千件专利缴费日倒计时", "自动发邮件催客户"], "oss": [["AppFlowy", "https://github.com/AppFlowy-IO/AppFlowy"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

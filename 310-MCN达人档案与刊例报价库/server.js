@@ -2,7 +2,7 @@
 // Generated from PRD #310 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 310, "name": "MCN 达人档案与刊例报价库", "domain": "13", "pain": "达人粉丝画像、最新报价、档期查询、一键导出 PPT", "base": "NocoBase + 导出模板", "arch": "booking", "features": ["达人粉丝画像", "最新报价", "档期查询", "一键导出 PPT"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 310, "name": "MCN 达人档案与刊例报价库", "domain": "13", "pain": "达人粉丝画像、最新报价、档期查询、一键导出 PPT", "base": "Omeka", "arch": "booking", "features": ["达人粉丝画像", "最新报价", "档期查询", "一键导出 PPT"], "oss": [["Omeka", "https://github.com/omeka/Omeka"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

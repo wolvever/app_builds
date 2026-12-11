@@ -2,7 +2,7 @@
 // Generated from PRD #76 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 76, "name": "医院图书馆文献传递请求", "domain": "03", "pain": "医生提交文献求助、馆员代查回传", "base": "GLPI / 工单模板", "arch": "admin", "features": ["医生提交文献求助", "馆员代查回传"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 76, "name": "医院图书馆文献传递请求", "domain": "03", "pain": "医生提交文献求助、馆员代查回传", "base": "Koha", "arch": "admin", "features": ["医生提交文献求助", "馆员代查回传"], "oss": [["Koha", "https://github.com/Koha-Community/Koha"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

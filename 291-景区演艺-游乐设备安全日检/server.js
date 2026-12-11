@@ -2,7 +2,7 @@
 // Generated from PRD #291 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 291, "name": "景区演艺/游乐设备安全日检", "domain": "12", "pain": "开园前设备试运行打卡、维护日志、停运公告", "base": "Appsmith 移动端", "arch": "mobile", "features": ["开园前设备试运行打卡", "维护日志", "停运公告"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 291, "name": "景区演艺/游乐设备安全日检", "domain": "12", "pain": "开园前设备试运行打卡、维护日志、停运公告", "base": "o2oa", "arch": "mobile", "features": ["开园前设备试运行打卡", "维护日志", "停运公告"], "oss": [["o2oa", "https://github.com/o2oa/o2oa"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

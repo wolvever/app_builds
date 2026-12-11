@@ -2,7 +2,7 @@
 // Generated from PRD #198 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 198, "name": "线下快闪店物料与排期管理", "domain": "08", "pain": "巡展物料清单、搭建商对接、现场客流录入", "base": "NocoBase", "arch": "admin", "features": ["巡展物料清单", "搭建商对接", "现场客流录入"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 198, "name": "线下快闪店物料与排期管理", "domain": "08", "pain": "巡展物料清单、搭建商对接、现场客流录入", "base": "Vendure", "arch": "admin", "features": ["巡展物料清单", "搭建商对接", "现场客流录入"], "oss": [["Vendure", "https://github.com/vendure-ecommerce/vendure"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #23 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 23, "name": "图书馆特藏与古籍借阅", "domain": "01", "pain": "权限分级、阅览室预约、数字化扫描申请", "base": "Directus + 预约模板", "arch": "booking", "features": ["权限分级", "阅览室预约", "数字化扫描申请"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 23, "name": "图书馆特藏与古籍借阅", "domain": "01", "pain": "权限分级、阅览室预约、数字化扫描申请", "base": "Koha", "arch": "booking", "features": ["权限分级", "阅览室预约", "数字化扫描申请"], "oss": [["Koha", "https://github.com/Koha-Community/Koha"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

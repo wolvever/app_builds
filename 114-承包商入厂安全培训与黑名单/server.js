@@ -2,7 +2,7 @@
 // Generated from PRD #114 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 114, "name": "承包商入厂安全培训与黑名单", "domain": "05", "pain": "外包人员资质审核、安全考试、违章扣分", "base": "Moodle + NocoBase", "arch": "form", "features": ["外包人员资质审核", "安全考试", "违章扣分"], "oss": [["Moodle", "https://github.com/moodle/moodle"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 114, "name": "承包商入厂安全培训与黑名单", "domain": "05", "pain": "外包人员资质审核、安全考试、违章扣分", "base": "Moodle", "arch": "form", "features": ["外包人员资质审核", "安全考试", "违章扣分"], "oss": [["Moodle", "https://github.com/moodle/moodle"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

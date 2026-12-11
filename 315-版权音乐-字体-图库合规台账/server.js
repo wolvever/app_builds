@@ -2,7 +2,7 @@
 // Generated from PRD #315 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 315, "name": "版权音乐/字体/图库合规台账", "domain": "13", "pain": "记录商单使用的素材授权范围，防版权律师函", "base": "Directus", "arch": "admin", "features": ["记录商单使用的素材授权范围", "防版权律师函"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 315, "name": "版权音乐/字体/图库合规台账", "domain": "13", "pain": "记录商单使用的素材授权范围，防版权律师函", "base": "Strapi", "arch": "portal", "features": ["记录商单使用的素材授权范围", "防版权律师函"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

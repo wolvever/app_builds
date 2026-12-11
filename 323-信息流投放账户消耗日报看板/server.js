@@ -2,7 +2,7 @@
 // Generated from PRD #323 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 323, "name": "信息流投放账户消耗日报看板", "domain": "13", "pain": "巨量/腾讯/小红书消耗汇总、投手 ROI 排名", "base": "Metabase + n8n", "arch": "dashboard", "features": ["巨量/腾讯/小红书消耗汇总", "投手 ROI 排名"], "oss": [["Metabase", "https://github.com/metabase/metabase"], ["n8n", "https://github.com/n8n-io/n8n"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 323, "name": "信息流投放账户消耗日报看板", "domain": "13", "pain": "巨量/腾讯/小红书消耗汇总、投手 ROI 排名", "base": "Wekan", "arch": "dashboard", "features": ["巨量/腾讯/小红书消耗汇总", "投手 ROI 排名"], "oss": [["Wekan", "https://github.com/wekan/wekan"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

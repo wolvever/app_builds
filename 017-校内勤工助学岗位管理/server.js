@@ -2,7 +2,7 @@
 // Generated from PRD #17 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 17, "name": "校内勤工助学岗位管理", "domain": "01", "pain": "岗位发布、工时打卡、贫困生库校验与发放表", "base": "RuoYi 轻量模板", "arch": "mobile", "features": ["岗位发布", "工时打卡", "贫困生库校验与发放表"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 17, "name": "校内勤工助学岗位管理", "domain": "01", "pain": "岗位发布、工时打卡、贫困生库校验与发放表", "base": "Kimai", "arch": "mobile", "features": ["岗位发布", "工时打卡", "贫困生库校验与发放表"], "oss": [["Kimai", "https://github.com/kimai/kimai"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

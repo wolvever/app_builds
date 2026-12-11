@@ -2,7 +2,7 @@
 // Generated from PRD #77 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 77, "name": "医疗代表院内拜访预约", "domain": "03", "pain": "合规备案、接待时间限定、拜访纪要留痕", "base": "Cal.com + 审批流", "arch": "booking", "features": ["合规备案", "接待时间限定", "拜访纪要留痕"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 77, "name": "医疗代表院内拜访预约", "domain": "03", "pain": "合规备案、接待时间限定、拜访纪要留痕", "base": "Cal.com", "arch": "booking", "features": ["合规备案", "接待时间限定", "拜访纪要留痕"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

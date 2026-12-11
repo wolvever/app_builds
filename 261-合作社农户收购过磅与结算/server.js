@@ -2,7 +2,7 @@
 // Generated from PRD #261 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 261, "name": "合作社农户收购过磅与结算", "domain": "11", "pain": "按品级/含水率折价、农户欠款抵扣、打款单", "base": "RuoYi 轻量版", "arch": "admin", "features": ["按品级/含水率折价", "农户欠款抵扣", "打款单"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 261, "name": "合作社农户收购过磅与结算", "domain": "11", "pain": "按品级/含水率折价、农户欠款抵扣、打款单", "base": "FISCO BCOS", "arch": "admin", "features": ["按品级/含水率折价", "农户欠款抵扣", "打款单"], "oss": [["FISCO BCOS", "https://github.com/FISCO-BCOS/FISCO-BCOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

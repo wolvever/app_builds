@@ -2,7 +2,7 @@
 // Generated from PRD #178 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 178, "name": "叉车与搬运设备维保台账", "domain": "07", "pain": "电瓶保养、年检提醒、故障报修", "base": "Snipe-IT", "arch": "admin", "features": ["电瓶保养", "年检提醒", "故障报修"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 178, "name": "叉车与搬运设备维保台账", "domain": "07", "pain": "电瓶保养、年检提醒、故障报修", "base": "osTicket", "arch": "admin", "features": ["电瓶保养", "年检提醒", "故障报修"], "oss": [["osTicket", "https://github.com/osTicket/osTicket"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

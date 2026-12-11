@@ -2,7 +2,7 @@
 // Generated from PRD #387 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 387, "name": "汽车音响/越野改装方案报价单", "domain": "15", "pain": "配件组合推荐、工时费核算、客户确认单", "base": "Next.js CPQ 模板", "arch": "admin", "features": ["配件组合推荐", "工时费核算", "客户确认单"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 387, "name": "汽车音响/越野改装方案报价单", "domain": "15", "pain": "配件组合推荐、工时费核算、客户确认单", "base": "Twenty", "arch": "admin", "features": ["配件组合推荐", "工时费核算", "客户确认单"], "oss": [["Twenty", "https://github.com/twentyhq/twenty"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

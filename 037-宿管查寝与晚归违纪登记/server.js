@@ -2,7 +2,7 @@
 // Generated from PRD #37 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 37, "name": "宿管查寝与晚归违纪登记", "domain": "02", "pain": "宿舍楼层视图、扣分通报班主任、请假条核对", "base": "Appsmith 移动端模板", "arch": "mobile", "features": ["宿舍楼层视图", "扣分通报班主任", "请假条核对"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 37, "name": "宿管查寝与晚归违纪登记", "domain": "02", "pain": "宿舍楼层视图、扣分通报班主任、请假条核对", "base": "OrangeHRM", "arch": "admin", "features": ["宿舍楼层视图", "扣分通报班主任", "请假条核对"], "oss": [["OrangeHRM", "https://github.com/orangehrm/orangehrm"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

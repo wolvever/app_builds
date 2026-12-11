@@ -2,7 +2,7 @@
 // Generated from PRD #378 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 378, "name": "拖车/道路救援调度与核销单", "domain": "15", "pain": "救援里程核对、现场照片留证、保险公司结算", "base": "Next.js H5 + 地图", "arch": "mobile", "features": ["救援里程核对", "现场照片留证", "保险公司结算"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 378, "name": "拖车/道路救援调度与核销单", "domain": "15", "pain": "救援里程核对、现场照片留证、保险公司结算", "base": "Apache Airflow", "arch": "admin", "features": ["救援里程核对", "现场照片留证", "保险公司结算"], "oss": [["Apache Airflow", "https://github.com/apache/airflow"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

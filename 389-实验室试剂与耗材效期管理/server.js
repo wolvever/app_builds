@@ -2,7 +2,7 @@
 // Generated from PRD #389 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 389, "name": "实验室试剂与耗材效期管理", "domain": "16", "pain": "抗体/酶/培养基库存预警、开瓶效期追踪", "base": "NocoBase", "arch": "admin", "features": ["抗体/酶/培养基库存预警", "开瓶效期追踪"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 389, "name": "实验室试剂与耗材效期管理", "domain": "16", "pain": "抗体/酶/培养基库存预警、开瓶效期追踪", "base": "eLabFTW", "arch": "knowledge", "features": ["抗体/酶/培养基库存预警", "开瓶效期追踪"], "oss": [["eLabFTW", "https://github.com/elabftw/elabftw"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

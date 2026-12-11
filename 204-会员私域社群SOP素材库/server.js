@@ -2,7 +2,7 @@
 // Generated from PRD #204 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 204, "name": "会员私域社群 SOP 素材库", "domain": "08", "pain": "导购每日一键复制早安/活动文案与海报", "base": "Strapi + H5 素材库", "arch": "portal", "features": ["导购每日一键复制早安/活动文案与海报"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 204, "name": "会员私域社群 SOP 素材库", "domain": "08", "pain": "导购每日一键复制早安/活动文案与海报", "base": "Tendenci", "arch": "knowledge", "features": ["导购每日一键复制早安/活动文案与海报"], "oss": [["Tendenci", "https://github.com/tendenci/tendenci"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

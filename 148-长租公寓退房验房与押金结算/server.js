@@ -2,7 +2,7 @@
 // Generated from PRD #148 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 148, "name": "长租公寓退房验房与押金结算", "domain": "06", "pain": "水电读数、家具损坏扣款明细、一键生成结算单", "base": "Next.js H5 + PDF 模板", "arch": "mobile", "features": ["水电读数", "家具损坏扣款明细", "一键生成结算单"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 148, "name": "长租公寓退房验房与押金结算", "domain": "06", "pain": "水电读数、家具损坏扣款明细、一键生成结算单", "base": "PropertyWebBuilder", "arch": "portal", "features": ["水电读数", "家具损坏扣款明细", "一键生成结算单"], "oss": [["PropertyWebBuilder", "https://github.com/etewiah/property_web_builder"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

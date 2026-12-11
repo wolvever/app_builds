@@ -2,7 +2,7 @@
 // Generated from PRD #343 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 343, "name": "商标近似查询与异议监控台账", "domain": "14", "pain": "客户商标库、公告期异议提醒、驳回复审进度", "base": "Directus", "arch": "admin", "features": ["客户商标库", "公告期异议提醒", "驳回复审进度"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 343, "name": "商标近似查询与异议监控台账", "domain": "14", "pain": "客户商标库、公告期异议提醒、驳回复审进度", "base": "eladmin", "arch": "admin", "features": ["客户商标库", "公告期异议提醒", "驳回复审进度"], "oss": [["eladmin", "https://github.com/elunez/eladmin"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

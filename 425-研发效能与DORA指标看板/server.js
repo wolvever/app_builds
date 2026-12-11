@@ -2,7 +2,7 @@
 // Generated from PRD #425 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 425, "name": "研发效能与 DORA 指标看板", "domain": "17", "pain": "聚合 Git/Jira 数据、展示发布频率与故障恢复率", "base": "Metabase / Superset", "arch": "dashboard", "features": ["聚合 Git/Jira 数据", "展示发布频率与故障恢复率"], "oss": [["Metabase", "https://github.com/metabase/metabase"], ["Apache Superset", "https://github.com/apache/superset"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 425, "name": "研发效能与 DORA 指标看板", "domain": "17", "pain": "聚合 Git/Jira 数据、展示发布频率与故障恢复率", "base": "Grafana", "arch": "dashboard", "features": ["聚合 Git/Jira 数据", "展示发布频率与故障恢复率"], "oss": [["Grafana", "https://github.com/grafana/grafana"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

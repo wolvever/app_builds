@@ -2,7 +2,7 @@
 // Generated from PRD #141 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 141, "name": "售楼处案场接待与防飞单", "domain": "06", "pain": "渠道带看报备、客户判客规则、置业顾问轮排", "base": "Next.js + Supabase", "arch": "admin", "features": ["渠道带看报备", "客户判客规则", "置业顾问轮排"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 141, "name": "售楼处案场接待与防飞单", "domain": "06", "pain": "渠道带看报备、客户判客规则、置业顾问轮排", "base": "Krayin", "arch": "admin", "features": ["渠道带看报备", "客户判客规则", "置业顾问轮排"], "oss": [["Krayin", "https://github.com/krayin/laravel-crm"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

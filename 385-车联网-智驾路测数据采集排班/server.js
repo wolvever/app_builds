@@ -2,7 +2,7 @@
 // Generated from PRD #385 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 385, "name": "车联网/智驾路测数据采集排班", "domain": "15", "pain": "测试员/安全员排班、采集路线覆盖率看板", "base": "NocoBase + 地图", "arch": "booking", "features": ["测试员/安全员排班", "采集路线覆盖率看板"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 385, "name": "车联网/智驾路测数据采集排班", "domain": "15", "pain": "测试员/安全员排班、采集路线覆盖率看板", "base": "Focalboard", "arch": "booking", "features": ["测试员/安全员排班", "采集路线覆盖率看板"], "oss": [["Focalboard", "https://github.com/mattermost/focalboard"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

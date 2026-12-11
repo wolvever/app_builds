@@ -2,7 +2,7 @@
 // Generated from PRD #173 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 173, "name": "航空货运打板配载辅助表", "domain": "07", "pain": "货物体积/重量测算、集装器（ULD）匹配", "base": "Next.js 工具模板", "arch": "admin", "features": ["货物体积/重量测算", "集装器（ULD）匹配"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 173, "name": "航空货运打板配载辅助表", "domain": "07", "pain": "货物体积/重量测算、集装器（ULD）匹配", "base": "JeecgBoot", "arch": "admin", "features": ["货物体积/重量测算", "集装器（ULD）匹配"], "oss": [["JeecgBoot", "https://github.com/jeecgboot/JeecgBoot"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

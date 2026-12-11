@@ -2,7 +2,7 @@
 // Generated from PRD #244 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 244, "name": "公共文化场馆/展厅团队预约", "domain": "10", "pain": "讲解员排班、团体限流控制、入馆核销码", "base": "Cal.com + 核销模板", "arch": "booking", "features": ["讲解员排班", "团体限流控制", "入馆核销码"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 244, "name": "公共文化场馆/展厅团队预约", "domain": "10", "pain": "讲解员排班、团体限流控制、入馆核销码", "base": "MRBS", "arch": "booking", "features": ["讲解员排班", "团体限流控制", "入馆核销码"], "oss": [["MRBS", "https://github.com/meeting-room-booking-system/mrbs"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

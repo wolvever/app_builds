@@ -2,7 +2,7 @@
 // Generated from PRD #337 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 337, "name": "诉讼案件开庭与时效提醒台", "domain": "14", "pain": "举证期/上诉期/执行期倒计时、防重大执业事故", "base": "NocoBase + n8n", "arch": "admin", "features": ["举证期/上诉期/执行期倒计时", "防重大执业事故"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["n8n", "https://github.com/n8n-io/n8n"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 337, "name": "诉讼案件开庭与时效提醒台", "domain": "14", "pain": "举证期/上诉期/执行期倒计时、防重大执业事故", "base": "Akaunting", "arch": "admin", "features": ["举证期/上诉期/执行期倒计时", "防重大执业事故"], "oss": [["Akaunting", "https://github.com/akaunting/akaunting"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

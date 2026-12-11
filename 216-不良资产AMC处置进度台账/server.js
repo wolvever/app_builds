@@ -2,7 +2,7 @@
 // Generated from PRD #216 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 216, "name": "不良资产（AMC）处置进度台账", "domain": "09", "pain": "诉讼/查封/拍卖/回款全周期节点追踪", "base": "NocoBase", "arch": "admin", "features": ["诉讼/查封/拍卖/回款全周期节点追踪"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 216, "name": "不良资产（AMC）处置进度台账", "domain": "09", "pain": "诉讼/查封/拍卖/回款全周期节点追踪", "base": "NetBox", "arch": "admin", "features": ["诉讼/查封/拍卖/回款全周期节点追踪"], "oss": [["NetBox", "https://github.com/netbox-community/netbox"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

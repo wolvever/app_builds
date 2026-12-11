@@ -2,7 +2,7 @@
 // Generated from PRD #394 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 394, "name": "临床试验药物（IMP）温控交接", "domain": "16", "pain": "冷链运输温度曲线上传、超温偏差（Deviation）处理", "base": "Appsmith", "arch": "dashboard", "features": ["冷链运输温度曲线上传", "超温偏差（Deviation）处理"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 394, "name": "临床试验药物（IMP）温控交接", "domain": "16", "pain": "冷链运输温度曲线上传、超温偏差（Deviation）处理", "base": "Mattermost", "arch": "dashboard", "features": ["冷链运输温度曲线上传", "超温偏差（Deviation）处理"], "oss": [["Mattermost", "https://github.com/mattermost/mattermost"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

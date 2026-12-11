@@ -2,7 +2,7 @@
 // Generated from PRD #359 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 359, "name": "验厂/验货（QA）机构报告台", "domain": "14", "pain": "验货员现场录入缺陷数、自动生成中英文验货单", "base": "Appsmith + PDF", "arch": "admin", "features": ["验货员现场录入缺陷数", "自动生成中英文验货单"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 359, "name": "验厂/验货（QA）机构报告台", "domain": "14", "pain": "验货员现场录入缺陷数、自动生成中英文验货单", "base": "Redmine", "arch": "admin", "features": ["验货员现场录入缺陷数", "自动生成中英文验货单"], "oss": [["Redmine", "https://github.com/redmine/redmine"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

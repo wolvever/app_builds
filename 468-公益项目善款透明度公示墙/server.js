@@ -2,7 +2,7 @@
 // Generated from PRD #468 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 468, "name": "公益项目善款透明度公示墙", "domain": "19", "pain": "每一笔捐赠与支出明细可查、自动生成项目进展", "base": "Strapi + Next.js", "arch": "portal", "features": ["每一笔捐赠与支出明细可查", "自动生成项目进展"], "oss": [["Strapi", "https://github.com/strapi/strapi"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 468, "name": "公益项目善款透明度公示墙", "domain": "19", "pain": "每一笔捐赠与支出明细可查、自动生成项目进展", "base": "CiviCRM", "arch": "portal", "features": ["每一笔捐赠与支出明细可查", "自动生成项目进展"], "oss": [["CiviCRM", "https://github.com/civicrm/civicrm-core"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

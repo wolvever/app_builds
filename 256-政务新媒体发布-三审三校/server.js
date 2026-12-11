@@ -2,7 +2,7 @@
 // Generated from PRD #256 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 256, "name": "政务新媒体发布“三审三校”", "domain": "10", "pain": "稿件提交、错敏词检测、三级领导签发留痕", "base": "Flowable + Dify", "arch": "admin", "features": ["稿件提交", "错敏词检测", "三级领导签发留痕"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"], ["Dify", "https://github.com/langgenius/dify"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 256, "name": "政务新媒体发布“三审三校”", "domain": "10", "pain": "稿件提交、错敏词检测、三级领导签发留痕", "base": "Senaite", "arch": "admin", "features": ["稿件提交", "错敏词检测", "三级领导签发留痕"], "oss": [["Senaite", "https://github.com/senaite/senaite.core"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

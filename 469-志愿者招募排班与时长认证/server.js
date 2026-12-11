@@ -2,7 +2,7 @@
 // Generated from PRD #469 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 469, "name": "志愿者招募、排班与时长认证", "domain": "19", "pain": "活动报名、现场签到签退、一键导出志愿证明", "base": "Next.js + PDF 模板", "arch": "booking", "features": ["活动报名", "现场签到签退", "一键导出志愿证明"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 469, "name": "志愿者招募、排班与时长认证", "domain": "19", "pain": "活动报名、现场签到签退、一键导出志愿证明", "base": "Tendenci", "arch": "booking", "features": ["活动报名", "现场签到签退", "一键导出志愿证明"], "oss": [["Tendenci", "https://github.com/tendenci/tendenci"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #62 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 62, "name": "医院科研伦理审查系统", "domain": "03", "pain": "临床试验方案提交、伦理委员盲审投票、批件生成", "base": "JeecgBoot + 工作流", "arch": "form", "features": ["临床试验方案提交", "伦理委员盲审投票", "批件生成"], "oss": [["JeecgBoot", "https://github.com/jeecgboot/JeecgBoot"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 62, "name": "医院科研伦理审查系统", "domain": "03", "pain": "临床试验方案提交、伦理委员盲审投票、批件生成", "base": "OpenClinica", "arch": "form", "features": ["临床试验方案提交", "伦理委员盲审投票", "批件生成"], "oss": [["OpenClinica", "https://github.com/OpenClinica/OpenClinica"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

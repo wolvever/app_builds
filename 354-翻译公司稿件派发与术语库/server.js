@@ -2,7 +2,7 @@
 // Generated from PRD #354 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 354, "name": "翻译公司稿件派发与术语库", "domain": "14", "pain": "客户专属术语表、译员接单与字数结算", "base": "Directus", "arch": "knowledge", "features": ["客户专属术语表", "译员接单与字数结算"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 354, "name": "翻译公司稿件派发与术语库", "domain": "14", "pain": "客户专属术语表、译员接单与字数结算", "base": "MediaWiki", "arch": "knowledge", "features": ["客户专属术语表", "译员接单与字数结算"], "oss": [["MediaWiki", "https://github.com/wikimedia/mediawiki"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

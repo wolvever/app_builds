@@ -2,7 +2,7 @@
 // Generated from PRD #82 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 82, "name": "生产异常安灯（Andon）呼叫", "domain": "04", "pain": "缺料/设备/品质一键呼叫、响应计时与升级推送", "base": "Next.js + WebSocket 大屏", "arch": "dashboard", "features": ["缺料/设备/品质一键呼叫", "响应计时与升级推送"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 82, "name": "生产异常安灯（Andon）呼叫", "domain": "04", "pain": "缺料/设备/品质一键呼叫、响应计时与升级推送", "base": "ThingsBoard", "arch": "dashboard", "features": ["缺料/设备/品质一键呼叫", "响应计时与升级推送"], "oss": [["ThingsBoard", "https://github.com/thingsboard/thingsboard"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #4 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 4, "name": "大型科研仪器预约与计费", "domain": "01", "pain": "校内外不同费率、课题组经费扣款、准入培训校验", "base": "Cal.com 二开 / 预约模板", "arch": "booking", "features": ["校内外不同费率", "课题组经费扣款", "准入培训校验"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 4, "name": "大型科研仪器预约与计费", "domain": "01", "pain": "校内外不同费率、课题组经费扣款、准入培训校验", "base": "Cal.com", "arch": "booking", "features": ["校内外不同费率", "课题组经费扣款", "准入培训校验"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

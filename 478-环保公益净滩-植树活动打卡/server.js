@@ -2,7 +2,7 @@
 // Generated from PRD #478 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 478, "name": "环保公益净滩/植树活动打卡", "domain": "19", "pain": "地图标记清理点、称重统计垃圾量、生成公益海报", "base": "Next.js + 地图模板", "arch": "mobile", "features": ["地图标记清理点", "称重统计垃圾量", "生成公益海报"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 478, "name": "环保公益净滩/植树活动打卡", "domain": "19", "pain": "地图标记清理点、称重统计垃圾量、生成公益海报", "base": "alf.io", "arch": "mobile", "features": ["地图标记清理点", "称重统计垃圾量", "生成公益海报"], "oss": [["alf.io", "https://github.com/alfio-event/alf.io"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

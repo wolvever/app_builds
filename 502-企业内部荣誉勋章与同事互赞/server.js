@@ -2,7 +2,7 @@
 // Generated from PRD #502 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 502, "name": "企业内部荣誉勋章与同事互赞", "domain": "20", "pain": "价值观积分互赠、月底兑换公司周边或调休券", "base": "Next.js + Supabase", "arch": "admin", "features": ["价值观积分互赠", "月底兑换公司周边或调休券"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 502, "name": "企业内部荣誉勋章与同事互赞", "domain": "20", "pain": "价值观积分互赠、月底兑换公司周边或调休券", "base": "Budibase", "arch": "admin", "features": ["价值观积分互赠", "月底兑换公司周边或调休券"], "oss": [["Budibase", "https://github.com/Budibase/budibase"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

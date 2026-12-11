@@ -2,7 +2,7 @@
 // Generated from PRD #218 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 218, "name": "银行网点营销物料与积分礼品", "domain": "09", "pain": "支行礼品领用、大客户赠送审批与核销", "base": "Snipe-IT 改造 / RuoYi", "arch": "admin", "features": ["支行礼品领用", "大客户赠送审批与核销"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"], ["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 218, "name": "银行网点营销物料与积分礼品", "domain": "09", "pain": "支行礼品领用、大客户赠送审批与核销", "base": "Mautic", "arch": "admin", "features": ["支行礼品领用", "大客户赠送审批与核销"], "oss": [["Mautic", "https://github.com/mautic/mautic"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

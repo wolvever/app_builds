@@ -2,7 +2,7 @@
 // Generated from PRD #32 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 32, "name": "校车路线与乘车点名系统", "domain": "02", "pain": "站点排班、请假同步、家长端发车通知", "base": "Next.js H5 + 地图模板", "arch": "booking", "features": ["站点排班", "请假同步", "家长端发车通知"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 32, "name": "校车路线与乘车点名系统", "domain": "02", "pain": "站点排班、请假同步、家长端发车通知", "base": "n8n", "arch": "booking", "features": ["站点排班", "请假同步", "家长端发车通知"], "oss": [["n8n", "https://github.com/n8n-io/n8n"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

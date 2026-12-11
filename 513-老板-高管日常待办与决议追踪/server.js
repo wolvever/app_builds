@@ -2,7 +2,7 @@
 // Generated from PRD #513 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 513, "name": "老板/高管日常待办与决议追踪", "domain": "20", "pain": "晨会/周会决议事项拆解、责任人进度打卡", "base": "Teable / NocoBase", "arch": "mobile", "features": ["晨会/周会决议事项拆解", "责任人进度打卡"], "oss": [["Teable", "https://github.com/teableio/teable"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 513, "name": "老板/高管日常待办与决议追踪", "domain": "20", "pain": "晨会/周会决议事项拆解、责任人进度打卡", "base": "BullMQ", "arch": "mobile", "features": ["晨会/周会决议事项拆解", "责任人进度打卡"], "oss": [["BullMQ", "https://github.com/taskforcesh/bullmq"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

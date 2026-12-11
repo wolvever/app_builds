@@ -2,7 +2,7 @@
 // Generated from PRD #260 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 260, "name": "农产品“一物一码”溯源门户", "domain": "11", "pain": "消费者扫码看种植基地、检测报告与采收批次", "base": "Strapi + Next.js 溯源模板", "arch": "portal", "features": ["消费者扫码看种植基地", "检测报告与采收批次"], "oss": [["Strapi", "https://github.com/strapi/strapi"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 260, "name": "农产品“一物一码”溯源门户", "domain": "11", "pain": "消费者扫码看种植基地、检测报告与采收批次", "base": "farmOS", "arch": "portal", "features": ["消费者扫码看种植基地", "检测报告与采收批次"], "oss": [["farmOS", "https://github.com/farmOS/farmOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #462 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 462, "name": "外贸业务员提成与回款核销表", "domain": "18", "pain": "按实际收汇金额与利润率核算阶梯提成", "base": "RuoYi", "arch": "admin", "features": ["按实际收汇金额与利润率核算阶梯提成"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 462, "name": "外贸业务员提成与回款核销表", "domain": "18", "pain": "按实际收汇金额与利润率核算阶梯提成", "base": "eladmin", "arch": "admin", "features": ["按实际收汇金额与利润率核算阶梯提成"], "oss": [["eladmin", "https://github.com/elunez/eladmin"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

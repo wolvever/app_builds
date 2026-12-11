@@ -2,7 +2,7 @@
 // Generated from PRD #59 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 59, "name": "院感监控与消毒监测台账", "domain": "03", "pain": "空气/物表采样记录、超标整改闭环", "base": "NocoBase", "arch": "admin", "features": ["空气/物表采样记录", "超标整改闭环"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 59, "name": "院感监控与消毒监测台账", "domain": "03", "pain": "空气/物表采样记录、超标整改闭环", "base": "JeeSite", "arch": "admin", "features": ["空气/物表采样记录", "超标整改闭环"], "oss": [["JeeSite", "https://github.com/thinkgem/jeesite"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

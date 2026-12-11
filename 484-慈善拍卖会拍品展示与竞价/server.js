@@ -2,7 +2,7 @@
 // Generated from PRD #484 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 484, "name": "慈善拍卖会拍品展示与竞价", "domain": "19", "pain": "线下/线上同步出价、成交确认单生成", "base": "Next.js 实时模板", "arch": "admin", "features": ["线下/线上同步出价", "成交确认单生成"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 484, "name": "慈善拍卖会拍品展示与竞价", "domain": "19", "pain": "线下/线上同步出价、成交确认单生成", "base": "n8n", "arch": "admin", "features": ["线下/线上同步出价", "成交确认单生成"], "oss": [["n8n", "https://github.com/n8n-io/n8n"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

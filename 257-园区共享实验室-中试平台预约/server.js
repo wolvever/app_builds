@@ -2,7 +2,7 @@
 // Generated from PRD #257 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 257, "name": "园区共享实验室/中试平台预约", "domain": "10", "pain": "设备机时预约、测试费补贴券抵扣", "base": "Cal.com + NocoBase", "arch": "booking", "features": ["设备机时预约", "测试费补贴券抵扣"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 257, "name": "园区共享实验室/中试平台预约", "domain": "10", "pain": "设备机时预约、测试费补贴券抵扣", "base": "LibreNMS", "arch": "booking", "features": ["设备机时预约", "测试费补贴券抵扣"], "oss": [["LibreNMS", "https://github.com/librenms/librenms"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

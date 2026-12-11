@@ -2,7 +2,7 @@
 // Generated from PRD #436 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 436, "name": "内部 Design System 组件规范站", "domain": "17", "pain": "设计规范、图标库、品牌色值下载门户", "base": "Strapi / Next.js", "arch": "portal", "features": ["设计规范", "图标库", "品牌色值下载门户"], "oss": [["Strapi", "https://github.com/strapi/strapi"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 436, "name": "内部 Design System 组件规范站", "domain": "17", "pain": "设计规范、图标库、品牌色值下载门户", "base": "VuePress", "arch": "portal", "features": ["设计规范", "图标库", "品牌色值下载门户"], "oss": [["VuePress", "https://github.com/vuejs/vuepress"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

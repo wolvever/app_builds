@@ -2,7 +2,7 @@
 // Generated from PRD #73 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 73, "name": "月子中心房态与母婴护理", "domain": "03", "pain": "房间预订、月嫂排班、宝宝黄疸/体重曲线", "base": "Cal.com + Directus", "arch": "booking", "features": ["房间预订", "月嫂排班", "宝宝黄疸/体重曲线"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"], ["Directus", "https://github.com/directus/directus"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 73, "name": "月子中心房态与母婴护理", "domain": "03", "pain": "房间预订、月嫂排班、宝宝黄疸/体重曲线", "base": "QloApps", "arch": "booking", "features": ["房间预订", "月嫂排班", "宝宝黄疸/体重曲线"], "oss": [["QloApps", "https://github.com/Qloapps/QloApps"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

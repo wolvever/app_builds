@@ -2,7 +2,7 @@
 // Generated from PRD #138 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 138, "name": "物业工程部设备房巡检系统", "domain": "06", "pain": "配电房/水泵房/电梯机房二维码巡检与抄表", "base": "RuoYi H5", "arch": "mobile", "features": ["配电房/水泵房/电梯机房二维码巡检与抄表"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 138, "name": "物业工程部设备房巡检系统", "domain": "06", "pain": "配电房/水泵房/电梯机房二维码巡检与抄表", "base": "Zabbix", "arch": "dashboard", "features": ["配电房/水泵房/电梯机房二维码巡检与抄表"], "oss": [["Zabbix", "https://github.com/zabbix/zabbix"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

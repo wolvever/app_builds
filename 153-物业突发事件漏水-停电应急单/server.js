@@ -2,7 +2,7 @@
 // Generated from PRD #153 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 153, "name": "物业突发事件（漏水/停电）应急单", "domain": "06", "pain": "快速建单、通知受影响楼栋、处理进度播报", "base": "Appsmith", "arch": "admin", "features": ["快速建单", "通知受影响楼栋", "处理进度播报"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 153, "name": "物业突发事件（漏水/停电）应急单", "domain": "06", "pain": "快速建单、通知受影响楼栋、处理进度播报", "base": "Novu", "arch": "admin", "features": ["快速建单", "通知受影响楼栋", "处理进度播报"], "oss": [["Novu", "https://github.com/novuhq/novu"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

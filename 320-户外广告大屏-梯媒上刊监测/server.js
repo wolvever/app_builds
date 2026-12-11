@@ -2,7 +2,7 @@
 // Generated from PRD #320 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 320, "name": "户外广告（大屏/梯媒）上刊监测", "domain": "13", "pain": "监播人员实地拍照打卡、自动生成客户结案报告", "base": "Next.js H5 + PDF", "arch": "dashboard", "features": ["监播人员实地拍照打卡", "自动生成客户结案报告"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 320, "name": "户外广告（大屏/梯媒）上刊监测", "domain": "13", "pain": "监播人员实地拍照打卡、自动生成客户结案报告", "base": "GoView", "arch": "dashboard", "features": ["监播人员实地拍照打卡", "自动生成客户结案报告"], "oss": [["GoView", "https://github.com/dromara/go-view"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

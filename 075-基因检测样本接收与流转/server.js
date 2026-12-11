@@ -2,7 +2,7 @@
 // Generated from PRD #75 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 75, "name": "基因检测样本接收与流转", "domain": "03", "pain": "样本管扫码、质检退样、报告生成进度查询", "base": "NocoBase + 门户模板", "arch": "portal", "features": ["样本管扫码", "质检退样", "报告生成进度查询"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 75, "name": "基因检测样本接收与流转", "domain": "03", "pain": "样本管扫码、质检退样、报告生成进度查询", "base": "Senaite", "arch": "admin", "features": ["样本管扫码", "质检退样", "报告生成进度查询"], "oss": [["Senaite", "https://github.com/senaite/senaite.core"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

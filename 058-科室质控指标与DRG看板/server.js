@@ -2,7 +2,7 @@
 // Generated from PRD #58 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 58, "name": "科室质控指标与 DRG 看板", "domain": "03", "pain": "各科病案首页指标监控、超支预警", "base": "Metabase / Superset", "arch": "dashboard", "features": ["各科病案首页指标监控", "超支预警"], "oss": [["Metabase", "https://github.com/metabase/metabase"], ["Apache Superset", "https://github.com/apache/superset"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 58, "name": "科室质控指标与 DRG 看板", "domain": "03", "pain": "各科病案首页指标监控、超支预警", "base": "Grafana", "arch": "dashboard", "features": ["各科病案首页指标监控", "超支预警"], "oss": [["Grafana", "https://github.com/grafana/grafana"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

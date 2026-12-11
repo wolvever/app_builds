@@ -2,7 +2,7 @@
 // Generated from PRD #270 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 270, "name": "农产品地理标志授权用标管理", "domain": "11", "pain": "合作企业申领防伪标数量审批、防超量印制", "base": "RuoYi", "arch": "admin", "features": ["合作企业申领防伪标数量审批", "防超量印制"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 270, "name": "农产品地理标志授权用标管理", "domain": "11", "pain": "合作企业申领防伪标数量审批、防超量印制", "base": "Camunda", "arch": "admin", "features": ["合作企业申领防伪标数量审批", "防超量印制"], "oss": [["Camunda", "https://github.com/camunda/camunda-bpm-platform"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

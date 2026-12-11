@@ -2,7 +2,7 @@
 // Generated from PRD #347 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 347, "name": "律所非诉尽调（DD）资料室", "domain": "14", "pain": "客户按目录上传文件、律师标注缺失与审阅意见", "base": "Next.js + Supabase", "arch": "admin", "features": ["客户按目录上传文件", "律师标注缺失与审阅意见"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 347, "name": "律所非诉尽调（DD）资料室", "domain": "14", "pain": "客户按目录上传文件、律师标注缺失与审阅意见", "base": "Consul", "arch": "portal", "features": ["客户按目录上传文件", "律师标注缺失与审阅意见"], "oss": [["Consul", "https://github.com/consuldemocracy/consuldemocracy"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

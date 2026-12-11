@@ -2,7 +2,7 @@
 // Generated from PRD #174 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 174, "name": "承运商 KPI 月度考核门户", "domain": "07", "pain": "准点率/破损率/回单率自动打分与排名", "base": "Metabase + 门户", "arch": "dashboard", "features": ["准点率/破损率/回单率自动打分与排名"], "oss": [["Metabase", "https://github.com/metabase/metabase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 174, "name": "承运商 KPI 月度考核门户", "domain": "07", "pain": "准点率/破损率/回单率自动打分与排名", "base": "Hugo", "arch": "portal", "features": ["准点率/破损率/回单率自动打分与排名"], "oss": [["Hugo", "https://github.com/gohugoio/hugo"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #336 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 336, "name": "律所利益冲突（利冲）检索系统", "domain": "14", "pain": "案源立案前全所检索原被告/关联方、合规留痕", "base": "RuoYi + 全文检索", "arch": "admin", "features": ["案源立案前全所检索原被告/关联方", "合规留痕"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 336, "name": "律所利益冲突（利冲）检索系统", "domain": "14", "pain": "案源立案前全所检索原被告/关联方、合规留痕", "base": "Akaunting", "arch": "admin", "features": ["案源立案前全所检索原被告/关联方", "合规留痕"], "oss": [["Akaunting", "https://github.com/akaunting/akaunting"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #106 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 106, "name": "危化品出入库双人核验台账", "domain": "05", "pain": "易制毒/易制爆合规报表、实时库存预警", "base": "RuoYi", "arch": "admin", "features": ["易制毒/易制爆合规报表", "实时库存预警"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 106, "name": "危化品出入库双人核验台账", "domain": "05", "pain": "易制毒/易制爆合规报表、实时库存预警", "base": "Apache Superset", "arch": "dashboard", "features": ["易制毒/易制爆合规报表", "实时库存预警"], "oss": [["Apache Superset", "https://github.com/apache/superset"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

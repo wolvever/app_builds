@@ -2,7 +2,7 @@
 // Generated from PRD #95 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 95, "name": "供应商准入与年度绩效考评", "domain": "04", "pain": "交期/品质/价格加权打分、整改通知书生成", "base": "NocoBase", "arch": "admin", "features": ["交期/品质/价格加权打分", "整改通知书生成"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 95, "name": "供应商准入与年度绩效考评", "domain": "04", "pain": "交期/品质/价格加权打分、整改通知书生成", "base": "listmonk", "arch": "admin", "features": ["交期/品质/价格加权打分", "整改通知书生成"], "oss": [["listmonk", "https://github.com/knadh/listmonk"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

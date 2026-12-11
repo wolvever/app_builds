@@ -2,7 +2,7 @@
 // Generated from PRD #45 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 45, "name": "图书漂流与班级图书角", "domain": "02", "pain": "扫码借阅、阅读打卡积分、班级排行榜", "base": "Next.js + Supabase", "arch": "mobile", "features": ["扫码借阅", "阅读打卡积分", "班级排行榜"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 45, "name": "图书漂流与班级图书角", "domain": "02", "pain": "扫码借阅、阅读打卡积分、班级排行榜", "base": "SLiMS", "arch": "mobile", "features": ["扫码借阅", "阅读打卡积分", "班级排行榜"], "oss": [["SLiMS", "https://github.com/slims/slims9_bulian"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

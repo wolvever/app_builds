@@ -2,7 +2,7 @@
 // Generated from PRD #447 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 447, "name": "外贸验货预约与质检报告库", "domain": "18", "pain": "客户指定第三方验货排期、验货问题整改留档", "base": "Cal.com + Directus", "arch": "booking", "features": ["客户指定第三方验货排期", "验货问题整改留档"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"], ["Directus", "https://github.com/directus/directus"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 447, "name": "外贸验货预约与质检报告库", "domain": "18", "pain": "客户指定第三方验货排期、验货问题整改留档", "base": "Krayin", "arch": "booking", "features": ["客户指定第三方验货排期", "验货问题整改留档"], "oss": [["Krayin", "https://github.com/krayin/laravel-crm"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

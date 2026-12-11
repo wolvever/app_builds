@@ -2,7 +2,7 @@
 // Generated from PRD #501 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 501, "name": "公司班车/拼车互助平台", "domain": "20", "pain": "员工发布顺风车路线、公司班车实时位置与满载率", "base": "Next.js H5", "arch": "mobile", "features": ["员工发布顺风车路线", "公司班车实时位置与满载率"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 501, "name": "公司班车/拼车互助平台", "domain": "20", "pain": "员工发布顺风车路线、公司班车实时位置与满载率", "base": "NodeBB", "arch": "portal", "features": ["员工发布顺风车路线", "公司班车实时位置与满载率"], "oss": [["NodeBB", "https://github.com/NodeBB/NodeBB"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

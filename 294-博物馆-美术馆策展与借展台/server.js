@@ -2,7 +2,7 @@
 // Generated from PRD #294 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 294, "name": "博物馆/美术馆策展与借展台", "domain": "12", "pain": "展品保险估值、温湿度要求、借展合同与物流", "base": "NocoBase", "arch": "admin", "features": ["展品保险估值", "温湿度要求", "借展合同与物流"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 294, "name": "博物馆/美术馆策展与借展台", "domain": "12", "pain": "展品保险估值、温湿度要求、借展合同与物流", "base": "DocuSeal", "arch": "admin", "features": ["展品保险估值", "温湿度要求", "借展合同与物流"], "oss": [["DocuSeal", "https://github.com/docusealco/docuseal"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

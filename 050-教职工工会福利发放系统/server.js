@@ -2,7 +2,7 @@
 // Generated from PRD #50 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 50, "name": "教职工工会福利发放系统", "domain": "02", "pain": "节假日礼包自选、地址收集、发放核销", "base": "Next.js 轻量选品模板", "arch": "admin", "features": ["节假日礼包自选", "地址收集", "发放核销"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 50, "name": "教职工工会福利发放系统", "domain": "02", "pain": "节假日礼包自选、地址收集、发放核销", "base": "OhMyForm", "arch": "form", "features": ["节假日礼包自选", "地址收集", "发放核销"], "oss": [["OhMyForm", "https://github.com/ohmyform/ohmyform"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

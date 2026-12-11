@@ -2,7 +2,7 @@
 // Generated from PRD #155 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 155, "name": "仓库月台预约与车辆调度", "domain": "07", "pain": "承运商预约装卸时段、防门口大排长龙", "base": "Cal.com 改造 / Next.js", "arch": "booking", "features": ["承运商预约装卸时段", "防门口大排长龙"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 155, "name": "仓库月台预约与车辆调度", "domain": "07", "pain": "承运商预约装卸时段、防门口大排长龙", "base": "Apache Airflow", "arch": "booking", "features": ["承运商预约装卸时段", "防门口大排长龙"], "oss": [["Apache Airflow", "https://github.com/apache/airflow"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

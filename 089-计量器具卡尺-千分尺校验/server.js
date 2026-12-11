@@ -2,7 +2,7 @@
 // Generated from PRD #89 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 89, "name": "计量器具（卡尺/千分尺）校验", "domain": "04", "pain": "外校周期提醒、借用人追踪、不合格停用标识", "base": "Snipe-IT / NocoBase", "arch": "admin", "features": ["外校周期提醒", "借用人追踪", "不合格停用标识"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 89, "name": "计量器具（卡尺/千分尺）校验", "domain": "04", "pain": "外校周期提醒、借用人追踪、不合格停用标识", "base": "ERPNext", "arch": "admin", "features": ["外校周期提醒", "借用人追踪", "不合格停用标识"], "oss": [["ERPNext", "https://github.com/frappe/erpnext"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

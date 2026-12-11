@@ -2,7 +2,7 @@
 // Generated from PRD #36 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 36, "name": "家长开放日与家长会预约", "domain": "02", "pain": "分时段预约、签到核销、会后满意度收集", "base": "Next.js + Formbricks", "arch": "booking", "features": ["分时段预约", "签到核销", "会后满意度收集"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 36, "name": "家长开放日与家长会预约", "domain": "02", "pain": "分时段预约、签到核销、会后满意度收集", "base": "Formbricks", "arch": "booking", "features": ["分时段预约", "签到核销", "会后满意度收集"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #165 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 165, "name": "退货逆向物流质检分拣台", "domain": "07", "pain": "退回包裹扫码、判责（良品/次品/报废）、入库", "base": "Appsmith + 扫码模板", "arch": "admin", "features": ["退回包裹扫码", "判责（良品/次品/报废）", "入库"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 165, "name": "退货逆向物流质检分拣台", "domain": "07", "pain": "退回包裹扫码、判责（良品/次品/报废）、入库", "base": "JeecgBoot", "arch": "admin", "features": ["退回包裹扫码", "判责（良品/次品/报废）", "入库"], "oss": [["JeecgBoot", "https://github.com/jeecgboot/JeecgBoot"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

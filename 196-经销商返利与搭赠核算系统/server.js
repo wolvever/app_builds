@@ -2,7 +2,7 @@
 // Generated from PRD #196 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 196, "name": "经销商返利与搭赠核算系统", "domain": "08", "pain": "阶梯返点、季度目标达成率、返利池余额查询", "base": "RuoYi + 计算模板", "arch": "admin", "features": ["阶梯返点", "季度目标达成率", "返利池余额查询"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 196, "name": "经销商返利与搭赠核算系统", "domain": "08", "pain": "阶梯返点、季度目标达成率、返利池余额查询", "base": "Saleor", "arch": "admin", "features": ["阶梯返点", "季度目标达成率", "返利池余额查询"], "oss": [["Saleor", "https://github.com/saleor/saleor"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

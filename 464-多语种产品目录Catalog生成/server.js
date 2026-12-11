@@ -2,7 +2,7 @@
 // Generated from PRD #464 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 464, "name": "多语种产品目录（Catalog）生成", "domain": "18", "pain": "勾选产品自动生成英/西/阿/俄语 PDF 电子画册", "base": "Next.js + PDF 模板", "arch": "admin", "features": ["勾选产品自动生成英/西/阿/俄语 PDF 电子画册"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 464, "name": "多语种产品目录（Catalog）生成", "domain": "18", "pain": "勾选产品自动生成英/西/阿/俄语 PDF 电子画册", "base": "eladmin", "arch": "admin", "features": ["勾选产品自动生成英/西/阿/俄语 PDF 电子画册"], "oss": [["eladmin", "https://github.com/elunez/eladmin"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

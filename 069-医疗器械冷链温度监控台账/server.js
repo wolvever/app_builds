@@ -2,7 +2,7 @@
 // Generated from PRD #69 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 69, "name": "医疗器械冷链温度监控台账", "domain": "03", "pain": "冰箱温度每日录入/报警处理记录、药监迎检", "base": "Directus + 告警模板", "arch": "admin", "features": ["冰箱温度每日录入/报警处理记录", "药监迎检"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 69, "name": "医疗器械冷链温度监控台账", "domain": "03", "pain": "冰箱温度每日录入/报警处理记录、药监迎检", "base": "NocoBase", "arch": "admin", "features": ["冰箱温度每日录入/报警处理记录", "药监迎检"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

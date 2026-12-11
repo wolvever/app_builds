@@ -2,7 +2,7 @@
 // Generated from PRD #348 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 348, "name": "破产管理人债权申报与审核", "domain": "14", "pain": "债权人在线申报、管理人初审/复核、债权表导出", "base": "RuoYi + 门户模板", "arch": "portal", "features": ["债权人在线申报", "管理人初审/复核", "债权表导出"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 348, "name": "破产管理人债权申报与审核", "domain": "14", "pain": "债权人在线申报、管理人初审/复核、债权表导出", "base": "Halo", "arch": "portal", "features": ["债权人在线申报", "管理人初审/复核", "债权表导出"], "oss": [["Halo", "https://github.com/halo-dev/halo"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #480 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 480, "name": "行业协会投诉与纠纷调解台", "domain": "19", "pain": "消费者/企业提交调解申请、调解员派单与结案", "base": "GLPI / Flowable", "arch": "admin", "features": ["消费者/企业提交调解申请", "调解员派单与结案"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"], ["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 480, "name": "行业协会投诉与纠纷调解台", "domain": "19", "pain": "消费者/企业提交调解申请、调解员派单与结案", "base": "Zammad", "arch": "admin", "features": ["消费者/企业提交调解申请", "调解员派单与结案"], "oss": [["Zammad", "https://github.com/zammad/zammad"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

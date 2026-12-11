@@ -2,7 +2,7 @@
 // Generated from PRD #290 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 290, "name": "精品民宿/营地非标活动预约", "domain": "12", "pain": "露营天幕/围炉煮茶/桨板分时段预订与核销", "base": "Cal.com 改造", "arch": "booking", "features": ["露营天幕/围炉煮茶/桨板分时段预订与核销"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 290, "name": "精品民宿/营地非标活动预约", "domain": "12", "pain": "露营天幕/围炉煮茶/桨板分时段预订与核销", "base": "QloApps", "arch": "booking", "features": ["露营天幕/围炉煮茶/桨板分时段预订与核销"], "oss": [["QloApps", "https://github.com/Qloapps/QloApps"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

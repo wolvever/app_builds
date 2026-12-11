@@ -2,7 +2,7 @@
 // Generated from PRD #151 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 151, "name": "商业综合体商户营业额上报", "domain": "06", "pain": "联营扣点商户每日报数、抽成租金自动核算", "base": "Directus + H5 表单", "arch": "mobile", "features": ["联营扣点商户每日报数", "抽成租金自动核算"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 151, "name": "商业综合体商户营业额上报", "domain": "06", "pain": "联营扣点商户每日报数、抽成租金自动核算", "base": "Gin-Vue-Admin", "arch": "admin", "features": ["联营扣点商户每日报数", "抽成租金自动核算"], "oss": [["Gin-Vue-Admin", "https://github.com/flipped-aurora/gin-vue-admin"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

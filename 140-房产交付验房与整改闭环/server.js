@@ -2,7 +2,7 @@
 // Generated from PRD #140 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 140, "name": "房产交付验房与整改闭环", "domain": "06", "pain": "业主扫码报问题、地产/总包分责派单、销项率", "base": "Appsmith 移动端", "arch": "mobile", "features": ["业主扫码报问题", "地产/总包分责派单", "销项率"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 140, "name": "房产交付验房与整改闭环", "domain": "06", "pain": "业主扫码报问题、地产/总包分责派单、销项率", "base": "PropertyWebBuilder", "arch": "portal", "features": ["业主扫码报问题", "地产/总包分责派单", "销项率"], "oss": [["PropertyWebBuilder", "https://github.com/etewiah/property_web_builder"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

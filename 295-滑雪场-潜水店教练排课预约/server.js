@@ -2,7 +2,7 @@
 // Generated from PRD #295 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 295, "name": "滑雪场/潜水店教练排课预约", "domain": "12", "pain": "教练等级定价、时段预约、装备租借归还", "base": "Cal.com + Snipe-IT", "arch": "booking", "features": ["教练等级定价", "时段预约", "装备租借归还"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"], ["Snipe-IT", "https://github.com/grokability/snipe-it"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 295, "name": "滑雪场/潜水店教练排课预约", "domain": "12", "pain": "教练等级定价、时段预约、装备租借归还", "base": "MRBS", "arch": "booking", "features": ["教练等级定价", "时段预约", "装备租借归还"], "oss": [["MRBS", "https://github.com/meeting-room-booking-system/mrbs"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #164 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 164, "name": "仓库临时工/小时工结算", "domain": "07", "pain": "扫码上下班、按件/按时计薪、劳务公司对账", "base": "RuoYi 轻量版", "arch": "admin", "features": ["扫码上下班", "按件/按时计薪", "劳务公司对账"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 164, "name": "仓库临时工/小时工结算", "domain": "07", "pain": "扫码上下班、按件/按时计薪、劳务公司对账", "base": "JeecgBoot", "arch": "admin", "features": ["扫码上下班", "按件/按时计薪", "劳务公司对账"], "oss": [["JeecgBoot", "https://github.com/jeecgboot/JeecgBoot"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

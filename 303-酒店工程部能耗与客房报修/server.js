@@ -2,7 +2,7 @@
 // Generated from PRD #303 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 303, "name": "酒店工程部能耗与客房报修", "domain": "12", "pain": "客房扫码报修、维修工抢单、配件库存扣减", "base": "GLPI / Appsmith", "arch": "admin", "features": ["客房扫码报修", "维修工抢单", "配件库存扣减"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"], ["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 303, "name": "酒店工程部能耗与客房报修", "domain": "12", "pain": "客房扫码报修、维修工抢单、配件库存扣减", "base": "Home Assistant", "arch": "dashboard", "features": ["客房扫码报修", "维修工抢单", "配件库存扣减"], "oss": [["Home Assistant", "https://github.com/home-assistant/core"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

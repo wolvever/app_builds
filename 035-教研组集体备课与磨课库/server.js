@@ -2,7 +2,7 @@
 // Generated from PRD #35 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 35, "name": "教研组集体备课与磨课库", "domain": "02", "pain": "教案版本管理、听课评课打分表定制", "base": "Wiki.js / Outline", "arch": "knowledge", "features": ["教案版本管理", "听课评课打分表定制"], "oss": [["Wiki.js", "https://github.com/requarks/wiki"], ["Outline", "https://github.com/outline/outline"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 35, "name": "教研组集体备课与磨课库", "domain": "02", "pain": "教案版本管理、听课评课打分表定制", "base": "RuoYi", "arch": "admin", "features": ["教案版本管理", "听课评课打分表定制"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

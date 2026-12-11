@@ -2,7 +2,7 @@
 // Generated from PRD #420 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 420, "name": "线上故障复盘（Postmortem）库", "domain": "17", "pain": "故障定级、时间线、Action Item 整改追踪", "base": "Wiki.js + NocoBase", "arch": "knowledge", "features": ["故障定级", "时间线", "Action Item 整改追踪"], "oss": [["Wiki.js", "https://github.com/requarks/wiki"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 420, "name": "线上故障复盘（Postmortem）库", "domain": "17", "pain": "故障定级、时间线、Action Item 整改追踪", "base": "Appsmith", "arch": "admin", "features": ["故障定级", "时间线", "Action Item 整改追踪"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

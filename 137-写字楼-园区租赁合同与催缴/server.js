@@ -2,7 +2,7 @@
 // Generated from PRD #137 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 137, "name": "写字楼/园区租赁合同与催缴", "domain": "06", "pain": "免租期/递增率/物业费/水电公摊自定义算费", "base": "NocoBase + 账单模板", "arch": "admin", "features": ["免租期/递增率/物业费/水电公摊自定义算费"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 137, "name": "写字楼/园区租赁合同与催缴", "domain": "06", "pain": "免租期/递增率/物业费/水电公摊自定义算费", "base": "DocuSeal", "arch": "admin", "features": ["免租期/递增率/物业费/水电公摊自定义算费"], "oss": [["DocuSeal", "https://github.com/docusealco/docuseal"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #345 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 345, "name": "猎头保证期（Offer）追踪与回款", "domain": "14", "pain": "候选人入职满 3 个月提醒、尾款开票催收", "base": "NocoBase", "arch": "admin", "features": ["候选人入职满 3 个月提醒", "尾款开票催收"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 345, "name": "猎头保证期（Offer）追踪与回款", "domain": "14", "pain": "候选人入职满 3 个月提醒、尾款开票催收", "base": "OpenCATS", "arch": "admin", "features": ["候选人入职满 3 个月提醒", "尾款开票催收"], "oss": [["OpenCATS", "https://github.com/opencats/OpenCATS"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

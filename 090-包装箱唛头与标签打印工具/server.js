@@ -2,7 +2,7 @@
 // Generated from PRD #90 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 90, "name": "包装箱唛头与标签打印工具", "domain": "04", "pain": "按不同客户格式动态生成条码/二维码/箱贴 PDF", "base": "Next.js + 打印模板", "arch": "admin", "features": ["按不同客户格式动态生成条码/二维码/箱贴 PDF"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 90, "name": "包装箱唛头与标签打印工具", "domain": "04", "pain": "按不同客户格式动态生成条码/二维码/箱贴 PDF", "base": "Krayin", "arch": "admin", "features": ["按不同客户格式动态生成条码/二维码/箱贴 PDF"], "oss": [["Krayin", "https://github.com/krayin/laravel-crm"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

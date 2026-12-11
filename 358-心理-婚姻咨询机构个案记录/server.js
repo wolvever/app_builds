@@ -2,7 +2,7 @@
 // Generated from PRD #358 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 358, "name": "心理/婚姻咨询机构个案记录", "domain": "14", "pain": "严格权限隔离的咨询笔记、督导记录与排班", "base": "Directus + Cal.com", "arch": "booking", "features": ["严格权限隔离的咨询笔记", "督导记录与排班"], "oss": [["Directus", "https://github.com/directus/directus"], ["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 358, "name": "心理/婚姻咨询机构个案记录", "domain": "14", "pain": "严格权限隔离的咨询笔记、督导记录与排班", "base": "go-admin", "arch": "booking", "features": ["严格权限隔离的咨询笔记", "督导记录与排班"], "oss": [["go-admin", "https://github.com/go-admin-team/go-admin"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

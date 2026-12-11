@@ -2,7 +2,7 @@
 // Generated from PRD #435 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 435, "name": "游戏合服/开服计划与公告台", "domain": "17", "pain": "定时发布停服公告、补偿邮件配置审核", "base": "Appsmith", "arch": "admin", "features": ["定时发布停服公告", "补偿邮件配置审核"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 435, "name": "游戏合服/开服计划与公告台", "domain": "17", "pain": "定时发布停服公告、补偿邮件配置审核", "base": "o2oa", "arch": "admin", "features": ["定时发布停服公告", "补偿邮件配置审核"], "oss": [["o2oa", "https://github.com/o2oa/o2oa"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

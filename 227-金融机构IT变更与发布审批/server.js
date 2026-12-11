@@ -2,7 +2,7 @@
 // Generated from PRD #227 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 227, "name": "金融机构 IT 变更与发布审批", "domain": "09", "pain": "生产环境变更窗口申请、回滚预案审核", "base": "Flowable / GLPI", "arch": "admin", "features": ["生产环境变更窗口申请", "回滚预案审核"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"], ["GLPI", "https://github.com/glpi-project/glpi"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 227, "name": "金融机构 IT 变更与发布审批", "domain": "09", "pain": "生产环境变更窗口申请、回滚预案审核", "base": "Camunda", "arch": "admin", "features": ["生产环境变更窗口申请", "回滚预案审核"], "oss": [["Camunda", "https://github.com/camunda/camunda-bpm-platform"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

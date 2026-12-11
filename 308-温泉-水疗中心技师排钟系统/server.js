@@ -2,7 +2,7 @@
 // Generated from PRD #308 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 308, "name": "温泉/水疗中心技师排钟系统", "domain": "12", "pain": "技师轮钟/点钟排班、提成自动统计", "base": "Appsmith", "arch": "booking", "features": ["技师轮钟/点钟排班", "提成自动统计"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 308, "name": "温泉/水疗中心技师排钟系统", "domain": "12", "pain": "技师轮钟/点钟排班、提成自动统计", "base": "Metabase", "arch": "booking", "features": ["技师轮钟/点钟排班", "提成自动统计"], "oss": [["Metabase", "https://github.com/metabase/metabase"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

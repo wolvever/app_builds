@@ -2,7 +2,7 @@
 // Generated from PRD #410 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 410, "name": "药企供应链审计（QA）整改追踪", "domain": "16", "pain": "原料药/包材供应商现场审计缺陷项整改闭环", "base": "Flowable", "arch": "admin", "features": ["原料药/包材供应商现场审计缺陷项整改闭环"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 410, "name": "药企供应链审计（QA）整改追踪", "domain": "16", "pain": "原料药/包材供应商现场审计缺陷项整改闭环", "base": "Redmine", "arch": "admin", "features": ["原料药/包材供应商现场审计缺陷项整改闭环"], "oss": [["Redmine", "https://github.com/redmine/redmine"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

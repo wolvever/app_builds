@@ -2,7 +2,7 @@
 // Generated from PRD #20 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 20, "name": "学科竞赛报名与组队大厅", "domain": "01", "pain": "跨院组队、指导老师认领、获奖证明归档", "base": "Next.js + Supabase", "arch": "portal", "features": ["跨院组队", "指导老师认领", "获奖证明归档"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 20, "name": "学科竞赛报名与组队大厅", "domain": "01", "pain": "跨院组队、指导老师认领、获奖证明归档", "base": "Attendize", "arch": "portal", "features": ["跨院组队", "指导老师认领", "获奖证明归档"], "oss": [["Attendize", "https://github.com/Attendize/Attendize"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

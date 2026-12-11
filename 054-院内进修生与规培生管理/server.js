@@ -2,7 +2,7 @@
 // Generated from PRD #54 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 54, "name": "院内进修生与规培生管理", "domain": "03", "pain": "轮转科室排期、出科考试、带教老师评价", "base": "RuoYi", "arch": "form", "features": ["轮转科室排期", "出科考试", "带教老师评价"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 54, "name": "院内进修生与规培生管理", "domain": "03", "pain": "轮转科室排期、出科考试、带教老师评价", "base": "ILIAS", "arch": "form", "features": ["轮转科室排期", "出科考试", "带教老师评价"], "oss": [["ILIAS", "https://github.com/ILIAS-eLearning/ILIAS"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

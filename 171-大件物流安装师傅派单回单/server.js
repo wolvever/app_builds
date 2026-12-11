@@ -2,7 +2,7 @@
 // Generated from PRD #171 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 171, "name": "大件物流安装师傅派单回单", "domain": "07", "pain": "预约上门、安装完工拍照、客户电子签收", "base": "Next.js H5 + 电子签", "arch": "booking", "features": ["预约上门", "安装完工拍照", "客户电子签收"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 171, "name": "大件物流安装师傅派单回单", "domain": "07", "pain": "预约上门、安装完工拍照、客户电子签收", "base": "OpenSign", "arch": "booking", "features": ["预约上门", "安装完工拍照", "客户电子签收"], "oss": [["OpenSign", "https://github.com/OpenSignLabs/OpenSign"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

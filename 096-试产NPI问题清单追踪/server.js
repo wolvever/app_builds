@@ -2,7 +2,7 @@
 // Generated from PRD #96 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 96, "name": "试产（NPI）问题清单追踪", "domain": "04", "pain": "研发/工艺/生产跨部门拉通、问题关闭率统计", "base": "Directus / Plane（开源项目管理）", "arch": "admin", "features": ["研发/工艺/生产跨部门拉通", "问题关闭率统计"], "oss": [["Directus", "https://github.com/directus/directus"], ["Plane", "https://github.com/makeplane/plane"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 96, "name": "试产（NPI）问题清单追踪", "domain": "04", "pain": "研发/工艺/生产跨部门拉通、问题关闭率统计", "base": "Kimai", "arch": "admin", "features": ["研发/工艺/生产跨部门拉通", "问题关闭率统计"], "oss": [["Kimai", "https://github.com/kimai/kimai"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #65 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 65, "name": "康复中心训练计划与打卡", "domain": "03", "pain": "治疗师开具居家康复动作、患者视频打卡", "base": "Strapi + H5 模板", "arch": "portal", "features": ["治疗师开具居家康复动作", "患者视频打卡"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 65, "name": "康复中心训练计划与打卡", "domain": "03", "pain": "治疗师开具居家康复动作、患者视频打卡", "base": "MediaCMS", "arch": "portal", "features": ["治疗师开具居家康复动作", "患者视频打卡"], "oss": [["MediaCMS", "https://github.com/mediacms-io/mediacms"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

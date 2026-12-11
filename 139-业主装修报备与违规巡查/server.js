@@ -2,7 +2,7 @@
 // Generated from PRD #139 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 139, "name": "业主装修报备与违规巡查", "domain": "06", "pain": "装修押金、施工证办理、拆除承重墙巡查记录", "base": "NocoBase", "arch": "admin", "features": ["装修押金", "施工证办理", "拆除承重墙巡查记录"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 139, "name": "业主装修报备与违规巡查", "domain": "06", "pain": "装修押金、施工证办理、拆除承重墙巡查记录", "base": "openMAINT", "arch": "admin", "features": ["装修押金", "施工证办理", "拆除承重墙巡查记录"], "oss": [["openMAINT", "https://github.com/tecnoteca/openmaint"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

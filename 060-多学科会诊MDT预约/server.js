@@ -2,7 +2,7 @@
 // Generated from PRD #60 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 60, "name": "多学科会诊（MDT）预约", "domain": "03", "pain": "跨科专家时间协调、病历资料汇总、会诊纪要", "base": "Cal.com + Next.js", "arch": "booking", "features": ["跨科专家时间协调", "病历资料汇总", "会诊纪要"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 60, "name": "多学科会诊（MDT）预约", "domain": "03", "pain": "跨科专家时间协调、病历资料汇总、会诊纪要", "base": "LibreHealth EHR", "arch": "booking", "features": ["跨科专家时间协调", "病历资料汇总", "会诊纪要"], "oss": [["LibreHealth EHR", "https://github.com/LibreHealthIO/lh-ehr"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

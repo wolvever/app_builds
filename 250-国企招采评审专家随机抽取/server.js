@@ -2,7 +2,7 @@
 // Generated from PRD #250 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 250, "name": "国企招采评审专家随机抽取", "domain": "10", "pain": "按专业回避规则随机抽专家、短信通知与签到", "base": "Next.js + 算法模板", "arch": "admin", "features": ["按专业回避规则随机抽专家", "短信通知与签到"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 250, "name": "国企招采评审专家随机抽取", "domain": "10", "pain": "按专业回避规则随机抽专家、短信通知与签到", "base": "listmonk", "arch": "admin", "features": ["按专业回避规则随机抽专家", "短信通知与签到"], "oss": [["listmonk", "https://github.com/knadh/listmonk"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

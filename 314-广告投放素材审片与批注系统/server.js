@@ -2,7 +2,7 @@
 // Generated from PRD #314 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 314, "name": "广告投放素材审片与批注系统", "domain": "13", "pain": "视频时间轴打点评论、客户免登录在线确认", "base": "Next.js + 视频批注模板", "arch": "admin", "features": ["视频时间轴打点评论", "客户免登录在线确认"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 314, "name": "广告投放素材审片与批注系统", "domain": "13", "pain": "视频时间轴打点评论、客户免登录在线确认", "base": "Directus", "arch": "admin", "features": ["视频时间轴打点评论", "客户免登录在线确认"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

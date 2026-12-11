@@ -2,7 +2,7 @@
 // Generated from PRD #110 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 110, "name": "矿山/采石场过磅与运单核对", "domain": "05", "pain": "车牌/毛重/皮重记录、防作弊复核、运费结算", "base": "RuoYi + 硬件接口模板", "arch": "admin", "features": ["车牌/毛重/皮重记录", "防作弊复核", "运费结算"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 110, "name": "矿山/采石场过磅与运单核对", "domain": "05", "pain": "车牌/毛重/皮重记录、防作弊复核、运费结算", "base": "openEMS", "arch": "dashboard", "features": ["车牌/毛重/皮重记录", "防作弊复核", "运费结算"], "oss": [["openEMS", "https://github.com/OpenEMS/openems"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

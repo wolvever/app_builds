@@ -2,7 +2,7 @@
 // Generated from PRD #448 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 448, "name": "跨境电商多店铺资金与汇率台", "domain": "18", "pain": "汇总各收款工具余额、结汇汇率损益核算", "base": "Directus + Metabase", "arch": "dashboard", "features": ["汇总各收款工具余额", "结汇汇率损益核算"], "oss": [["Directus", "https://github.com/directus/directus"], ["Metabase", "https://github.com/metabase/metabase"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 448, "name": "跨境电商多店铺资金与汇率台", "domain": "18", "pain": "汇总各收款工具余额、结汇汇率损益核算", "base": "PrestaShop", "arch": "admin", "features": ["汇总各收款工具余额", "结汇汇率损益核算"], "oss": [["PrestaShop", "https://github.com/PrestaShop/PrestaShop"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

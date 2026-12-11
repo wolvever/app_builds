@@ -2,7 +2,7 @@
 // Generated from PRD #406 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 406, "name": "CRO 项目里程碑与开票追踪", "domain": "16", "pain": "首例入组/锁库/总结报告节点触发财务开票", "base": "NocoBase", "arch": "admin", "features": ["首例入组/锁库/总结报告节点触发财务开票"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 406, "name": "CRO 项目里程碑与开票追踪", "domain": "16", "pain": "首例入组/锁库/总结报告节点触发财务开票", "base": "Leantime", "arch": "admin", "features": ["首例入组/锁库/总结报告节点触发财务开票"], "oss": [["Leantime", "https://github.com/Leantime/leantime"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #384 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 384, "name": "汽车报废拆解企业车辆进场台", "domain": "15", "pain": "车主证件核验、五大总成拆解拍照、补贴申领", "base": "RuoYi", "arch": "admin", "features": ["车主证件核验", "五大总成拆解拍照", "补贴申领"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 384, "name": "汽车报废拆解企业车辆进场台", "domain": "15", "pain": "车主证件核验、五大总成拆解拍照、补贴申领", "base": "Gin-Vue-Admin", "arch": "admin", "features": ["车主证件核验", "五大总成拆解拍照", "补贴申领"], "oss": [["Gin-Vue-Admin", "https://github.com/flipped-aurora/gin-vue-admin"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #31 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 31, "name": "实训室耗材与工具借还", "domain": "02", "pain": "汽修/数控/烹饪耗材领用、损坏赔偿登记", "base": "Snipe-IT / NocoBase", "arch": "admin", "features": ["汽修/数控/烹饪耗材领用", "损坏赔偿登记"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 31, "name": "实训室耗材与工具借还", "domain": "02", "pain": "汽修/数控/烹饪耗材领用、损坏赔偿登记", "base": "Snipe-IT", "arch": "admin", "features": ["汽修/数控/烹饪耗材领用", "损坏赔偿登记"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

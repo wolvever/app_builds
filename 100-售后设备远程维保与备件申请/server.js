@@ -2,7 +2,7 @@
 // Generated from PRD #100 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 100, "name": "售后设备远程维保与备件申请", "domain": "04", "pain": "客户扫码报修、工程师派单、保内/保外核价", "base": "GLPI / Appsmith", "arch": "admin", "features": ["客户扫码报修", "工程师派单", "保内/保外核价"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"], ["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 100, "name": "售后设备远程维保与备件申请", "domain": "04", "pain": "客户扫码报修、工程师派单、保内/保外核价", "base": "Twenty", "arch": "admin", "features": ["客户扫码报修", "工程师派单", "保内/保外核价"], "oss": [["Twenty", "https://github.com/twentyhq/twenty"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

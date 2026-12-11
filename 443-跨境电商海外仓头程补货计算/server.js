@@ -2,7 +2,7 @@
 // Generated from PRD #443 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 443, "name": "跨境电商海外仓头程补货计算", "domain": "18", "pain": "结合海运时效/日销/安全库存、自动算补货量", "base": "Next.js 计算模板", "arch": "admin", "features": ["结合海运时效/日销/安全库存", "自动算补货量"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 443, "name": "跨境电商海外仓头程补货计算", "domain": "18", "pain": "结合海运时效/日销/安全库存、自动算补货量", "base": "PrestaShop", "arch": "admin", "features": ["结合海运时效/日销/安全库存", "自动算补货量"], "oss": [["PrestaShop", "https://github.com/PrestaShop/PrestaShop"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

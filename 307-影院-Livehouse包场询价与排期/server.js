@@ -2,7 +2,7 @@
 // Generated from PRD #307 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 307, "name": "影院/Livehouse 包场询价与排期", "domain": "12", "pain": "企业包场/粉丝应援档期查询与自助报价", "base": "Next.js + Cal.com", "arch": "booking", "features": ["企业包场/粉丝应援档期查询与自助报价"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 307, "name": "影院/Livehouse 包场询价与排期", "domain": "12", "pain": "企业包场/粉丝应援档期查询与自助报价", "base": "Invoice Ninja", "arch": "booking", "features": ["企业包场/粉丝应援档期查询与自助报价"], "oss": [["Invoice Ninja", "https://github.com/invoiceninja/invoiceninja"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

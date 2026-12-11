@@ -2,7 +2,7 @@
 // Generated from PRD #357 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 357, "name": "留学中介文书修改与申请进度", "domain": "14", "pain": "选校清单、网申截止日提醒、文书版本对比", "base": "NocoBase + 门户", "arch": "portal", "features": ["选校清单", "网申截止日提醒", "文书版本对比"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 357, "name": "留学中介文书修改与申请进度", "domain": "14", "pain": "选校清单、网申截止日提醒、文书版本对比", "base": "Halo", "arch": "portal", "features": ["选校清单", "网申截止日提醒", "文书版本对比"], "oss": [["Halo", "https://github.com/halo-dev/halo"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

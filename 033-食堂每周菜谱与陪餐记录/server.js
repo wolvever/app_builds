@@ -2,7 +2,7 @@
 // Generated from PRD #33 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 33, "name": "食堂每周菜谱与陪餐记录", "domain": "02", "pain": "营养公示、校长/家长陪餐打分与食安留样记录", "base": "Strapi + 移动端表单", "arch": "portal", "features": ["营养公示", "校长/家长陪餐打分与食安留样记录"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 33, "name": "食堂每周菜谱与陪餐记录", "domain": "02", "pain": "营养公示、校长/家长陪餐打分与食安留样记录", "base": "Decidim", "arch": "portal", "features": ["营养公示", "校长/家长陪餐打分与食安留样记录"], "oss": [["Decidim", "https://github.com/decidim/decidim"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

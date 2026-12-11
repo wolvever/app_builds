@@ -2,7 +2,7 @@
 // Generated from PRD #459 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 459, "name": "外贸海运订舱与截单提醒看板", "domain": "18", "pain": "截港/截关/截 VGM 时间节点红绿灯预警", "base": "NocoBase + n8n", "arch": "dashboard", "features": ["截港/截关/截 VGM 时间节点红绿灯预警"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["n8n", "https://github.com/n8n-io/n8n"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 459, "name": "外贸海运订舱与截单提醒看板", "domain": "18", "pain": "截港/截关/截 VGM 时间节点红绿灯预警", "base": "Kanboard", "arch": "dashboard", "features": ["截港/截关/截 VGM 时间节点红绿灯预警"], "oss": [["Kanboard", "https://github.com/kanboard/kanboard"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

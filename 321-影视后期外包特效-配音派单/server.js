@@ -2,7 +2,7 @@
 // Generated from PRD #321 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 321, "name": "影视后期外包（特效/配音）派单", "domain": "13", "pain": "按镜头拆分任务、外包商交片审核与按秒结算", "base": "NocoBase", "arch": "admin", "features": ["按镜头拆分任务", "外包商交片审核与按秒结算"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 321, "name": "影视后期外包（特效/配音）派单", "domain": "13", "pain": "按镜头拆分任务、外包商交片审核与按秒结算", "base": "Plane", "arch": "admin", "features": ["按镜头拆分任务", "外包商交片审核与按秒结算"], "oss": [["Plane", "https://github.com/makeplane/plane"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #103 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 103, "name": "安全生产隐患随手拍与整改", "domain": "04", "pain": "员工匿名上报、EHS 派单整改、积分奖励", "base": "Formbricks + NocoBase", "arch": "form", "features": ["员工匿名上报", "EHS 派单整改", "积分奖励"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 103, "name": "安全生产隐患随手拍与整改", "domain": "04", "pain": "员工匿名上报、EHS 派单整改、积分奖励", "base": "ERPNext", "arch": "mobile", "features": ["员工匿名上报", "EHS 派单整改", "积分奖励"], "oss": [["ERPNext", "https://github.com/frappe/erpnext"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

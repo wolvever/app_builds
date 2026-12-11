@@ -2,7 +2,7 @@
 // Generated from PRD #268 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 268, "name": "采摘园/生态农庄分时预约", "domain": "11", "pain": "团体采摘预约、入园核销、当季果蔬成熟度公示", "base": "Cal.com + Strapi", "arch": "booking", "features": ["团体采摘预约", "入园核销", "当季果蔬成熟度公示"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"], ["Strapi", "https://github.com/strapi/strapi"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 268, "name": "采摘园/生态农庄分时预约", "domain": "11", "pain": "团体采摘预约、入园核销、当季果蔬成熟度公示", "base": "Decidim", "arch": "booking", "features": ["团体采摘预约", "入园核销", "当季果蔬成熟度公示"], "oss": [["Decidim", "https://github.com/decidim/decidim"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

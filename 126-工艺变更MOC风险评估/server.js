@@ -2,7 +2,7 @@
 // Generated from PRD #126 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 126, "name": "工艺变更（MOC）风险评估", "domain": "05", "pain": "工艺参数调整申请、安全/环保/设备会签", "base": "Flowable", "arch": "admin", "features": ["工艺参数调整申请", "安全/环保/设备会签"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 126, "name": "工艺变更（MOC）风险评估", "domain": "05", "pain": "工艺参数调整申请、安全/环保/设备会签", "base": "ThingsBoard", "arch": "dashboard", "features": ["工艺参数调整申请", "安全/环保/设备会签"], "oss": [["ThingsBoard", "https://github.com/thingsboard/thingsboard"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #452 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 452, "name": "跨境物流货代比价与时效复盘", "domain": "18", "pain": "美森/以星/空派不同渠道报价对比、实际妥投复盘", "base": "NocoBase + Metabase", "arch": "dashboard", "features": ["美森/以星/空派不同渠道报价对比", "实际妥投复盘"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["Metabase", "https://github.com/metabase/metabase"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 452, "name": "跨境物流货代比价与时效复盘", "domain": "18", "pain": "美森/以星/空派不同渠道报价对比、实际妥投复盘", "base": "ABP Framework", "arch": "admin", "features": ["美森/以星/空派不同渠道报价对比", "实际妥投复盘"], "oss": [["ABP Framework", "https://github.com/abpframework/abp"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

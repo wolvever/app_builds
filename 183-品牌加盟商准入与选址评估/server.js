@@ -2,7 +2,7 @@
 // Generated from PRD #183 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 183, "name": "品牌加盟商准入与选址评估", "domain": "08", "pain": "加盟商资质打分、商圈人流评估表、审批流", "base": "Flowable + Formbricks", "arch": "form", "features": ["加盟商资质打分", "商圈人流评估表", "审批流"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"], ["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 183, "name": "品牌加盟商准入与选址评估", "domain": "08", "pain": "加盟商资质打分、商圈人流评估表、审批流", "base": "Medusa", "arch": "admin", "features": ["加盟商资质打分", "商圈人流评估表", "审批流"], "oss": [["Medusa", "https://github.com/medusajs/medusa"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

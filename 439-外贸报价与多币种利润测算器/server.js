@@ -2,7 +2,7 @@
 // Generated from PRD #439 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 439, "name": "外贸报价与多币种利润测算器", "domain": "18", "pain": "汇率波动、退税率、海运费、FOB/CIF 自动换算", "base": "Next.js 计算引擎", "arch": "admin", "features": ["汇率波动", "退税率", "海运费", "FOB/CIF 自动换算"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 439, "name": "外贸报价与多币种利润测算器", "domain": "18", "pain": "汇率波动、退税率、海运费、FOB/CIF 自动换算", "base": "PrestaShop", "arch": "admin", "features": ["汇率波动", "退税率", "海运费", "FOB/CIF 自动换算"], "oss": [["PrestaShop", "https://github.com/PrestaShop/PrestaShop"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

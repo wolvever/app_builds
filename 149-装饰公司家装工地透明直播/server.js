@@ -2,7 +2,7 @@
 // Generated from PRD #149 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 149, "name": "装饰公司家装工地透明直播", "domain": "06", "pain": "水电/泥瓦/木工节点拍照推送给业主确认", "base": "Strapi + H5 门户", "arch": "portal", "features": ["水电/泥瓦/木工节点拍照推送给业主确认"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 149, "name": "装饰公司家装工地透明直播", "domain": "06", "pain": "水电/泥瓦/木工节点拍照推送给业主确认", "base": "Ant Media Server", "arch": "admin", "features": ["水电/泥瓦/木工节点拍照推送给业主确认"], "oss": [["Ant Media Server", "https://github.com/ant-media/Ant-Media-Server"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

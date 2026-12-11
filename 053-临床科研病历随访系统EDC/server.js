@@ -2,7 +2,7 @@
 // Generated from PRD #53 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 53, "name": "临床科研病历随访系统（EDC）", "domain": "03", "pain": "各科室专病字段不同、定期随访提醒、数据导出", "base": "RedCap 开源替代 / NocoBase", "arch": "admin", "features": ["各科室专病字段不同", "定期随访提醒", "数据导出"], "oss": [["OpenClinica", "https://github.com/OpenClinica/OpenClinica"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 53, "name": "临床科研病历随访系统（EDC）", "domain": "03", "pain": "各科室专病字段不同、定期随访提醒、数据导出", "base": "OpenMRS", "arch": "admin", "features": ["各科室专病字段不同", "定期随访提醒", "数据导出"], "oss": [["OpenMRS", "https://github.com/openmrs/openmrs-core"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

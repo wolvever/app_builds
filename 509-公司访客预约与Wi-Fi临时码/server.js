@@ -2,7 +2,7 @@
 // Generated from PRD #509 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 509, "name": "公司访客预约与 Wi-Fi 临时码", "domain": "20", "pain": "提前填报车牌/身份、到访通知接待人、发访客码", "base": "Next.js H5", "arch": "booking", "features": ["提前填报车牌/身份", "到访通知接待人", "发访客码"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 509, "name": "公司访客预约与 Wi-Fi 临时码", "domain": "20", "pain": "提前填报车牌/身份、到访通知接待人、发访客码", "base": "Keycloak", "arch": "booking", "features": ["提前填报车牌/身份", "到访通知接待人", "发访客码"], "oss": [["Keycloak", "https://github.com/keycloak/keycloak"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

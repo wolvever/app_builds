@@ -2,7 +2,7 @@
 // Generated from PRD #356 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 356, "name": "律所常年法律顾问（常法）服务台", "domain": "14", "pain": "客户提交合同审核请求、年度服务小时数扣减", "base": "GLPI / Next.js 门户", "arch": "portal", "features": ["客户提交合同审核请求", "年度服务小时数扣减"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 356, "name": "律所常年法律顾问（常法）服务台", "domain": "14", "pain": "客户提交合同审核请求、年度服务小时数扣减", "base": "Documenso", "arch": "admin", "features": ["客户提交合同审核请求", "年度服务小时数扣减"], "oss": [["Documenso", "https://github.com/documenso/documenso"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

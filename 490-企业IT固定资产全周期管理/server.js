@@ -2,7 +2,7 @@
 // Generated from PRD #490 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 490, "name": "企业 IT 固定资产全周期管理", "domain": "20", "pain": "电脑/显示器入库、领用签字、离职交还核销", "base": "Snipe-IT（开源标杆）", "arch": "admin", "features": ["电脑/显示器入库", "领用签字", "离职交还核销"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 490, "name": "企业 IT 固定资产全周期管理", "domain": "20", "pain": "电脑/显示器入库、领用签字、离职交还核销", "base": "Maybe", "arch": "admin", "features": ["电脑/显示器入库", "领用签字", "离职交还核销"], "oss": [["Maybe", "https://github.com/maybe-finance/maybe"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

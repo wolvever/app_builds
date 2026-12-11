@@ -2,7 +2,7 @@
 // Generated from PRD #230 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 230, "name": "商业保理发票真伪与确权台", "domain": "09", "pain": "批量导入发票、应收账款转让通知书追踪", "base": "Directus + Dify", "arch": "admin", "features": ["批量导入发票", "应收账款转让通知书追踪"], "oss": [["Directus", "https://github.com/directus/directus"], ["Dify", "https://github.com/langgenius/dify"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 230, "name": "商业保理发票真伪与确权台", "domain": "09", "pain": "批量导入发票、应收账款转让通知书追踪", "base": "Dolibarr", "arch": "admin", "features": ["批量导入发票", "应收账款转让通知书追踪"], "oss": [["Dolibarr", "https://github.com/Dolibarr/dolibarr"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

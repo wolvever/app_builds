@@ -2,7 +2,7 @@
 // Generated from PRD #471 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 471, "name": "商会资源对接与供需发布大厅", "domain": "19", "pain": "仅限会员可见的内部采购/合作需求墙", "base": "Next.js 社区模板", "arch": "portal", "features": ["仅限会员可见的内部采购/合作需求墙"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 471, "name": "商会资源对接与供需发布大厅", "domain": "19", "pain": "仅限会员可见的内部采购/合作需求墙", "base": "Galette", "arch": "portal", "features": ["仅限会员可见的内部采购/合作需求墙"], "oss": [["Galette", "https://github.com/galette/galette"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

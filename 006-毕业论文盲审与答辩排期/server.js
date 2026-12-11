@@ -2,7 +2,7 @@
 // Generated from PRD #6 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 6, "name": "毕业论文盲审与答辩排期", "domain": "01", "pain": "查重对接、回避规则、答辩教室与评委冲突检测", "base": "JeecgBoot / Flowable", "arch": "admin", "features": ["查重对接", "回避规则", "答辩教室与评委冲突检测"], "oss": [["JeecgBoot", "https://github.com/jeecgboot/JeecgBoot"], ["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 6, "name": "毕业论文盲审与答辩排期", "domain": "01", "pain": "查重对接、回避规则、答辩教室与评委冲突检测", "base": "MRBS", "arch": "booking", "features": ["查重对接", "回避规则", "答辩教室与评委冲突检测"], "oss": [["MRBS", "https://github.com/meeting-room-booking-system/mrbs"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

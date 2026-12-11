@@ -2,7 +2,7 @@
 // Generated from PRD #510 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 510, "name": "内部茶水间/零食采购投票墙", "domain": "20", "pain": "员工每月投票选下月零食清单、行政按票采购", "base": "Formbricks", "arch": "form", "features": ["员工每月投票选下月零食清单", "行政按票采购"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 510, "name": "内部茶水间/零食采购投票墙", "domain": "20", "pain": "员工每月投票选下月零食清单、行政按票采购", "base": "Consul", "arch": "portal", "features": ["员工每月投票选下月零食清单", "行政按票采购"], "oss": [["Consul", "https://github.com/consuldemocracy/consuldemocracy"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

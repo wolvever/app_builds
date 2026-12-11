@@ -2,7 +2,7 @@
 // Generated from PRD #79 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 79, "name": "车间工装夹具与模具履历", "domain": "04", "pain": "模具寿命计数、保养提醒、领用归还与修模记录", "base": "Snipe-IT 改造 / RuoYi", "arch": "admin", "features": ["模具寿命计数", "保养提醒", "领用归还与修模记录"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"], ["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 79, "name": "车间工装夹具与模具履历", "domain": "04", "pain": "模具寿命计数、保养提醒、领用归还与修模记录", "base": "Snipe-IT", "arch": "admin", "features": ["模具寿命计数", "保养提醒", "领用归还与修模记录"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

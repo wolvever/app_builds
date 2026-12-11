@@ -2,7 +2,7 @@
 // Generated from PRD #7 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 7, "name": "科研经费预算与报销预审", "domain": "01", "pain": "纵向/横向课题科目不同、劳务费比例校验", "base": "NocoBase + Dify 票据审核", "arch": "admin", "features": ["纵向/横向课题科目不同", "劳务费比例校验"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["Dify", "https://github.com/langgenius/dify"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 7, "name": "科研经费预算与报销预审", "domain": "01", "pain": "纵向/横向课题科目不同、劳务费比例校验", "base": "Firefly III", "arch": "admin", "features": ["纵向/横向课题科目不同", "劳务费比例校验"], "oss": [["Firefly III", "https://github.com/firefly-iii/firefly-iii"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

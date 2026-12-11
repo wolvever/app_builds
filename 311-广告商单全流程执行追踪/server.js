@@ -2,7 +2,7 @@
 // Generated from PRD #311 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 311, "name": "广告商单全流程执行追踪", "domain": "13", "pain": "客户需求/脚本/初剪/终剪/发布/结案回款", "base": "Plane / NocoBase", "arch": "admin", "features": ["客户需求/脚本/初剪/终剪/发布/结案回款"], "oss": [["Plane", "https://github.com/makeplane/plane"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 311, "name": "广告商单全流程执行追踪", "domain": "13", "pain": "客户需求/脚本/初剪/终剪/发布/结案回款", "base": "Rundeck", "arch": "admin", "features": ["客户需求/脚本/初剪/终剪/发布/结案回款"], "oss": [["Rundeck", "https://github.com/rundeck/rundeck"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #166 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 166, "name": "危险品运输押运员资质管理", "domain": "07", "pain": "证照年审预警、车辆危运资质绑定检查", "base": "NocoBase", "arch": "admin", "features": ["证照年审预警", "车辆危运资质绑定检查"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 166, "name": "危险品运输押运员资质管理", "domain": "07", "pain": "证照年审预警、车辆危运资质绑定检查", "base": "Traccar", "arch": "dashboard", "features": ["证照年审预警", "车辆危运资质绑定检查"], "oss": [["Traccar", "https://github.com/traccar/traccar"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #450 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 450, "name": "外贸样品间管理与寄样收费", "domain": "18", "pain": "样品扫码借出、DHL/FedEx 到付账号核对", "base": "Snipe-IT + NocoBase", "arch": "admin", "features": ["样品扫码借出", "DHL/FedEx 到付账号核对"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 450, "name": "外贸样品间管理与寄样收费", "domain": "18", "pain": "样品扫码借出、DHL/FedEx 到付账号核对", "base": "ABP Framework", "arch": "admin", "features": ["样品扫码借出", "DHL/FedEx 到付账号核对"], "oss": [["ABP Framework", "https://github.com/abpframework/abp"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

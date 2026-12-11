@@ -2,7 +2,7 @@
 // Generated from PRD #68 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 68, "name": "医废收集与转运联单台账", "domain": "03", "pain": "科室称重扫码、暂存间入库、环保联单核对", "base": "RuoYi 轻量版", "arch": "admin", "features": ["科室称重扫码", "暂存间入库", "环保联单核对"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 68, "name": "医废收集与转运联单台账", "domain": "03", "pain": "科室称重扫码、暂存间入库、环保联单核对", "base": "NetBox", "arch": "admin", "features": ["科室称重扫码", "暂存间入库", "环保联单核对"], "oss": [["NetBox", "https://github.com/netbox-community/netbox"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

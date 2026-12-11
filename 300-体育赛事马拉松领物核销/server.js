@@ -2,7 +2,7 @@
 // Generated from PRD #300 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 300, "name": "体育赛事（马拉松）领物核销", "domain": "12", "pain": "参赛包尺码核对、芯片检测、代领委托书审核", "base": "Next.js H5 + 扫码", "arch": "mobile", "features": ["参赛包尺码核对", "芯片检测", "代领委托书审核"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 300, "name": "体育赛事（马拉松）领物核销", "domain": "12", "pain": "参赛包尺码核对、芯片检测、代领委托书审核", "base": "Dify", "arch": "admin", "features": ["参赛包尺码核对", "芯片检测", "代领委托书审核"], "oss": [["Dify", "https://github.com/langgenius/dify"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

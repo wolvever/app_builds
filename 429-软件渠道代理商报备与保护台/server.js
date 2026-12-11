@@ -2,7 +2,7 @@
 // Generated from PRD #429 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 429, "name": "软件渠道代理商报备与保护台", "domain": "17", "pain": "防止代理商撞单、商机报备审核与有效期倒计时", "base": "NocoBase", "arch": "admin", "features": ["防止代理商撞单", "商机报备审核与有效期倒计时"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 429, "name": "软件渠道代理商报备与保护台", "domain": "17", "pain": "防止代理商撞单、商机报备审核与有效期倒计时", "base": "Budibase", "arch": "admin", "features": ["防止代理商撞单", "商机报备审核与有效期倒计时"], "oss": [["Budibase", "https://github.com/Budibase/budibase"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

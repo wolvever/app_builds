@@ -2,7 +2,7 @@
 // Generated from PRD #355 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 355, "name": "评估机构（资产/房产）勘察单", "domain": "14", "pain": "现场拍照、周边案例录入、自动套模板出报告", "base": "Appsmith + 文档生成", "arch": "admin", "features": ["现场拍照", "周边案例录入", "自动套模板出报告"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 355, "name": "评估机构（资产/房产）勘察单", "domain": "14", "pain": "现场拍照、周边案例录入、自动套模板出报告", "base": "CMDBuild", "arch": "admin", "features": ["现场拍照", "周边案例录入", "自动套模板出报告"], "oss": [["CMDBuild", "https://github.com/tecnoteca/cmdbuild"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

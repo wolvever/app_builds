@@ -2,7 +2,7 @@
 // Generated from PRD #5 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 5, "name": "研究生双选与导师互选", "domain": "01", "pain": "志愿轮次、名额动态调整、跨学科招生限制", "base": "Next.js + Supabase 表单流", "arch": "admin", "features": ["志愿轮次", "名额动态调整", "跨学科招生限制"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 5, "name": "研究生双选与导师互选", "domain": "01", "pain": "志愿轮次、名额动态调整、跨学科招生限制", "base": "OpenClinica", "arch": "admin", "features": ["志愿轮次", "名额动态调整", "跨学科招生限制"], "oss": [["OpenClinica", "https://github.com/OpenClinica/OpenClinica"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

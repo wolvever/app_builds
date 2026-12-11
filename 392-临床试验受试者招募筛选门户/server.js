@@ -2,7 +2,7 @@
 // Generated from PRD #392 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 392, "name": "临床试验受试者招募筛选门户", "domain": "16", "pain": "纳排标准问卷初筛、自动分配至最近研究中心", "base": "Formbricks + Next.js", "arch": "portal", "features": ["纳排标准问卷初筛", "自动分配至最近研究中心"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 392, "name": "临床试验受试者招募筛选门户", "domain": "16", "pain": "纳排标准问卷初筛、自动分配至最近研究中心", "base": "OpenClinica", "arch": "portal", "features": ["纳排标准问卷初筛", "自动分配至最近研究中心"], "oss": [["OpenClinica", "https://github.com/OpenClinica/OpenClinica"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

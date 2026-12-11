@@ -2,7 +2,7 @@
 // Generated from PRD #263 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 263, "name": "农机合作社跨区作业调度", "domain": "11", "pain": "农机手派单、作业亩数核定、油补与结算", "base": "Appsmith + 地图", "arch": "admin", "features": ["农机手派单", "作业亩数核定", "油补与结算"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 263, "name": "农机合作社跨区作业调度", "domain": "11", "pain": "农机手派单、作业亩数核定、油补与结算", "base": "Rundeck", "arch": "admin", "features": ["农机手派单", "作业亩数核定", "油补与结算"], "oss": [["Rundeck", "https://github.com/rundeck/rundeck"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

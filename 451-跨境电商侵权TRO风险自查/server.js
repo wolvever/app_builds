@@ -2,7 +2,7 @@
 // Generated from PRD #451 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 451, "name": "跨境电商侵权（TRO）风险自查", "domain": "18", "pain": "关键词/外观专利库比对、上架前合规审核", "base": "Dify + Next.js", "arch": "admin", "features": ["关键词/外观专利库比对", "上架前合规审核"], "oss": [["Dify", "https://github.com/langgenius/dify"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 451, "name": "跨境电商侵权（TRO）风险自查", "domain": "18", "pain": "关键词/外观专利库比对、上架前合规审核", "base": "Solidus", "arch": "admin", "features": ["关键词/外观专利库比对", "上架前合规审核"], "oss": [["Solidus", "https://github.com/solidusio/solidus"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

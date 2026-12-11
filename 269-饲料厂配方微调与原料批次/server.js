@@ -2,7 +2,7 @@
 // Generated from PRD #269 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 269, "name": "饲料厂配方微调与原料批次", "domain": "11", "pain": "原料价格波动下动态算成本、批次留样追踪", "base": "Next.js 计算模板", "arch": "admin", "features": ["原料价格波动下动态算成本", "批次留样追踪"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 269, "name": "饲料厂配方微调与原料批次", "domain": "11", "pain": "原料价格波动下动态算成本、批次留样追踪", "base": "FISCO BCOS", "arch": "admin", "features": ["原料价格波动下动态算成本", "批次留样追踪"], "oss": [["FISCO BCOS", "https://github.com/FISCO-BCOS/FISCO-BCOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

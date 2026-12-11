@@ -2,7 +2,7 @@
 // Generated from PRD #413 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 413, "name": "游戏版本发版检查清单（Checklist）", "domain": "17", "pain": "策划/美术/程序/运维发版前逐项签核、防线上事故", "base": "Next.js + 审批流", "arch": "admin", "features": ["策划/美术/程序/运维发版前逐项签核", "防线上事故"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 413, "name": "游戏版本发版检查清单（Checklist）", "domain": "17", "pain": "策划/美术/程序/运维发版前逐项签核、防线上事故", "base": "Appsmith", "arch": "admin", "features": ["策划/美术/程序/运维发版前逐项签核", "防线上事故"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

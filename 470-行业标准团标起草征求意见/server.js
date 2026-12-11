@@ -2,7 +2,7 @@
 // Generated from PRD #470 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 470, "name": "行业标准（团标）起草征求意见", "domain": "19", "pain": "标准草案发布、成员单位逐条提修改意见汇总", "base": "Directus + 表单", "arch": "admin", "features": ["标准草案发布", "成员单位逐条提修改意见汇总"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 470, "name": "行业标准（团标）起草征求意见", "domain": "19", "pain": "标准草案发布、成员单位逐条提修改意见汇总", "base": "Admidio", "arch": "admin", "features": ["标准草案发布", "成员单位逐条提修改意见汇总"], "oss": [["Admidio", "https://github.com/Admidio/admidio"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

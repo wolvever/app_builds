@@ -2,7 +2,7 @@
 // Generated from PRD #24 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 24, "name": "体育场馆分时预约与核销", "domain": "01", "pain": "师生/校外人员不同时段、核销码与爽约黑名单", "base": "Next.js + 小程序模板", "arch": "booking", "features": ["师生/校外人员不同时段", "核销码与爽约黑名单"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 24, "name": "体育场馆分时预约与核销", "domain": "01", "pain": "师生/校外人员不同时段、核销码与爽约黑名单", "base": "Admidio", "arch": "booking", "features": ["师生/校外人员不同时段", "核销码与爽约黑名单"], "oss": [["Admidio", "https://github.com/Admidio/admidio"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #66 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 66, "name": "中医馆协定方与代煎追踪", "domain": "03", "pain": "处方流转煎药室、浸泡/煎煮/配送节点扫码", "base": "Appsmith + 状态机模板", "arch": "admin", "features": ["处方流转煎药室", "浸泡/煎煮/配送节点扫码"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 66, "name": "中医馆协定方与代煎追踪", "domain": "03", "pain": "处方流转煎药室、浸泡/煎煮/配送节点扫码", "base": "Fleetbase", "arch": "admin", "features": ["处方流转煎药室", "浸泡/煎煮/配送节点扫码"], "oss": [["Fleetbase", "https://github.com/fleetbase/fleetbase"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

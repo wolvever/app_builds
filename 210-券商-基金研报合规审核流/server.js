@@ -2,7 +2,7 @@
 // Generated from PRD #210 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 210, "name": "券商/基金研报合规审核流", "domain": "09", "pain": "分析师提交研报、质控/合规批注留痕、发布归档", "base": "Flowable + Wiki", "arch": "knowledge", "features": ["分析师提交研报", "质控/合规批注留痕", "发布归档"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"], ["Wiki.js", "https://github.com/requarks/wiki"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 210, "name": "券商/基金研报合规审核流", "domain": "09", "pain": "分析师提交研报、质控/合规批注留痕、发布归档", "base": "Dify", "arch": "admin", "features": ["分析师提交研报", "质控/合规批注留痕", "发布归档"], "oss": [["Dify", "https://github.com/langgenius/dify"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

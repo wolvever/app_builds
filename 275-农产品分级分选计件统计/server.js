@@ -2,7 +2,7 @@
 // Generated from PRD #275 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 275, "name": "农产品分级分选计件统计", "domain": "11", "pain": "分拣工按果径/重量计件、每日工资核对", "base": "Appsmith", "arch": "admin", "features": ["分拣工按果径/重量计件", "每日工资核对"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 275, "name": "农产品分级分选计件统计", "domain": "11", "pain": "分拣工按果径/重量计件、每日工资核对", "base": "Metabase", "arch": "dashboard", "features": ["分拣工按果径/重量计件", "每日工资核对"], "oss": [["Metabase", "https://github.com/metabase/metabase"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

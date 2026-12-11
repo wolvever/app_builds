@@ -2,7 +2,7 @@
 // Generated from PRD #486 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 486, "name": "应急救援队（蓝天等）队员备勤", "domain": "19", "pain": "队员技能/装备台账、突发灾情一键集结报备", "base": "Appsmith 移动端", "arch": "mobile", "features": ["队员技能/装备台账", "突发灾情一键集结报备"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 486, "name": "应急救援队（蓝天等）队员备勤", "domain": "19", "pain": "队员技能/装备台账、突发灾情一键集结报备", "base": "Blitz.js", "arch": "admin", "features": ["队员技能/装备台账", "突发灾情一键集结报备"], "oss": [["Blitz.js", "https://github.com/blitz-js/blitz"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

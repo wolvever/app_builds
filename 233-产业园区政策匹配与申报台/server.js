@@ -2,7 +2,7 @@
 // Generated from PRD #233 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 233, "name": "产业园区政策匹配与申报台", "domain": "10", "pain": "政策条款标签化、企业自测匹配度、在线提交申报", "base": "Next.js + Dify 匹配", "arch": "admin", "features": ["政策条款标签化", "企业自测匹配度", "在线提交申报"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Dify", "https://github.com/langgenius/dify"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 233, "name": "产业园区政策匹配与申报台", "domain": "10", "pain": "政策条款标签化、企业自测匹配度、在线提交申报", "base": "JeeSite", "arch": "admin", "features": ["政策条款标签化", "企业自测匹配度", "在线提交申报"], "oss": [["JeeSite", "https://github.com/thinkgem/jeesite"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

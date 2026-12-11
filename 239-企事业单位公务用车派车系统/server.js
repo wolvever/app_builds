@@ -2,7 +2,7 @@
 // Generated from PRD #239 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 239, "name": "企事业单位公务用车派车系统", "domain": "10", "pain": "用车申请、司机调度、里程油费与维保核算", "base": "RuoYi 派车模板", "arch": "admin", "features": ["用车申请", "司机调度", "里程油费与维保核算"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 239, "name": "企事业单位公务用车派车系统", "domain": "10", "pain": "用车申请、司机调度、里程油费与维保核算", "base": "Rundeck", "arch": "admin", "features": ["用车申请", "司机调度", "里程油费与维保核算"], "oss": [["Rundeck", "https://github.com/rundeck/rundeck"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #136 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 136, "name": "商业地产招商与铺位落位图", "domain": "06", "pain": "铺位状态可视化、租金递增测算、意向客户跟进", "base": "Next.js + SVG 地图模板", "arch": "admin", "features": ["铺位状态可视化", "租金递增测算", "意向客户跟进"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 136, "name": "商业地产招商与铺位落位图", "domain": "06", "pain": "铺位状态可视化、租金递增测算、意向客户跟进", "base": "Twenty", "arch": "admin", "features": ["铺位状态可视化", "租金递增测算", "意向客户跟进"], "oss": [["Twenty", "https://github.com/twentyhq/twenty"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

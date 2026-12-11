@@ -2,7 +2,7 @@
 // Generated from PRD #18 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 18, "name": "教材征订与意识形态审核", "domain": "01", "pain": "选用理由填报、三级审核流、书商采购清单导出", "base": "Flowable + 表单模板", "arch": "admin", "features": ["选用理由填报", "三级审核流", "书商采购清单导出"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 18, "name": "教材征订与意识形态审核", "domain": "01", "pain": "选用理由填报、三级审核流、书商采购清单导出", "base": "Dify", "arch": "admin", "features": ["选用理由填报", "三级审核流", "书商采购清单导出"], "oss": [["Dify", "https://github.com/langgenius/dify"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

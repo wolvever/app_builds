@@ -2,7 +2,7 @@
 // Generated from PRD #437 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 437, "name": "客户 POC（概念验证）进度管理", "domain": "17", "pain": "售前定制需求记录、测试环境到期清理提醒", "base": "NocoBase", "arch": "admin", "features": ["售前定制需求记录", "测试环境到期清理提醒"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 437, "name": "客户 POC（概念验证）进度管理", "domain": "17", "pain": "售前定制需求记录、测试环境到期清理提醒", "base": "Krayin", "arch": "admin", "features": ["售前定制需求记录", "测试环境到期清理提醒"], "oss": [["Krayin", "https://github.com/krayin/laravel-crm"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

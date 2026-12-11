@@ -2,7 +2,7 @@
 // Generated from PRD #338 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 338, "name": "律师/咨询师工时填报与账单", "domain": "14", "pain": "按小时费率记录工时、一键生成英文/中文账单", "base": "Directus + PDF 模板", "arch": "admin", "features": ["按小时费率记录工时", "一键生成英文/中文账单"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 338, "name": "律师/咨询师工时填报与账单", "domain": "14", "pain": "按小时费率记录工时、一键生成英文/中文账单", "base": "Chatwoot", "arch": "admin", "features": ["按小时费率记录工时", "一键生成英文/中文账单"], "oss": [["Chatwoot", "https://github.com/chatwoot/chatwoot"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

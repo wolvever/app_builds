@@ -2,7 +2,7 @@
 // Generated from PRD #333 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 333, "name": "创作者灵感到成片素材库", "domain": "13", "pain": "爆款拆解标签、分镜脚本库、AI 辅助改写", "base": "Outline + Dify", "arch": "knowledge", "features": ["爆款拆解标签", "分镜脚本库", "AI 辅助改写"], "oss": [["Outline", "https://github.com/outline/outline"], ["Dify", "https://github.com/langgenius/dify"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 333, "name": "创作者灵感到成片素材库", "domain": "13", "pain": "爆款拆解标签、分镜脚本库、AI 辅助改写", "base": "Directus", "arch": "knowledge", "features": ["爆款拆解标签", "分镜脚本库", "AI 辅助改写"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

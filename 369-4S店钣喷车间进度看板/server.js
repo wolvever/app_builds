@@ -2,7 +2,7 @@
 // Generated from PRD #369 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 369, "name": "4S 店钣喷车间进度看板", "domain": "15", "pain": "拆检/钣金/底漆/面漆/抛光节点扫码、交车预警", "base": "Next.js + 车间大屏", "arch": "dashboard", "features": ["拆检/钣金/底漆/面漆/抛光节点扫码", "交车预警"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 369, "name": "4S 店钣喷车间进度看板", "domain": "15", "pain": "拆检/钣金/底漆/面漆/抛光节点扫码、交车预警", "base": "DataEase", "arch": "dashboard", "features": ["拆检/钣金/底漆/面漆/抛光节点扫码", "交车预警"], "oss": [["DataEase", "https://github.com/dataease/dataease"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

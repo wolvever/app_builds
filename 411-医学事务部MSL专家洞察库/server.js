@@ -2,7 +2,7 @@
 // Generated from PRD #411 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 411, "name": "医学事务部（MSL）专家洞察库", "domain": "16", "pain": "收集 KOL 对新药的临床反馈、按疾病领域归类", "base": "Directus", "arch": "admin", "features": ["收集 KOL 对新药的临床反馈", "按疾病领域归类"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 411, "name": "医学事务部（MSL）专家洞察库", "domain": "16", "pain": "收集 KOL 对新药的临床反馈、按疾病领域归类", "base": "Formbricks", "arch": "form", "features": ["收集 KOL 对新药的临床反馈", "按疾病领域归类"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

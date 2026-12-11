@@ -2,7 +2,7 @@
 // Generated from PRD #280 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 280, "name": "农业无人机飞防植保派单", "domain": "11", "pain": "飞手接单、地块面积核对、药剂配比记录", "base": "Next.js H5", "arch": "mobile", "features": ["飞手接单", "地块面积核对", "药剂配比记录"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 280, "name": "农业无人机飞防植保派单", "domain": "11", "pain": "飞手接单、地块面积核对、药剂配比记录", "base": "Gin-Vue-Admin", "arch": "admin", "features": ["飞手接单", "地块面积核对", "药剂配比记录"], "oss": [["Gin-Vue-Admin", "https://github.com/flipped-aurora/gin-vue-admin"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

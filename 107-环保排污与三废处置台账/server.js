@@ -2,7 +2,7 @@
 // Generated from PRD #107 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 107, "name": "环保排污与三废处置台账", "domain": "05", "pain": "废水/废气/固废监测数据登记、环保局迎检导出", "base": "Directus", "arch": "admin", "features": ["废水/废气/固废监测数据登记", "环保局迎检导出"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 107, "name": "环保排污与三废处置台账", "domain": "05", "pain": "废水/废气/固废监测数据登记、环保局迎检导出", "base": "openEMS", "arch": "dashboard", "features": ["废水/废气/固废监测数据登记", "环保局迎检导出"], "oss": [["openEMS", "https://github.com/OpenEMS/openems"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

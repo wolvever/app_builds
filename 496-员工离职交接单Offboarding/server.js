@@ -2,7 +2,7 @@
 // Generated from PRD #496 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 496, "name": "员工离职交接单（Offboarding）", "domain": "20", "pain": "账号回收/资产归还/工作交接/财务结算多方签核", "base": "Flowable", "arch": "admin", "features": ["账号回收/资产归还/工作交接/财务结算多方签核"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 496, "name": "员工离职交接单（Offboarding）", "domain": "20", "pain": "账号回收/资产归还/工作交接/财务结算多方签核", "base": "Firefly III", "arch": "admin", "features": ["账号回收/资产归还/工作交接/财务结算多方签核"], "oss": [["Firefly III", "https://github.com/firefly-iii/firefly-iii"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

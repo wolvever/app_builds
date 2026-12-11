@@ -2,7 +2,7 @@
 // Generated from PRD #12 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 12, "name": "校友会联络与捐赠管理", "domain": "01", "pain": "校友标签、返校预约、小额捐赠电子证书", "base": "Strapi + 轻量 CRM 模板", "arch": "booking", "features": ["校友标签", "返校预约", "小额捐赠电子证书"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 12, "name": "校友会联络与捐赠管理", "domain": "01", "pain": "校友标签、返校预约、小额捐赠电子证书", "base": "CiviCRM", "arch": "booking", "features": ["校友标签", "返校预约", "小额捐赠电子证书"], "oss": [["CiviCRM", "https://github.com/civicrm/civicrm-core"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

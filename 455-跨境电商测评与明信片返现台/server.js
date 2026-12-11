@@ -2,7 +2,7 @@
 // Generated from PRD #455 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 455, "name": "跨境电商测评与明信片返现台", "domain": "18", "pain": "买家扫码核验订单号、PayPal 返现审核防刷", "base": "Next.js + Supabase", "arch": "form", "features": ["买家扫码核验订单号", "PayPal 返现审核防刷"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 455, "name": "跨境电商测评与明信片返现台", "domain": "18", "pain": "买家扫码核验订单号、PayPal 返现审核防刷", "base": "Sylius", "arch": "form", "features": ["买家扫码核验订单号", "PayPal 返现审核防刷"], "oss": [["Sylius", "https://github.com/Sylius/Sylius"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

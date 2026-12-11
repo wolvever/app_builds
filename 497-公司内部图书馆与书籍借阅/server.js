@@ -2,7 +2,7 @@
 // Generated from PRD #497 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 497, "name": "公司内部图书馆与书籍借阅", "domain": "20", "pain": "扫码借书、逾期提醒、新书采购投票", "base": "Next.js + Supabase", "arch": "form", "features": ["扫码借书", "逾期提醒", "新书采购投票"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 497, "name": "公司内部图书馆与书籍借阅", "domain": "20", "pain": "扫码借书、逾期提醒、新书采购投票", "base": "Koha", "arch": "form", "features": ["扫码借书", "逾期提醒", "新书采购投票"], "oss": [["Koha", "https://github.com/Koha-Community/Koha"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

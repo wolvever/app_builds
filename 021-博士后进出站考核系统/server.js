@@ -2,7 +2,7 @@
 // Generated from PRD #21 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 21, "name": "博士后进出站考核系统", "domain": "01", "pain": "开题/中期/出站评议、基金申请进度追踪", "base": "NocoBase", "arch": "admin", "features": ["开题/中期/出站评议", "基金申请进度追踪"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 21, "name": "博士后进出站考核系统", "domain": "01", "pain": "开题/中期/出站评议、基金申请进度追踪", "base": "RuoYi", "arch": "admin", "features": ["开题/中期/出站评议", "基金申请进度追踪"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

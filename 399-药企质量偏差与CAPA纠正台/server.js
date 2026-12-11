@@ -2,7 +2,7 @@
 // Generated from PRD #399 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 399, "name": "药企质量偏差与 CAPA 纠正台", "domain": "16", "pain": "偏差分级、根因调查、预防措施到期提醒", "base": "Flowable", "arch": "admin", "features": ["偏差分级", "根因调查", "预防措施到期提醒"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 399, "name": "药企质量偏差与 CAPA 纠正台", "domain": "16", "pain": "偏差分级、根因调查、预防措施到期提醒", "base": "LimeSurvey", "arch": "form", "features": ["偏差分级", "根因调查", "预防措施到期提醒"], "oss": [["LimeSurvey", "https://github.com/LimeSurvey/LimeSurvey"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #405 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 405, "name": "临床试验受试者交通补贴发放", "domain": "16", "pain": "访视核销、补贴金额审核、银行卡信息加密核对", "base": "RuoYi", "arch": "admin", "features": ["访视核销", "补贴金额审核", "银行卡信息加密核对"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 405, "name": "临床试验受试者交通补贴发放", "domain": "16", "pain": "访视核销、补贴金额审核、银行卡信息加密核对", "base": "RuoYi-Cloud", "arch": "admin", "features": ["访视核销", "补贴金额审核", "银行卡信息加密核对"], "oss": [["RuoYi-Cloud", "https://github.com/yangzongzhuan/RuoYi-Cloud"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

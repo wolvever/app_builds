@@ -2,7 +2,7 @@
 // Generated from PRD #305 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 305, "name": "旅游大巴车队调度与路单管理", "domain": "12", "pain": "车辆/司机匹配、旅游包车电子路单", "base": "RuoYi", "arch": "admin", "features": ["车辆/司机匹配", "旅游包车电子路单"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 305, "name": "旅游大巴车队调度与路单管理", "domain": "12", "pain": "车辆/司机匹配、旅游包车电子路单", "base": "Apache Airflow", "arch": "admin", "features": ["车辆/司机匹配", "旅游包车电子路单"], "oss": [["Apache Airflow", "https://github.com/apache/airflow"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

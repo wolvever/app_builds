@@ -2,7 +2,7 @@
 // Generated from PRD #317 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 317, "name": "播客/访谈节目嘉宾预约与提纲", "domain": "13", "pain": "嘉宾档期确认、采访提纲协作、授权书签署", "base": "Cal.com + Documenso", "arch": "booking", "features": ["嘉宾档期确认", "采访提纲协作", "授权书签署"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"], ["Documenso", "https://github.com/documenso/documenso"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 317, "name": "播客/访谈节目嘉宾预约与提纲", "domain": "13", "pain": "嘉宾档期确认、采访提纲协作、授权书签署", "base": "Huly", "arch": "booking", "features": ["嘉宾档期确认", "采访提纲协作", "授权书签署"], "oss": [["Huly", "https://github.com/hcengineering/platform"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

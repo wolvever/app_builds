@@ -2,7 +2,7 @@
 // Generated from PRD #134 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 134, "name": "施工机械（塔吊/挖机）租赁结算", "domain": "06", "pain": "台班打卡、停工扣减、燃油消耗与月结对账", "base": "NocoBase", "arch": "mobile", "features": ["台班打卡", "停工扣减", "燃油消耗与月结对账"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 134, "name": "施工机械（塔吊/挖机）租赁结算", "domain": "06", "pain": "台班打卡、停工扣减、燃油消耗与月结对账", "base": "openMAINT", "arch": "mobile", "features": ["台班打卡", "停工扣减", "燃油消耗与月结对账"], "oss": [["openMAINT", "https://github.com/tecnoteca/openmaint"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

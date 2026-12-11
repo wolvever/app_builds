@@ -2,7 +2,7 @@
 // Generated from PRD #329 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 329, "name": "品牌内容日历（Editorial Calendar）", "domain": "13", "pain": "跨平台（公众号/小红书/抖音）排期与审批", "base": "Teable / NocoBase", "arch": "admin", "features": ["跨平台（公众号/小红书/抖音）排期与审批"], "oss": [["Teable", "https://github.com/teableio/teable"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 329, "name": "品牌内容日历（Editorial Calendar）", "domain": "13", "pain": "跨平台（公众号/小红书/抖音）排期与审批", "base": "Payload CMS", "arch": "portal", "features": ["跨平台（公众号/小红书/抖音）排期与审批"], "oss": [["Payload CMS", "https://github.com/payloadcms/payload"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

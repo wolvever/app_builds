@@ -2,7 +2,7 @@
 // Generated from PRD #8 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 8, "name": "学术会议报名与征稿系统", "domain": "01", "pain": "摘要评审、分论坛排期、缴费开票与邀请函生成", "base": "Next.js + 会议模板", "arch": "admin", "features": ["摘要评审", "分论坛排期", "缴费开票与邀请函生成"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 8, "name": "学术会议报名与征稿系统", "domain": "01", "pain": "摘要评审、分论坛排期、缴费开票与邀请函生成", "base": "Indico", "arch": "admin", "features": ["摘要评审", "分论坛排期", "缴费开票与邀请函生成"], "oss": [["Indico", "https://github.com/indico/indico"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

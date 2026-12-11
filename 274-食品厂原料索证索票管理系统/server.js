@@ -2,7 +2,7 @@
 // Generated from PRD #274 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 274, "name": "食品厂原料索证索票管理系统", "domain": "11", "pain": "供应商营业执照/检验报告到期预警、批次关联", "base": "Directus", "arch": "admin", "features": ["供应商营业执照/检验报告到期预警", "批次关联"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 274, "name": "食品厂原料索证索票管理系统", "domain": "11", "pain": "供应商营业执照/检验报告到期预警、批次关联", "base": "Senaite", "arch": "admin", "features": ["供应商营业执照/检验报告到期预警", "批次关联"], "oss": [["Senaite", "https://github.com/senaite/senaite.core"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #199 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 199, "name": "连锁门店水电房租台账预警", "domain": "08", "pain": "几百家门店租约到期、涨租提醒、押金管理", "base": "Directus", "arch": "admin", "features": ["几百家门店租约到期", "涨租提醒", "押金管理"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 199, "name": "连锁门店水电房租台账预警", "domain": "08", "pain": "几百家门店租约到期、涨租提醒、押金管理", "base": "likeshop", "arch": "admin", "features": ["几百家门店租约到期", "涨租提醒", "押金管理"], "oss": [["likeshop", "https://gitee.com/likeshop/likeshop"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

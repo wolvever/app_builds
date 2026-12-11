@@ -2,7 +2,7 @@
 // Generated from PRD #127 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 127, "name": "备品备件联储共享查询", "domain": "05", "pain": "集团内多家化工厂高价备件库存互查调拨", "base": "Next.js + 检索模板", "arch": "admin", "features": ["集团内多家化工厂高价备件库存互查调拨"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 127, "name": "备品备件联储共享查询", "domain": "05", "pain": "集团内多家化工厂高价备件库存互查调拨", "base": "openEMS", "arch": "dashboard", "features": ["集团内多家化工厂高价备件库存互查调拨"], "oss": [["openEMS", "https://github.com/OpenEMS/openems"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

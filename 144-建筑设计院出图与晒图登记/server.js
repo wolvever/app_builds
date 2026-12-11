@@ -2,7 +2,7 @@
 // Generated from PRD #144 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 144, "name": "建筑设计院出图与晒图登记", "domain": "06", "pain": "项目归属、图纸份数统计、内部成本分摊", "base": "Directus", "arch": "admin", "features": ["项目归属", "图纸份数统计", "内部成本分摊"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 144, "name": "建筑设计院出图与晒图登记", "domain": "06", "pain": "项目归属、图纸份数统计、内部成本分摊", "base": "Plane", "arch": "admin", "features": ["项目归属", "图纸份数统计", "内部成本分摊"], "oss": [["Plane", "https://github.com/makeplane/plane"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

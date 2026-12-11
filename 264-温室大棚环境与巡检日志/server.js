@@ -2,7 +2,7 @@
 // Generated from PRD #264 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 264, "name": "温室大棚环境与巡检日志", "domain": "11", "pain": "棚长每日记录温湿度/病虫害拍照、农艺师诊断", "base": "Formbricks + Directus", "arch": "form", "features": ["棚长每日记录温湿度/病虫害拍照", "农艺师诊断"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["Directus", "https://github.com/directus/directus"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 264, "name": "温室大棚环境与巡检日志", "domain": "11", "pain": "棚长每日记录温湿度/病虫害拍照、农艺师诊断", "base": "FISCO BCOS", "arch": "admin", "features": ["棚长每日记录温湿度/病虫害拍照", "农艺师诊断"], "oss": [["FISCO BCOS", "https://github.com/FISCO-BCOS/FISCO-BCOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

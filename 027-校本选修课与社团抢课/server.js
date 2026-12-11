@@ -2,7 +2,7 @@
 // Generated from PRD #27 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 27, "name": "校本选修课与社团抢课", "domain": "02", "pain": "年级限制、走班教室冲突、家长端 H5 抢课", "base": "Next.js + Supabase", "arch": "mobile", "features": ["年级限制", "走班教室冲突", "家长端 H5 抢课"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 27, "name": "校本选修课与社团抢课", "domain": "02", "pain": "年级限制、走班教室冲突、家长端 H5 抢课", "base": "Admidio", "arch": "mobile", "features": ["年级限制", "走班教室冲突", "家长端 H5 抢课"], "oss": [["Admidio", "https://github.com/Admidio/admidio"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

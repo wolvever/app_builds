@@ -2,7 +2,7 @@
 // Generated from PRD #368 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 368, "name": "汽车研发测试车队借用与路试", "domain": "15", "pain": "工程样车借还、路试故障录入、临时牌照到期预警", "base": "Snipe-IT + NocoBase", "arch": "admin", "features": ["工程样车借还", "路试故障录入", "临时牌照到期预警"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 368, "name": "汽车研发测试车队借用与路试", "domain": "15", "pain": "工程样车借还、路试故障录入、临时牌照到期预警", "base": "lamp-cloud", "arch": "admin", "features": ["工程样车借还", "路试故障录入", "临时牌照到期预警"], "oss": [["lamp-cloud", "https://github.com/zuihou/lamp-cloud"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

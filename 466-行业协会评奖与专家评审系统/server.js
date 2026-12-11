@@ -2,7 +2,7 @@
 // Generated from PRD #466 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 466, "name": "行业协会评奖与专家评审系统", "domain": "19", "pain": "企业在线申报材料、专家盲审打分、公示投票", "base": "Next.js + Supabase", "arch": "portal", "features": ["企业在线申报材料", "专家盲审打分", "公示投票"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 466, "name": "行业协会评奖与专家评审系统", "domain": "19", "pain": "企业在线申报材料、专家盲审打分、公示投票", "base": "Decidim", "arch": "portal", "features": ["企业在线申报材料", "专家盲审打分", "公示投票"], "oss": [["Decidim", "https://github.com/decidim/decidim"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

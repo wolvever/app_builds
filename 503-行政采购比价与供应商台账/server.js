@@ -2,7 +2,7 @@
 // Generated from PRD #503 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 503, "name": "行政采购比价与供应商台账", "domain": "20", "pain": "办公用品/保洁/绿植/团建供应商比价与评价", "base": "NocoBase", "arch": "admin", "features": ["办公用品/保洁/绿植/团建供应商比价与评价"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 503, "name": "行政采购比价与供应商台账", "domain": "20", "pain": "办公用品/保洁/绿植/团建供应商比价与评价", "base": "Directus", "arch": "admin", "features": ["办公用品/保洁/绿植/团建供应商比价与评价"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

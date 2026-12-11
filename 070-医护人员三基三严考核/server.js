@@ -2,7 +2,7 @@
 // Generated from PRD #70 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 70, "name": "医护人员三基三严考核", "domain": "03", "pain": "题库练习、技能操作评分表、学分汇总", "base": "Moodle / 考试模板", "arch": "form", "features": ["题库练习", "技能操作评分表", "学分汇总"], "oss": [["Moodle", "https://github.com/moodle/moodle"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 70, "name": "医护人员三基三严考核", "domain": "03", "pain": "题库练习、技能操作评分表、学分汇总", "base": "TCExam", "arch": "form", "features": ["题库练习", "技能操作评分表", "学分汇总"], "oss": [["TCExam", "https://github.com/tecnickcom/tcexam"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #207 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 207, "name": "VC/PE 投资项目库（Deal Flow）", "domain": "09", "pain": "项目来源追踪、BP 归档、投决会投票记录", "base": "NocoBase / Teable", "arch": "form", "features": ["项目来源追踪", "BP 归档", "投决会投票记录"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["Teable", "https://github.com/teableio/teable"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 207, "name": "VC/PE 投资项目库（Deal Flow）", "domain": "09", "pain": "项目来源追踪、BP 归档、投决会投票记录", "base": "Consul", "arch": "portal", "features": ["项目来源追踪", "BP 归档", "投决会投票记录"], "oss": [["Consul", "https://github.com/consuldemocracy/consuldemocracy"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #272 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 272, "name": "茶园/酒庄定制认养门户", "domain": "11", "pain": "客户认养茶树/酒桶、定期推送生长/陈酿照片", "base": "Next.js + Supabase", "arch": "portal", "features": ["客户认养茶树/酒桶", "定期推送生长/陈酿照片"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 272, "name": "茶园/酒庄定制认养门户", "domain": "11", "pain": "客户认养茶树/酒桶、定期推送生长/陈酿照片", "base": "Orchard Core", "arch": "portal", "features": ["客户认养茶树/酒桶", "定期推送生长/陈酿照片"], "oss": [["Orchard Core", "https://github.com/OrchardCMS/OrchardCore"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

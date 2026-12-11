@@ -2,7 +2,7 @@
 // Generated from PRD #93 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 93, "name": "废品与边角料称重回收台账", "domain": "04", "pain": "分类过磅、财务核销、回收商结算单", "base": "RuoYi 轻量版", "arch": "admin", "features": ["分类过磅", "财务核销", "回收商结算单"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 93, "name": "废品与边角料称重回收台账", "domain": "04", "pain": "分类过磅、财务核销、回收商结算单", "base": "Odoo", "arch": "admin", "features": ["分类过磅", "财务核销", "回收商结算单"], "oss": [["Odoo", "https://github.com/odoo/odoo"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

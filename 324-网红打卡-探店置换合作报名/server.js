@@ -2,7 +2,7 @@
 // Generated from PRD #324 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 324, "name": "网红打卡/探店置换合作报名", "domain": "13", "pain": "商家发置换需求、达人报名筛选、交稿核销", "base": "Next.js + Supabase", "arch": "mobile", "features": ["商家发置换需求", "达人报名筛选", "交稿核销"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 324, "name": "网红打卡/探店置换合作报名", "domain": "13", "pain": "商家发置换需求、达人报名筛选、交稿核销", "base": "Attendize", "arch": "mobile", "features": ["商家发置换需求", "达人报名筛选", "交稿核销"], "oss": [["Attendize", "https://github.com/Attendize/Attendize"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #2 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 2, "name": "选课与补退选抽签系统", "domain": "01", "pain": "优先级权重、跨专业限制、高并发抽签规则多变", "base": "Next.js + Supabase + 队列模板", "arch": "admin", "features": ["优先级权重", "跨专业限制", "高并发抽签规则多变"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 2, "name": "选课与补退选抽签系统", "domain": "01", "pain": "优先级权重、跨专业限制、高并发抽签规则多变", "base": "RuoYi", "arch": "admin", "features": ["优先级权重", "跨专业限制", "高并发抽签规则多变"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

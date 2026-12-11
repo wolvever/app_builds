@@ -2,7 +2,7 @@
 // Generated from PRD #130 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 130, "name": "工地实名制与班组考勤核算", "domain": "06", "pain": "劳务分包点工/包工记录、防欠薪工资表核对", "base": "RuoYi", "arch": "admin", "features": ["劳务分包点工/包工记录", "防欠薪工资表核对"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 130, "name": "工地实名制与班组考勤核算", "domain": "06", "pain": "劳务分包点工/包工记录、防欠薪工资表核对", "base": "Frappe HR", "arch": "admin", "features": ["劳务分包点工/包工记录", "防欠薪工资表核对"], "oss": [["Frappe HR", "https://github.com/frappe/hrms"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

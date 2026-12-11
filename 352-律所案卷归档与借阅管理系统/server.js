@@ -2,7 +2,7 @@
 // Generated from PRD #352 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 352, "name": "律所案卷归档与借阅管理系统", "domain": "14", "pain": "纸质卷宗编号、库房位置、调卷归还提醒", "base": "Snipe-IT 改造", "arch": "admin", "features": ["纸质卷宗编号", "库房位置", "调卷归还提醒"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 352, "name": "律所案卷归档与借阅管理系统", "domain": "14", "pain": "纸质卷宗编号、库房位置、调卷归还提醒", "base": "SLiMS", "arch": "admin", "features": ["纸质卷宗编号", "库房位置", "调卷归还提醒"], "oss": [["SLiMS", "https://github.com/slims/slims9_bulian"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #94 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 94, "name": "工艺指导书（SOP）产线看板", "domain": "04", "pain": "电视端按工单自动切换图文/视频作业指导书", "base": "Strapi + TV 展示模板", "arch": "dashboard", "features": ["电视端按工单自动切换图文/视频作业指导书"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 94, "name": "工艺指导书（SOP）产线看板", "domain": "04", "pain": "电视端按工单自动切换图文/视频作业指导书", "base": "Kanboard", "arch": "dashboard", "features": ["电视端按工单自动切换图文/视频作业指导书"], "oss": [["Kanboard", "https://github.com/kanboard/kanboard"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

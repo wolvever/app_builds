@@ -2,7 +2,7 @@
 // Generated from PRD #487 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 487, "name": "艺术/文学协会会员作品展厅", "domain": "19", "pain": "会员上传书画/摄影作品、在线策展与点赞", "base": "Strapi + 画廊模板", "arch": "portal", "features": ["会员上传书画/摄影作品", "在线策展与点赞"], "oss": [["Strapi", "https://github.com/strapi/strapi"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 487, "name": "艺术/文学协会会员作品展厅", "domain": "19", "pain": "会员上传书画/摄影作品、在线策展与点赞", "base": "WordPress", "arch": "portal", "features": ["会员上传书画/摄影作品", "在线策展与点赞"], "oss": [["WordPress", "https://github.com/WordPress/WordPress"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

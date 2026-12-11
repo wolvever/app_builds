@@ -2,7 +2,7 @@
 // Generated from PRD #86 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 86, "name": "客户定制报价（CPQ）计算器", "domain": "04", "pain": "按材料/工艺/表面处理/工时自动核算报价单", "base": "Next.js + 公式引擎", "arch": "admin", "features": ["按材料/工艺/表面处理/工时自动核算报价单"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 86, "name": "客户定制报价（CPQ）计算器", "domain": "04", "pain": "按材料/工艺/表面处理/工时自动核算报价单", "base": "Invoice Ninja", "arch": "admin", "features": ["按材料/工艺/表面处理/工时自动核算报价单"], "oss": [["Invoice Ninja", "https://github.com/invoiceninja/invoiceninja"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

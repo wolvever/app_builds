@@ -2,7 +2,7 @@
 // Generated from PRD #508 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 508, "name": "差旅超标特批与协议酒店库", "domain": "20", "pain": "合作酒店协议价查询、旺季超标申请留痕", "base": "NocoBase", "arch": "admin", "features": ["合作酒店协议价查询", "旺季超标申请留痕"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 508, "name": "差旅超标特批与协议酒店库", "domain": "20", "pain": "合作酒店协议价查询、旺季超标申请留痕", "base": "Directus", "arch": "admin", "features": ["合作酒店协议价查询", "旺季超标申请留痕"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #109 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 109, "name": "光伏/风电场站巡检工单", "domain": "05", "pain": "逆变器/风机缺陷拍照、备件领用、发电量损失估算", "base": "NocoBase + 地图组件", "arch": "admin", "features": ["逆变器/风机缺陷拍照", "备件领用", "发电量损失估算"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 109, "name": "光伏/风电场站巡检工单", "domain": "05", "pain": "逆变器/风机缺陷拍照、备件领用、发电量损失估算", "base": "Redmine", "arch": "admin", "features": ["逆变器/风机缺陷拍照", "备件领用", "发电量损失估算"], "oss": [["Redmine", "https://github.com/redmine/redmine"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #200 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 200, "name": "品牌违禁词与广告法自检工具", "domain": "08", "pain": "详情页/直播话术上传、AI 标注极限词与修改建议", "base": "Dify + Next.js", "arch": "admin", "features": ["详情页/直播话术上传", "AI 标注极限词与修改建议"], "oss": [["Dify", "https://github.com/langgenius/dify"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 200, "name": "品牌违禁词与广告法自检工具", "domain": "08", "pain": "详情页/直播话术上传、AI 标注极限词与修改建议", "base": "nopCommerce", "arch": "admin", "features": ["详情页/直播话术上传", "AI 标注极限词与修改建议"], "oss": [["nopCommerce", "https://github.com/nopSolutions/nopCommerce"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

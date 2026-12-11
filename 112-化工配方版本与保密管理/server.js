@@ -2,7 +2,7 @@
 // Generated from PRD #112 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 112, "name": "化工配方版本与保密管理", "domain": "05", "pain": "配方配比加密存储、小试/中试批次对比", "base": "Directus + 权限模板", "arch": "admin", "features": ["配方配比加密存储", "小试/中试批次对比"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 112, "name": "化工配方版本与保密管理", "domain": "05", "pain": "配方配比加密存储、小试/中试批次对比", "base": "Activiti", "arch": "admin", "features": ["配方配比加密存储", "小试/中试批次对比"], "oss": [["Activiti", "https://github.com/Activiti/Activiti"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

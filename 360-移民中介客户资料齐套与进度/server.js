@@ -2,7 +2,7 @@
 // Generated from PRD #360 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 360, "name": "移民中介客户资料齐套与进度", "domain": "14", "pain": "签证材料清单打卡、公证认证有效期预警", "base": "NocoBase", "arch": "mobile", "features": ["签证材料清单打卡", "公证认证有效期预警"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 360, "name": "移民中介客户资料齐套与进度", "domain": "14", "pain": "签证材料清单打卡、公证认证有效期预警", "base": "Supabase", "arch": "mobile", "features": ["签证材料清单打卡", "公证认证有效期预警"], "oss": [["Supabase", "https://github.com/supabase/supabase"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

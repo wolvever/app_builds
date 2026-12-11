@@ -2,7 +2,7 @@
 // Generated from PRD #248 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 248, "name": "政务热线（12345）转办工单台", "domain": "10", "pain": "工单分派科室、超期预警、回复模板与满意度", "base": "GLPI / Appsmith", "arch": "admin", "features": ["工单分派科室", "超期预警", "回复模板与满意度"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"], ["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 248, "name": "政务热线（12345）转办工单台", "domain": "10", "pain": "工单分派科室、超期预警、回复模板与满意度", "base": "Formbricks", "arch": "form", "features": ["工单分派科室", "超期预警", "回复模板与满意度"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

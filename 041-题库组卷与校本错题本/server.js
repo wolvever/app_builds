@@ -2,7 +2,7 @@
 // Generated from PRD #41 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 41, "name": "题库组卷与校本错题本", "domain": "02", "pain": "本校特色题型标签、一键生成 Word 试卷", "base": "Next.js + 文档生成模板", "arch": "admin", "features": ["本校特色题型标签", "一键生成 Word 试卷"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 41, "name": "题库组卷与校本错题本", "domain": "02", "pain": "本校特色题型标签、一键生成 Word 试卷", "base": "TCExam", "arch": "form", "features": ["本校特色题型标签", "一键生成 Word 试卷"], "oss": [["TCExam", "https://github.com/tecnickcom/tcexam"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

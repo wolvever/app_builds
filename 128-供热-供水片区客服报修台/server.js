@@ -2,7 +2,7 @@
 // Generated from PRD #128 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 128, "name": "供热/供水片区客服报修台", "domain": "05", "pain": "停水/停暖公告、片区工单派发、回访满意率", "base": "GLPI / Appsmith", "arch": "admin", "features": ["停水/停暖公告", "片区工单派发", "回访满意率"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"], ["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 128, "name": "供热/供水片区客服报修台", "domain": "05", "pain": "停水/停暖公告、片区工单派发、回访满意率", "base": "Zammad", "arch": "admin", "features": ["停水/停暖公告", "片区工单派发", "回访满意率"], "oss": [["Zammad", "https://github.com/zammad/zammad"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #433 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 433, "name": "程序员面试题库与笔试阅卷台", "domain": "17", "pain": "内部定制业务场景题、面试官评分表汇总", "base": "Formbricks + Directus", "arch": "form", "features": ["内部定制业务场景题", "面试官评分表汇总"], "oss": [["Formbricks", "https://github.com/formbricks/formbricks"], ["Directus", "https://github.com/directus/directus"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 433, "name": "程序员面试题库与笔试阅卷台", "domain": "17", "pain": "内部定制业务场景题、面试官评分表汇总", "base": "TCExam", "arch": "form", "features": ["内部定制业务场景题", "面试官评分表汇总"], "oss": [["TCExam", "https://github.com/tecnickcom/tcexam"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

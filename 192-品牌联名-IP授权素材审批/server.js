@@ -2,7 +2,7 @@
 // Generated from PRD #192 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 192, "name": "品牌联名/IP 授权素材审批", "domain": "08", "pain": "合作方提交包装设计稿、法务/品牌部在线批注", "base": "Directus + 审批流", "arch": "admin", "features": ["合作方提交包装设计稿", "法务/品牌部在线批注"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 192, "name": "品牌联名/IP 授权素材审批", "domain": "08", "pain": "合作方提交包装设计稿、法务/品牌部在线批注", "base": "Fecmall", "arch": "admin", "features": ["合作方提交包装设计稿", "法务/品牌部在线批注"], "oss": [["Fecmall", "https://github.com/fecshop/yii2_fecshop"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

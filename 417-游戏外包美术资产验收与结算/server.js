@@ -2,7 +2,7 @@
 // Generated from PRD #417 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 417, "name": "游戏外包美术资产验收与结算", "domain": "17", "pain": "原画/3D 模型/动作交付审阅、按件核价与结算", "base": "Directus", "arch": "admin", "features": ["原画/3D 模型/动作交付审阅", "按件核价与结算"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 417, "name": "游戏外包美术资产验收与结算", "domain": "17", "pain": "原画/3D 模型/动作交付审阅、按件核价与结算", "base": "Budibase", "arch": "admin", "features": ["原画/3D 模型/动作交付审阅", "按件核价与结算"], "oss": [["Budibase", "https://github.com/Budibase/budibase"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

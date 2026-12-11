@@ -2,7 +2,7 @@
 // Generated from PRD #3 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 3, "name": "实验室危化品领用台账", "domain": "01", "pain": "双人双锁审批、公安报备格式、存量预警定制", "base": "RuoYi / NocoBase", "arch": "admin", "features": ["双人双锁审批", "公安报备格式", "存量预警定制"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"], ["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 3, "name": "实验室危化品领用台账", "domain": "01", "pain": "双人双锁审批、公安报备格式、存量预警定制", "base": "Activiti", "arch": "admin", "features": ["双人双锁审批", "公安报备格式", "存量预警定制"], "oss": [["Activiti", "https://github.com/Activiti/Activiti"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

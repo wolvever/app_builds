@@ -2,7 +2,7 @@
 // Generated from PRD #430 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 430, "name": "内部技术分享与沙龙报名系统", "domain": "17", "pain": "讲师投稿、员工报名、录屏与 PPT 归档", "base": "Strapi + Next.js", "arch": "portal", "features": ["讲师投稿", "员工报名", "录屏与 PPT 归档"], "oss": [["Strapi", "https://github.com/strapi/strapi"], ["Next.js", "https://github.com/vercel/next.js"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 430, "name": "内部技术分享与沙龙报名系统", "domain": "17", "pain": "讲师投稿、员工报名、录屏与 PPT 归档", "base": "Attendize", "arch": "admin", "features": ["讲师投稿", "员工报名", "录屏与 PPT 归档"], "oss": [["Attendize", "https://github.com/Attendize/Attendize"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

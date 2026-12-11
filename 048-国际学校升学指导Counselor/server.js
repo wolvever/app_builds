@@ -2,7 +2,7 @@
 // Generated from PRD #48 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 48, "name": "国际学校升学指导（Counselor）", "domain": "02", "pain": "推荐信进度、标化成绩追踪、选校清单协作", "base": "NocoBase / Teable", "arch": "admin", "features": ["推荐信进度", "标化成绩追踪", "选校清单协作"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"], ["Teable", "https://github.com/teableio/teable"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 48, "name": "国际学校升学指导（Counselor）", "domain": "02", "pain": "推荐信进度、标化成绩追踪、选校清单协作", "base": "Baserow", "arch": "admin", "features": ["推荐信进度", "标化成绩追踪", "选校清单协作"], "oss": [["Baserow", "https://github.com/baserow/baserow"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

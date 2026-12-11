@@ -2,7 +2,7 @@
 // Generated from PRD #152 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 152, "name": "园区班车预约与满载率统计", "domain": "06", "pain": "员工预约座位、核销乘车、线路优化分析", "base": "Next.js + Supabase", "arch": "booking", "features": ["员工预约座位", "核销乘车", "线路优化分析"], "oss": [["Next.js", "https://github.com/vercel/next.js"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 152, "name": "园区班车预约与满载率统计", "domain": "06", "pain": "员工预约座位、核销乘车、线路优化分析", "base": "Easy!Appointments", "arch": "booking", "features": ["员工预约座位", "核销乘车", "线路优化分析"], "oss": [["Easy!Appointments", "https://github.com/alextselegidis/easyappointments"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

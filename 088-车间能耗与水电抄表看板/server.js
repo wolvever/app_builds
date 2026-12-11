@@ -2,7 +2,7 @@
 // Generated from PRD #88 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 88, "name": "车间能耗与水电抄表看板", "domain": "04", "pain": "班组每日抄表、单件产品能耗对比分析", "base": "Metabase + Supabase", "arch": "dashboard", "features": ["班组每日抄表", "单件产品能耗对比分析"], "oss": [["Metabase", "https://github.com/metabase/metabase"], ["Supabase", "https://github.com/supabase/supabase"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 88, "name": "车间能耗与水电抄表看板", "domain": "04", "pain": "班组每日抄表、单件产品能耗对比分析", "base": "Focalboard", "arch": "dashboard", "features": ["班组每日抄表", "单件产品能耗对比分析"], "oss": [["Focalboard", "https://github.com/mattermost/focalboard"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

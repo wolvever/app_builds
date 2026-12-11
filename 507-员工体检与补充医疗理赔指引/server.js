@@ -2,7 +2,7 @@
 // Generated from PRD #507 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 507, "name": "员工体检与补充医疗理赔指引", "domain": "20", "pain": "体检套餐自选、理赔材料自查清单与问答", "base": "Strapi + Formbricks", "arch": "portal", "features": ["体检套餐自选", "理赔材料自查清单与问答"], "oss": [["Strapi", "https://github.com/strapi/strapi"], ["Formbricks", "https://github.com/formbricks/formbricks"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 507, "name": "员工体检与补充医疗理赔指引", "domain": "20", "pain": "体检套餐自选、理赔材料自查清单与问答", "base": "Directus", "arch": "admin", "features": ["体检套餐自选", "理赔材料自查清单与问答"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];
