@@ -2,7 +2,7 @@
 // Generated from PRD #475 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 475, "name": "公益支教老师招募与行程管理", "domain": "19", "pain": "简历筛选、面试排期、支教点物资与安全打卡", "base": "Galette", "arch": "mobile", "features": ["简历筛选", "面试排期", "支教点物资与安全打卡"], "oss": [["Galette", "https://github.com/galette/galette"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 475, "name": "公益支教老师招募与行程管理", "domain": "19", "pain": "简历筛选、面试排期、支教点物资与安全打卡", "base": "SpringBlade", "arch": "mobile", "features": ["简历筛选", "面试排期", "支教点物资与安全打卡"], "oss": [["SpringBlade", "https://github.com/chillzhuang/SpringBlade"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

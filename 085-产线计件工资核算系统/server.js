@@ -2,7 +2,7 @@
 // Generated from PRD #85 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 85, "name": "产线计件工资核算系统", "domain": "04", "pain": "多工序单价、返工扣款、团队分摊系数各厂不同", "base": "ERPNext", "arch": "admin", "features": ["多工序单价", "返工扣款", "团队分摊系数各厂不同"], "oss": [["ERPNext", "https://github.com/frappe/erpnext"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 85, "name": "产线计件工资核算系统", "domain": "04", "pain": "多工序单价、返工扣款、团队分摊系数各厂不同", "base": "Odoo", "arch": "admin", "features": ["多工序单价", "返工扣款", "团队分摊系数各厂不同"], "oss": [["Odoo", "https://github.com/odoo/odoo"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

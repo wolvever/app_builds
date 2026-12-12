@@ -2,7 +2,7 @@
 // Generated from PRD #247 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 247, "name": "党建活动与三会一课记录台", "domain": "10", "pain": "支部活动拍照打卡、党费收缴台账、学习统计", "base": "alf.io", "arch": "mobile", "features": ["支部活动拍照打卡", "党费收缴台账", "学习统计"], "oss": [["alf.io", "https://github.com/alfio-event/alf.io"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 247, "name": "党建活动与三会一课记录台", "domain": "10", "pain": "支部活动拍照打卡、党费收缴台账、学习统计", "base": "Oppia", "arch": "form", "features": ["支部活动拍照打卡", "党费收缴台账", "学习统计"], "oss": [["Oppia", "https://github.com/oppia/oppia"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

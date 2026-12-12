@@ -2,7 +2,7 @@
 // Generated from PRD #245 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 245, "name": "城市绿化/路灯养护巡检台账", "domain": "10", "pain": "资产编号扫码、维修派单、养护单位考核", "base": "NetBox", "arch": "admin", "features": ["资产编号扫码", "维修派单", "养护单位考核"], "oss": [["NetBox", "https://github.com/netbox-community/netbox"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 245, "name": "城市绿化/路灯养护巡检台账", "domain": "10", "pain": "资产编号扫码、维修派单、养护单位考核", "base": "Ralph", "arch": "admin", "features": ["资产编号扫码", "维修派单", "养护单位考核"], "oss": [["Ralph", "https://github.com/allegro/ralph"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #175 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 175, "name": "仓库耗材（纸箱/胶带）领用", "domain": "07", "pain": "班组领用登记、单均包材成本监控", "base": "Snipe-IT", "arch": "admin", "features": ["班组领用登记", "单均包材成本监控"], "oss": [["Snipe-IT", "https://github.com/grokability/snipe-it"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 175, "name": "仓库耗材（纸箱/胶带）领用", "domain": "07", "pain": "班组领用登记、单均包材成本监控", "base": "Prometheus", "arch": "dashboard", "features": ["班组领用登记", "单均包材成本监控"], "oss": [["Prometheus", "https://github.com/prometheus/prometheus"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

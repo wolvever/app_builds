@@ -2,7 +2,7 @@
 // Generated from PRD #156 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 156, "name": "零担/专线运费非标对账单", "domain": "07", "pain": "泡重比、提送货费、上楼费等复杂杂费自动核对", "base": "Akaunting", "arch": "admin", "features": ["泡重比", "提送货费", "上楼费等复杂杂费自动核对"], "oss": [["Akaunting", "https://github.com/akaunting/akaunting"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 156, "name": "零担/专线运费非标对账单", "domain": "07", "pain": "泡重比、提送货费、上楼费等复杂杂费自动核对", "base": "iDempiere", "arch": "admin", "features": ["泡重比", "提送货费", "上楼费等复杂杂费自动核对"], "oss": [["iDempiere", "https://github.com/idempiere/idempiere"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

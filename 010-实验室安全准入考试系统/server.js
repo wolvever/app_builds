@@ -2,7 +2,7 @@
 // Generated from PRD #10 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 10, "name": "实验室安全准入考试系统", "domain": "01", "pain": "按学科（化学/生物/机电）动态组卷与证书签发", "base": "TCExam", "arch": "form", "features": ["按学科（化学/生物/机电）动态组卷与证书签发"], "oss": [["TCExam", "https://github.com/tecnickcom/tcexam"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 10, "name": "实验室安全准入考试系统", "domain": "01", "pain": "按学科（化学/生物/机电）动态组卷与证书签发", "base": "Canvas LMS", "arch": "form", "features": ["按学科（化学/生物/机电）动态组卷与证书签发"], "oss": [["Canvas LMS", "https://github.com/instructure/canvas-lms"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

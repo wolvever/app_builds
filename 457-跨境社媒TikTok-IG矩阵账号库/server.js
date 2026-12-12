@@ -2,7 +2,7 @@
 // Generated from PRD #457 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 457, "name": "跨境社媒（TikTok/IG）矩阵账号库", "domain": "18", "pain": "几百个海外账号/手机/IP/代理对应关系台账", "base": "ABP Framework", "arch": "admin", "features": ["几百个海外账号/手机/IP/代理对应关系台账"], "oss": [["ABP Framework", "https://github.com/abpframework/abp"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 457, "name": "跨境社媒（TikTok/IG）矩阵账号库", "domain": "18", "pain": "几百个海外账号/手机/IP/代理对应关系台账", "base": "Owncast", "arch": "admin", "features": ["几百个海外账号/手机/IP/代理对应关系台账"], "oss": [["Owncast", "https://github.com/owncast/owncast"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #191 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 191, "name": "商超促销员排班与试吃核销", "domain": "08", "pain": "兼职促销打卡、试吃耗材领用、日销上报", "base": "CRMEB", "arch": "booking", "features": ["兼职促销打卡", "试吃耗材领用", "日销上报"], "oss": [["CRMEB", "https://github.com/crmeb/CRMEB"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 191, "name": "商超促销员排班与试吃核销", "domain": "08", "pain": "兼职促销打卡、试吃耗材领用、日销上报", "base": "EverShop", "arch": "booking", "features": ["兼职促销打卡", "试吃耗材领用", "日销上报"], "oss": [["EverShop", "https://github.com/evershopcommerce/evershop"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #483 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 483, "name": "公益科普讲座预约进校园/社区", "domain": "19", "pain": "学校点单选主题、讲师接单、课后反馈收集", "base": "Flarum", "arch": "booking", "features": ["学校点单选主题", "讲师接单", "课后反馈收集"], "oss": [["Flarum", "https://github.com/flarum/flarum"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 483, "name": "公益科普讲座预约进校园/社区", "domain": "19", "pain": "学校点单选主题、讲师接单、课后反馈收集", "base": "Discourse", "arch": "booking", "features": ["学校点单选主题", "讲师接单", "课后反馈收集"], "oss": [["Discourse", "https://github.com/discourse/discourse"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #101 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 101, "name": "研发实验室测试排期系统", "domain": "04", "pain": "环境箱/老化炉/EMC 实验室机台预约与排队", "base": "Cal.com", "arch": "booking", "features": ["环境箱/老化炉/EMC 实验室机台预约与排队"], "oss": [["Cal.com", "https://github.com/calcom/cal.diy"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 101, "name": "研发实验室测试排期系统", "domain": "04", "pain": "环境箱/老化炉/EMC 实验室机台预约与排队", "base": "Gitea", "arch": "booking", "features": ["环境箱/老化炉/EMC 实验室机台预约与排队"], "oss": [["Gitea", "https://github.com/go-gitea/gitea"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #396 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 396, "name": "药物警戒（PV）不良反应收集", "domain": "16", "pain": "病例报告录入、24 小时上报时限倒计时", "base": "Gin-Vue-Admin", "arch": "admin", "features": ["病例报告录入", "24 小时上报时限倒计时"], "oss": [["Gin-Vue-Admin", "https://github.com/flipped-aurora/gin-vue-admin"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 396, "name": "药物警戒（PV）不良反应收集", "domain": "16", "pain": "病例报告录入、24 小时上报时限倒计时", "base": "Budibase", "arch": "admin", "features": ["病例报告录入", "24 小时上报时限倒计时"], "oss": [["Budibase", "https://github.com/Budibase/budibase"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #304 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 304, "name": "会展主办方特邀买家（Hosted Buyer）", "domain": "12", "pain": "买家与展商 1v1 商贸配对日程自动生成", "base": "OSEM", "arch": "admin", "features": ["买家与展商 1v1 商贸配对日程自动生成"], "oss": [["OSEM", "https://github.com/openSUSE/osem"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 304, "name": "会展主办方特邀买家（Hosted Buyer）", "domain": "12", "pain": "买家与展商 1v1 商贸配对日程自动生成", "base": "lamp-cloud", "arch": "admin", "features": ["买家与展商 1v1 商贸配对日程自动生成"], "oss": [["lamp-cloud", "https://github.com/zuihou/lamp-cloud"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

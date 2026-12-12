@@ -2,7 +2,7 @@
 // Generated from PRD #421 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 421, "name": "数据权限与敏感表查询审批", "domain": "17", "pain": "临时申请查生产库脱敏数据、到期自动收回", "base": "RuoYi-Vue-Plus", "arch": "admin", "features": ["临时申请查生产库脱敏数据", "到期自动收回"], "oss": [["RuoYi-Vue-Plus", "https://github.com/dromara/RuoYi-Vue-Plus"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 421, "name": "数据权限与敏感表查询审批", "domain": "17", "pain": "临时申请查生产库脱敏数据、到期自动收回", "base": "Apache Superset", "arch": "dashboard", "features": ["临时申请查生产库脱敏数据", "到期自动收回"], "oss": [["Apache Superset", "https://github.com/apache/superset"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

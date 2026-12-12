@@ -2,7 +2,7 @@
 // Generated from PRD #133 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 133, "name": "大宗建材（钢筋/商混）验收台账", "domain": "06", "pain": "过磅单拍照、进场数量与预算量超耗对比", "base": "Maybe", "arch": "admin", "features": ["过磅单拍照", "进场数量与预算量超耗对比"], "oss": [["Maybe", "https://github.com/maybe-finance/maybe"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 133, "name": "大宗建材（钢筋/商混）验收台账", "domain": "06", "pain": "过磅单拍照、进场数量与预算量超耗对比", "base": "Actual", "arch": "admin", "features": ["过磅单拍照", "进场数量与预算量超耗对比"], "oss": [["Actual", "https://github.com/actualbudget/actual"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

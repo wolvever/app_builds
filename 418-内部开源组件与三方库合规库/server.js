@@ -2,7 +2,7 @@
 // Generated from PRD #418 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 418, "name": "内部开源组件与三方库合规库", "domain": "17", "pain": "排查 GPL 等传染性协议、漏洞版本预警", "base": "ToolJet", "arch": "admin", "features": ["排查 GPL 等传染性协议", "漏洞版本预警"], "oss": [["ToolJet", "https://github.com/ToolJet/ToolJet"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 418, "name": "内部开源组件与三方库合规库", "domain": "17", "pain": "排查 GPL 等传染性协议、漏洞版本预警", "base": "Gitea", "arch": "admin", "features": ["排查 GPL 等传染性协议", "漏洞版本预警"], "oss": [["Gitea", "https://github.com/go-gitea/gitea"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

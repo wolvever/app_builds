@@ -2,7 +2,7 @@
 // Generated from PRD #504 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 504, "name": "会议室大屏状态与扫码抢占", "domain": "20", "pain": "门外平板显示占用状态、超时未签到自动释放", "base": "JimuReport", "arch": "dashboard", "features": ["门外平板显示占用状态", "超时未签到自动释放"], "oss": [["JimuReport", "https://github.com/jeecgboot/JimuReport"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 504, "name": "会议室大屏状态与扫码抢占", "domain": "20", "pain": "门外平板显示占用状态、超时未签到自动释放", "base": "BigBlueButton", "arch": "dashboard", "features": ["门外平板显示占用状态", "超时未签到自动释放"], "oss": [["BigBlueButton", "https://github.com/bigbluebutton/bigbluebutton"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

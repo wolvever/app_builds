@@ -2,7 +2,7 @@
 // Generated from PRD #159 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 159, "name": "冷链车温湿度异常申诉处理", "domain": "07", "pain": "温度超标报警留痕、客户签收异常确认", "base": "Fleetbase", "arch": "admin", "features": ["温度超标报警留痕", "客户签收异常确认"], "oss": [["Fleetbase", "https://github.com/fleetbase/fleetbase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 159, "name": "冷链车温湿度异常申诉处理", "domain": "07", "pain": "温度超标报警留痕、客户签收异常确认", "base": "iDempiere", "arch": "admin", "features": ["温度超标报警留痕", "客户签收异常确认"], "oss": [["iDempiere", "https://github.com/idempiere/idempiere"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

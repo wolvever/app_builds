@@ -2,7 +2,7 @@
 // Generated from PRD #381 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 381, "name": "4S 店金融按揭与保险返佣台", "domain": "15", "pain": "银行/保司返点政策多变、销售顾问提成核算", "base": "SuiteCRM", "arch": "admin", "features": ["银行/保司返点政策多变", "销售顾问提成核算"], "oss": [["SuiteCRM", "https://github.com/salesagility/SuiteCRM"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 381, "name": "4S 店金融按揭与保险返佣台", "domain": "15", "pain": "银行/保司返点政策多变、销售顾问提成核算", "base": "ToolJet", "arch": "admin", "features": ["银行/保司返点政策多变", "销售顾问提成核算"], "oss": [["ToolJet", "https://github.com/ToolJet/ToolJet"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

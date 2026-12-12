@@ -2,7 +2,7 @@
 // Generated from PRD #194 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 194, "name": "电商多平台售后退款对账", "domain": "08", "pain": "抖/淘/拼平台扣款与仓库实际退货差异核对", "base": "PrestaShop", "arch": "admin", "features": ["抖/淘/拼平台扣款与仓库实际退货差异核对"], "oss": [["PrestaShop", "https://github.com/PrestaShop/PrestaShop"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 194, "name": "电商多平台售后退款对账", "domain": "08", "pain": "抖/淘/拼平台扣款与仓库实际退货差异核对", "base": "Shopizer", "arch": "admin", "features": ["抖/淘/拼平台扣款与仓库实际退货差异核对"], "oss": [["Shopizer", "https://github.com/shopizer-ecommerce/shopizer"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

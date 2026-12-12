@@ -2,7 +2,7 @@
 // Generated from PRD #424 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 424, "name": "企业内部 AI Prompt 与 Agent 市集", "domain": "17", "pain": "各部门沉淀好用的提示词与工作流、内部共享", "base": "Budibase", "arch": "admin", "features": ["各部门沉淀好用的提示词与工作流", "内部共享"], "oss": [["Budibase", "https://github.com/Budibase/budibase"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 424, "name": "企业内部 AI Prompt 与 Agent 市集", "domain": "17", "pain": "各部门沉淀好用的提示词与工作流、内部共享", "base": "Langflow", "arch": "admin", "features": ["各部门沉淀好用的提示词与工作流", "内部共享"], "oss": [["Langflow", "https://github.com/langflow-ai/langflow"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

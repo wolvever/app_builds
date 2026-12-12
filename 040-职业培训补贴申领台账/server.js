@@ -2,7 +2,7 @@
 // Generated from PRD #40 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 40, "name": "职业培训补贴申领台账", "domain": "02", "pain": "人社局打卡要求、学员资料齐套性检查", "base": "Chamilo", "arch": "form", "features": ["人社局打卡要求", "学员资料齐套性检查"], "oss": [["Chamilo", "https://github.com/chamilo/chamilo-lms"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 40, "name": "职业培训补贴申领台账", "domain": "02", "pain": "人社局打卡要求、学员资料齐套性检查", "base": "FileBrowser", "arch": "mobile", "features": ["人社局打卡要求", "学员资料齐套性检查"], "oss": [["FileBrowser", "https://github.com/filebrowser/filebrowser"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

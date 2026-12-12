@@ -2,7 +2,7 @@
 // Generated from PRD #281 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 281, "name": "食品研发配料表与营养成分算", "domain": "11", "pain": "按原料国标数据自动计算包装营养成分表", "base": "Apache Superset", "arch": "dashboard", "features": ["按原料国标数据自动计算包装营养成分表"], "oss": [["Apache Superset", "https://github.com/apache/superset"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 281, "name": "食品研发配料表与营养成分算", "domain": "11", "pain": "按原料国标数据自动计算包装营养成分表", "base": "SonarQube", "arch": "admin", "features": ["按原料国标数据自动计算包装营养成分表"], "oss": [["SonarQube", "https://github.com/SonarSource/sonarqube"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

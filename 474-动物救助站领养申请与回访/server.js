@@ -2,7 +2,7 @@
 // Generated from PRD #474 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 474, "name": "动物救助站领养申请与回访", "domain": "19", "pain": "领养人问卷筛选、领养协议电子签、定期打卡", "base": "Documenso", "arch": "form", "features": ["领养人问卷筛选", "领养协议电子签", "定期打卡"], "oss": [["Documenso", "https://github.com/documenso/documenso"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 474, "name": "动物救助站领养申请与回访", "domain": "19", "pain": "领养人问卷筛选、领养协议电子签、定期打卡", "base": "KoboToolbox", "arch": "form", "features": ["领养人问卷筛选", "领养协议电子签", "定期打卡"], "oss": [["KoboToolbox", "https://github.com/kobotoolbox/kpi"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

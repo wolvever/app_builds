@@ -2,7 +2,7 @@
 // Generated from PRD #188 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 188, "name": "门店陈列道具与物料申领", "domain": "08", "pain": "季度换季海报/灯箱/货架各门店尺寸统计与派发", "base": "likeshop", "arch": "admin", "features": ["季度换季海报/灯箱/货架各门店尺寸统计与派发"], "oss": [["likeshop", "https://gitee.com/likeshop/likeshop"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 188, "name": "门店陈列道具与物料申领", "domain": "08", "pain": "季度换季海报/灯箱/货架各门店尺寸统计与派发", "base": "Vendure", "arch": "admin", "features": ["季度换季海报/灯箱/货架各门店尺寸统计与派发"], "oss": [["Vendure", "https://github.com/vendure-ecommerce/vendure"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

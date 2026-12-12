@@ -2,7 +2,7 @@
 // Generated from PRD #482 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 482, "name": "体育协会裁判员/教练员注册库", "domain": "19", "pain": "证照年审、执裁场次记录、赛事指派", "base": "RuoYi-Vue-Plus", "arch": "admin", "features": ["证照年审", "执裁场次记录", "赛事指派"], "oss": [["RuoYi-Vue-Plus", "https://github.com/dromara/RuoYi-Vue-Plus"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 482, "name": "体育协会裁判员/教练员注册库", "domain": "19", "pain": "证照年审、执裁场次记录、赛事指派", "base": "Teable", "arch": "admin", "features": ["证照年审", "执裁场次记录", "赛事指派"], "oss": [["Teable", "https://github.com/teableio/teable"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

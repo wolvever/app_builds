@@ -2,7 +2,7 @@
 // Generated from PRD #325 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 325, "name": "演播室/摄影棚排期与计费", "domain": "13", "pain": "影棚时段预订、置景费/电费/器材费合并结算", "base": "pig", "arch": "admin", "features": ["影棚时段预订", "置景费/电费/器材费合并结算"], "oss": [["pig", "https://github.com/pig-mesh/pig"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 325, "name": "演播室/摄影棚排期与计费", "domain": "13", "pain": "影棚时段预订、置景费/电费/器材费合并结算", "base": "Kill Bill", "arch": "admin", "features": ["影棚时段预订", "置景费/电费/器材费合并结算"], "oss": [["Kill Bill", "https://github.com/killbill/killbill"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

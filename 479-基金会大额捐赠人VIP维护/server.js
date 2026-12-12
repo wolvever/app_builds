@@ -2,7 +2,7 @@
 // Generated from PRD #479 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 479, "name": "基金会大额捐赠人（VIP）维护", "domain": "19", "pain": "捐赠意向跟进、定制感谢信、年度税务抵扣证明", "base": "Galette", "arch": "admin", "features": ["捐赠意向跟进", "定制感谢信", "年度税务抵扣证明"], "oss": [["Galette", "https://github.com/galette/galette"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 479, "name": "基金会大额捐赠人（VIP）维护", "domain": "19", "pain": "捐赠意向跟进、定制感谢信、年度税务抵扣证明", "base": "Tailchat", "arch": "admin", "features": ["捐赠意向跟进", "定制感谢信", "年度税务抵扣证明"], "oss": [["Tailchat", "https://github.com/msgbyte/tailchat"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

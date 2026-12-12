@@ -2,7 +2,7 @@
 // Generated from PRD #302 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 302, "name": "高尔夫/马术俱乐部会员订场", "domain": "12", "pain": "球童/马匹配对、果岭费记账、赛事成绩榜", "base": "Galette", "arch": "booking", "features": ["球童/马匹配对", "果岭费记账", "赛事成绩榜"], "oss": [["Galette", "https://github.com/galette/galette"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 302, "name": "高尔夫/马术俱乐部会员订场", "domain": "12", "pain": "球童/马匹配对、果岭费记账、赛事成绩榜", "base": "Bigcapital", "arch": "booking", "features": ["球童/马匹配对", "果岭费记账", "赛事成绩榜"], "oss": [["Bigcapital", "https://github.com/bigcapitalhq/bigcapital"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

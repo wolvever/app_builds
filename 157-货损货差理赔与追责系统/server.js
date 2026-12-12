@@ -2,7 +2,7 @@
 // Generated from PRD #157 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 157, "name": "货损货差理赔与追责系统", "domain": "07", "pain": "现场拍照定损、承运商扣款、保险理赔追踪", "base": "Fleetbase", "arch": "admin", "features": ["现场拍照定损", "承运商扣款", "保险理赔追踪"], "oss": [["Fleetbase", "https://github.com/fleetbase/fleetbase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 157, "name": "货损货差理赔与追责系统", "domain": "07", "pain": "现场拍照定损、承运商扣款、保险理赔追踪", "base": "OpenBoxes", "arch": "admin", "features": ["现场拍照定损", "承运商扣款", "保险理赔追踪"], "oss": [["OpenBoxes", "https://github.com/openboxes/openboxes"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

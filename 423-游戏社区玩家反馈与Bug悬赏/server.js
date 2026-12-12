@@ -2,7 +2,7 @@
 // Generated from PRD #423 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 423, "name": "游戏社区玩家反馈与 Bug 悬赏", "domain": "17", "pain": "玩家提交 Bug 录屏、核实后自动发游戏内礼包码", "base": "NodeBB", "arch": "portal", "features": ["玩家提交 Bug 录屏", "核实后自动发游戏内礼包码"], "oss": [["NodeBB", "https://github.com/NodeBB/NodeBB"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 423, "name": "游戏社区玩家反馈与 Bug 悬赏", "domain": "17", "pain": "玩家提交 Bug 录屏、核实后自动发游戏内礼包码", "base": "Lobsters", "arch": "portal", "features": ["玩家提交 Bug 录屏", "核实后自动发游戏内礼包码"], "oss": [["Lobsters", "https://github.com/lobsters/lobsters"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

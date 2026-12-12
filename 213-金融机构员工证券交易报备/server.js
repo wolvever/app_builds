@@ -2,7 +2,7 @@
 // Generated from PRD #213 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 213, "name": "金融机构员工证券交易报备", "domain": "09", "pain": "从业人员直系亲属账户申报、敏感期交易拦截", "base": "Yudao", "arch": "admin", "features": ["从业人员直系亲属账户申报", "敏感期交易拦截"], "oss": [["Yudao", "https://github.com/YunaiV/ruoyi-vue-pro"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 213, "name": "金融机构员工证券交易报备", "domain": "09", "pain": "从业人员直系亲属账户申报、敏感期交易拦截", "base": "Guns", "arch": "admin", "features": ["从业人员直系亲属账户申报", "敏感期交易拦截"], "oss": [["Guns", "https://github.com/stylefeng/Guns"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

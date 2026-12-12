@@ -2,7 +2,7 @@
 // Generated from PRD #51 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 51, "name": "校友企业招聘与实习内推", "domain": "02", "pain": "仅限本校学生的岗位墙、简历直投班主任", "base": "OpenCATS", "arch": "admin", "features": ["仅限本校学生的岗位墙", "简历直投班主任"], "oss": [["OpenCATS", "https://github.com/opencats/OpenCATS"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 51, "name": "校友企业招聘与实习内推", "domain": "02", "pain": "仅限本校学生的岗位墙、简历直投班主任", "base": "Horilla", "arch": "admin", "features": ["仅限本校学生的岗位墙", "简历直投班主任"], "oss": [["Horilla", "https://github.com/horilla-opensource/horilla"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

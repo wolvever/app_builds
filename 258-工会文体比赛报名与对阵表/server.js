@@ -2,7 +2,7 @@
 // Generated from PRD #258 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 258, "name": "工会文体比赛报名与对阵表", "domain": "10", "pain": "篮球/羽毛球赛报名、自动生成淘汰赛对阵图", "base": "pretix", "arch": "admin", "features": ["篮球/羽毛球赛报名", "自动生成淘汰赛对阵图"], "oss": [["pretix", "https://github.com/pretix/pretix"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 258, "name": "工会文体比赛报名与对阵表", "domain": "10", "pain": "篮球/羽毛球赛报名、自动生成淘汰赛对阵图", "base": "OhMyForm", "arch": "form", "features": ["篮球/羽毛球赛报名", "自动生成淘汰赛对阵图"], "oss": [["OhMyForm", "https://github.com/ohmyform/ohmyform"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

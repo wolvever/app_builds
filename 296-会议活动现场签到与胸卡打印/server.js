@@ -2,7 +2,7 @@
 // Generated from PRD #296 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 296, "name": "会议活动现场签到与胸卡打印", "domain": "12", "pain": "扫码秒打胸卡、VIP 到场大屏/企微实时通知", "base": "Indico", "arch": "dashboard", "features": ["扫码秒打胸卡", "VIP 到场大屏/企微实时通知"], "oss": [["Indico", "https://github.com/indico/indico"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 296, "name": "会议活动现场签到与胸卡打印", "domain": "12", "pain": "扫码秒打胸卡、VIP 到场大屏/企微实时通知", "base": "JimuReport", "arch": "dashboard", "features": ["扫码秒打胸卡", "VIP 到场大屏/企微实时通知"], "oss": [["JimuReport", "https://github.com/jeecgboot/JimuReport"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #492 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 492, "name": "公司内部二手闲置/福利集市", "domain": "20", "pain": "淘汰电脑/闲置物品内部竞拍或低价认领", "base": "WordPress", "arch": "portal", "features": ["淘汰电脑/闲置物品内部竞拍或低价认领"], "oss": [["WordPress", "https://github.com/WordPress/WordPress"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 492, "name": "公司内部二手闲置/福利集市", "domain": "20", "pain": "淘汰电脑/闲置物品内部竞拍或低价认领", "base": "Wagtail", "arch": "portal", "features": ["淘汰电脑/闲置物品内部竞拍或低价认领"], "oss": [["Wagtail", "https://github.com/wagtail/wagtail"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

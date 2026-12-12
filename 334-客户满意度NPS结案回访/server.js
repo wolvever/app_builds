@@ -2,7 +2,7 @@
 // Generated from PRD #334 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 334, "name": "客户满意度（NPS）结案回访", "domain": "13", "pain": "项目结束自动发匿名问卷、低分预警给合伙人", "base": "LimeSurvey", "arch": "form", "features": ["项目结束自动发匿名问卷", "低分预警给合伙人"], "oss": [["LimeSurvey", "https://github.com/LimeSurvey/LimeSurvey"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 334, "name": "客户满意度（NPS）结案回访", "domain": "13", "pain": "项目结束自动发匿名问卷、低分预警给合伙人", "base": "KoboToolbox", "arch": "form", "features": ["项目结束自动发匿名问卷", "低分预警给合伙人"], "oss": [["KoboToolbox", "https://github.com/kobotoolbox/kpi"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

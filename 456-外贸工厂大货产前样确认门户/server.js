@@ -2,7 +2,7 @@
 // Generated from PRD #456 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 456, "name": "外贸工厂大货产前样确认门户", "domain": "18", "pain": "在线发产前样高清图/细节视频给海外买家签字", "base": "WordPress", "arch": "portal", "features": ["在线发产前样高清图/细节视频给海外买家签字"], "oss": [["WordPress", "https://github.com/WordPress/WordPress"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 456, "name": "外贸工厂大货产前样确认门户", "domain": "18", "pain": "在线发产前样高清图/细节视频给海外买家签字", "base": "dotCMS", "arch": "portal", "features": ["在线发产前样高清图/细节视频给海外买家签字"], "oss": [["dotCMS", "https://github.com/dotCMS/core"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

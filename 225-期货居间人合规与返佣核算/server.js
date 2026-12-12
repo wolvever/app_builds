@@ -2,7 +2,7 @@
 // Generated from PRD #225 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 225, "name": "期货居间人合规与返佣核算", "domain": "09", "pain": "居间协议管理、客户归属核对、月度返佣计算", "base": "SuiteCRM", "arch": "admin", "features": ["居间协议管理", "客户归属核对", "月度返佣计算"], "oss": [["SuiteCRM", "https://github.com/salesagility/SuiteCRM"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 225, "name": "期货居间人合规与返佣核算", "domain": "09", "pain": "居间协议管理、客户归属核对、月度返佣计算", "base": "OpenL Tablets", "arch": "admin", "features": ["居间协议管理", "客户归属核对", "月度返佣计算"], "oss": [["OpenL Tablets", "https://github.com/openl-tablets/openl-tablets"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

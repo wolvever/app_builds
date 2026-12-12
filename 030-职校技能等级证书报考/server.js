@@ -2,7 +2,7 @@
 // Generated from PRD #30 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 30, "name": "职校技能等级证书报考", "domain": "02", "pain": "身份证核验、考场编排、准考证批量打印", "base": "JimuReport", "arch": "dashboard", "features": ["身份证核验", "考场编排", "准考证批量打印"], "oss": [["JimuReport", "https://github.com/jeecgboot/JimuReport"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 30, "name": "职校技能等级证书报考", "domain": "02", "pain": "身份证核验、考场编排、准考证批量打印", "base": "Flowise", "arch": "admin", "features": ["身份证核验", "考场编排", "准考证批量打印"], "oss": [["Flowise", "https://github.com/FlowiseAI/Flowise"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

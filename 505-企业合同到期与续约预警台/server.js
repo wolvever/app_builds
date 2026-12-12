@@ -2,7 +2,7 @@
 // Generated from PRD #505 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 505, "name": "企业合同到期与续约预警台", "domain": "20", "pain": "房租/软件订阅/服务外包合同提前 60 天预警", "base": "Ghost", "arch": "portal", "features": ["房租/软件订阅/服务外包合同提前 60 天预警"], "oss": [["Ghost", "https://github.com/TryGhost/Ghost"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 505, "name": "企业合同到期与续约预警台", "domain": "20", "pain": "房租/软件订阅/服务外包合同提前 60 天预警", "base": "Documenso", "arch": "admin", "features": ["房租/软件订阅/服务外包合同提前 60 天预警"], "oss": [["Documenso", "https://github.com/documenso/documenso"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

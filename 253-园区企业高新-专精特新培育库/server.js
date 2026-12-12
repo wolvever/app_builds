@@ -2,7 +2,7 @@
 // Generated from PRD #253 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 253, "name": "园区企业高新/专精特新培育库", "domain": "10", "pain": "梯队企业档案、研发占比/专利数达标预警", "base": "Omeka", "arch": "portal", "features": ["梯队企业档案", "研发占比/专利数达标预警"], "oss": [["Omeka", "https://github.com/omeka/Omeka"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 253, "name": "园区企业高新/专精特新培育库", "domain": "10", "pain": "梯队企业档案、研发占比/专利数达标预警", "base": "Gitness", "arch": "admin", "features": ["梯队企业档案", "研发占比/专利数达标预警"], "oss": [["Gitness", "https://github.com/harness/gitness"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

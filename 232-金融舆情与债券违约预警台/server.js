@@ -2,7 +2,7 @@
 // Generated from PRD #232 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 232, "name": "金融舆情与债券违约预警台", "domain": "09", "pain": "抓取持仓主体负面新闻、AI 摘要推送风控群", "base": "Novu", "arch": "admin", "features": ["抓取持仓主体负面新闻", "AI 摘要推送风控群"], "oss": [["Novu", "https://github.com/novuhq/novu"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 232, "name": "金融舆情与债券违约预警台", "domain": "09", "pain": "抓取持仓主体负面新闻、AI 摘要推送风控群", "base": "Gradio", "arch": "portal", "features": ["抓取持仓主体负面新闻", "AI 摘要推送风控群"], "oss": [["Gradio", "https://github.com/gradio-app/gradio"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #135 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 135, "name": "工程竣工资料归档齐套检查", "domain": "06", "pain": "按城建档案馆目录核对缺失文件、移交清单", "base": "Omeka", "arch": "portal", "features": ["按城建档案馆目录核对缺失文件", "移交清单"], "oss": [["Omeka", "https://github.com/omeka/Omeka"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 135, "name": "工程竣工资料归档齐套检查", "domain": "06", "pain": "按城建档案馆目录核对缺失文件、移交清单", "base": "FileBrowser", "arch": "admin", "features": ["按城建档案馆目录核对缺失文件", "移交清单"], "oss": [["FileBrowser", "https://github.com/filebrowser/filebrowser"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

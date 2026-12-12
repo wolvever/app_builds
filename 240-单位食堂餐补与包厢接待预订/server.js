@@ -2,7 +2,7 @@
 // Generated from PRD #240 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 240, "name": "单位食堂餐补与包厢接待预订", "domain": "10", "pain": "内部公务接待审批、包厢排期、标准控费", "base": "TastyIgniter", "arch": "admin", "features": ["内部公务接待审批", "包厢排期", "标准控费"], "oss": [["TastyIgniter", "https://github.com/tastyigniter/TastyIgniter"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 240, "name": "单位食堂餐补与包厢接待预订", "domain": "10", "pain": "内部公务接待审批、包厢排期、标准控费", "base": "Camunda", "arch": "admin", "features": ["内部公务接待审批", "包厢排期", "标准控费"], "oss": [["Camunda", "https://github.com/camunda/camunda-bpm-platform"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

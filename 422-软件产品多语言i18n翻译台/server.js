@@ -2,7 +2,7 @@
 // Generated from PRD #422 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 422, "name": "软件产品多语言（i18n）翻译台", "domain": "17", "pain": "词条增量同步、AI 预翻译、母语校对与导出 JSON", "base": "Docusaurus", "arch": "portal", "features": ["词条增量同步", "AI 预翻译", "母语校对与导出 JSON"], "oss": [["Docusaurus", "https://github.com/facebook/docusaurus"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 422, "name": "软件产品多语言（i18n）翻译台", "domain": "17", "pain": "词条增量同步、AI 预翻译、母语校对与导出 JSON", "base": "Weblate", "arch": "admin", "features": ["词条增量同步", "AI 预翻译", "母语校对与导出 JSON"], "oss": [["Weblate", "https://github.com/WeblateOrg/weblate"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

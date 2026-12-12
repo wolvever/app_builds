@@ -2,7 +2,7 @@
 // Generated from PRD #197 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 197, "name": "新品研发（NPDI）试吃/盲测", "domain": "08", "pain": "内部员工/种子用户盲测打分、风味雷达图汇总", "base": "Shopizer", "arch": "dashboard", "features": ["内部员工/种子用户盲测打分", "风味雷达图汇总"], "oss": [["Shopizer", "https://github.com/shopizer-ecommerce/shopizer"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 197, "name": "新品研发（NPDI）试吃/盲测", "domain": "08", "pain": "内部员工/种子用户盲测打分、风味雷达图汇总", "base": "Vendure", "arch": "dashboard", "features": ["内部员工/种子用户盲测打分", "风味雷达图汇总"], "oss": [["Vendure", "https://github.com/vendure-ecommerce/vendure"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

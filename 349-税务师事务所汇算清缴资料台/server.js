@@ -2,7 +2,7 @@
 // Generated from PRD #349 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 349, "name": "税务师事务所汇算清缴资料台", "domain": "14", "pain": "企业纳税调整项收集、风险点提示与报告归档", "base": "OhMyForm", "arch": "form", "features": ["企业纳税调整项收集", "风险点提示与报告归档"], "oss": [["OhMyForm", "https://github.com/ohmyform/ohmyform"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 349, "name": "税务师事务所汇算清缴资料台", "domain": "14", "pain": "企业纳税调整项收集、风险点提示与报告归档", "base": "eladmin", "arch": "admin", "features": ["企业纳税调整项收集", "风险点提示与报告归档"], "oss": [["eladmin", "https://github.com/elunez/eladmin"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

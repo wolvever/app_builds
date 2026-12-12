@@ -2,7 +2,7 @@
 // Generated from PRD #11 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 11, "name": "教学工作量核算系统", "domain": "01", "pain": "理论课/实验课/带毕业设计折算系数各院不同", "base": "Kimai", "arch": "admin", "features": ["理论课/实验课/带毕业设计折算系数各院不同"], "oss": [["Kimai", "https://github.com/kimai/kimai"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 11, "name": "教学工作量核算系统", "domain": "01", "pain": "理论课/实验课/带毕业设计折算系数各院不同", "base": "BigBlueButton", "arch": "form", "features": ["理论课/实验课/带毕业设计折算系数各院不同"], "oss": [["BigBlueButton", "https://github.com/bigbluebutton/bigbluebutton"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

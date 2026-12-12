@@ -2,7 +2,7 @@
 // Generated from PRD #223 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 223, "name": "信托/资管产品兑付日历看板", "domain": "09", "pain": "存续产品付息/到期日提醒、流动性备付测算", "base": "Kanboard", "arch": "dashboard", "features": ["存续产品付息/到期日提醒", "流动性备付测算"], "oss": [["Kanboard", "https://github.com/kanboard/kanboard"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 223, "name": "信托/资管产品兑付日历看板", "domain": "09", "pain": "存续产品付息/到期日提醒、流动性备付测算", "base": "Focalboard", "arch": "dashboard", "features": ["存续产品付息/到期日提醒", "流动性备付测算"], "oss": [["Focalboard", "https://github.com/mattermost/focalboard"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

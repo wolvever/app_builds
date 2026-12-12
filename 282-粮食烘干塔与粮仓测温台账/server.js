@@ -2,7 +2,7 @@
 // Generated from PRD #282 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 282, "name": "粮食烘干塔与粮仓测温台账", "domain": "11", "pain": "仓位水分/温度定时记录、熏蒸作业记录", "base": "Sakai", "arch": "form", "features": ["仓位水分/温度定时记录", "熏蒸作业记录"], "oss": [["Sakai", "https://github.com/sakaiproject/sakai"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 282, "name": "粮食烘干塔与粮仓测温台账", "domain": "11", "pain": "仓位水分/温度定时记录、熏蒸作业记录", "base": "Canvas LMS", "arch": "form", "features": ["仓位水分/温度定时记录", "熏蒸作业记录"], "oss": [["Canvas LMS", "https://github.com/instructure/canvas-lms"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

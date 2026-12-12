@@ -2,7 +2,7 @@
 // Generated from PRD #224 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 224, "name": "银行同业授信额度监控台账", "domain": "09", "pain": "同业对手方额度占用、到期复评提醒", "base": "eladmin", "arch": "admin", "features": ["同业对手方额度占用", "到期复评提醒"], "oss": [["eladmin", "https://github.com/elunez/eladmin"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 224, "name": "银行同业授信额度监控台账", "domain": "09", "pain": "同业对手方额度占用、到期复评提醒", "base": "Uptime Kuma", "arch": "dashboard", "features": ["同业对手方额度占用", "到期复评提醒"], "oss": [["Uptime Kuma", "https://github.com/louislam/uptime-kuma"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

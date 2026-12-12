@@ -2,7 +2,7 @@
 // Generated from PRD #97 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 97, "name": "产线换型（SMED）计时分析", "domain": "04", "pain": "记录换模各步骤耗时、生成改善趋势图", "base": "ERPNext", "arch": "admin", "features": ["记录换模各步骤耗时", "生成改善趋势图"], "oss": [["ERPNext", "https://github.com/frappe/erpnext"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 97, "name": "产线换型（SMED）计时分析", "domain": "04", "pain": "记录换模各步骤耗时、生成改善趋势图", "base": "Memos", "arch": "knowledge", "features": ["记录换模各步骤耗时", "生成改善趋势图"], "oss": [["Memos", "https://github.com/usememos/memos"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

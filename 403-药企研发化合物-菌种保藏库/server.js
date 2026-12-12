@@ -2,7 +2,7 @@
 // Generated from PRD #403 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 403, "name": "药企研发化合物/菌种保藏库", "domain": "16", "pain": "化合物结构式/编号检索、领用审批", "base": "Camunda", "arch": "admin", "features": ["化合物结构式/编号检索", "领用审批"], "oss": [["Camunda", "https://github.com/camunda/camunda-bpm-platform"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 403, "name": "药企研发化合物/菌种保藏库", "domain": "16", "pain": "化合物结构式/编号检索、领用审批", "base": "Gitea", "arch": "admin", "features": ["化合物结构式/编号检索", "领用审批"], "oss": [["Gitea", "https://github.com/go-gitea/gitea"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

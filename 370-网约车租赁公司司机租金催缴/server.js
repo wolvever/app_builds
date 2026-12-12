@@ -2,7 +2,7 @@
 // Generated from PRD #370 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 370, "name": "网约车租赁公司司机租金催缴", "domain": "15", "pain": "司机周租/月租账单、逾期锁车提醒、事故定责", "base": "go-admin", "arch": "admin", "features": ["司机周租/月租账单", "逾期锁车提醒", "事故定责"], "oss": [["go-admin", "https://github.com/go-admin-team/go-admin"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 370, "name": "网约车租赁公司司机租金催缴", "domain": "15", "pain": "司机周租/月租账单、逾期锁车提醒、事故定责", "base": "Appsmith", "arch": "admin", "features": ["司机周租/月租账单", "逾期锁车提醒", "事故定责"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #390 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 390, "name": "实验动物房笼位与繁殖台账", "domain": "16", "pain": "小鼠品系/基因型/出生日期记录、笼位费核算", "base": "OpenClinica", "arch": "admin", "features": ["小鼠品系/基因型/出生日期记录", "笼位费核算"], "oss": [["OpenClinica", "https://github.com/OpenClinica/OpenClinica"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 390, "name": "实验动物房笼位与繁殖台账", "domain": "16", "pain": "小鼠品系/基因型/出生日期记录、笼位费核算", "base": "GrowthBook", "arch": "admin", "features": ["小鼠品系/基因型/出生日期记录", "笼位费核算"], "oss": [["GrowthBook", "https://github.com/growthbook/growthbook"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

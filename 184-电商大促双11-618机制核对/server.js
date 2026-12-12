@@ -2,7 +2,7 @@
 // Generated from PRD #184 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 184, "name": "电商大促（双11/618）机制核对", "domain": "08", "pain": "满减/赠品/优惠券叠加试算、防破价“薅羊毛”", "base": "PrestaShop", "arch": "admin", "features": ["满减/赠品/优惠券叠加试算", "防破价“薅羊毛”"], "oss": [["PrestaShop", "https://github.com/PrestaShop/PrestaShop"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 184, "name": "电商大促（双11/618）机制核对", "domain": "08", "pain": "满减/赠品/优惠券叠加试算、防破价“薅羊毛”", "base": "Saleor", "arch": "admin", "features": ["满减/赠品/优惠券叠加试算", "防破价“薅羊毛”"], "oss": [["Saleor", "https://github.com/saleor/saleor"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

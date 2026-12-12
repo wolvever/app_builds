@@ -2,7 +2,7 @@
 // Generated from PRD #408 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 408, "name": "基因测序仪上机排班与生信队列", "domain": "16", "pain": "测序芯片凑单、上机排期、下机数据交付通知", "base": "n8n", "arch": "booking", "features": ["测序芯片凑单", "上机排期", "下机数据交付通知"], "oss": [["n8n", "https://github.com/n8n-io/n8n"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 408, "name": "基因测序仪上机排班与生信队列", "domain": "16", "pain": "测序芯片凑单、上机排期、下机数据交付通知", "base": "Novu", "arch": "booking", "features": ["测序芯片凑单", "上机排期", "下机数据交付通知"], "oss": [["Novu", "https://github.com/novuhq/novu"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

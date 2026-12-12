@@ -2,7 +2,7 @@
 // Generated from PRD #463 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 463, "name": "海外展会搭建与展品回运追踪", "domain": "18", "pain": "ATA 单证册管理、展品装箱清单与回运核对", "base": "eladmin", "arch": "admin", "features": ["ATA 单证册管理", "展品装箱清单与回运核对"], "oss": [["eladmin", "https://github.com/elunez/eladmin"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 463, "name": "海外展会搭建与展品回运追踪", "domain": "18", "pain": "ATA 单证册管理、展品装箱清单与回运核对", "base": "SRS", "arch": "admin", "features": ["ATA 单证册管理", "展品装箱清单与回运核对"], "oss": [["SRS", "https://github.com/ossrs/srs"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

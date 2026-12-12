@@ -2,7 +2,7 @@
 // Generated from PRD #25 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 25, "name": "校园维修报修与派单系统", "domain": "01", "pain": "水电/网络/宿管分类派单、完工评价与耗材统计", "base": "GLPI", "arch": "admin", "features": ["水电/网络/宿管分类派单", "完工评价与耗材统计"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 25, "name": "校园维修报修与派单系统", "domain": "01", "pain": "水电/网络/宿管分类派单、完工评价与耗材统计", "base": "Metabase", "arch": "dashboard", "features": ["水电/网络/宿管分类派单", "完工评价与耗材统计"], "oss": [["Metabase", "https://github.com/metabase/metabase"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

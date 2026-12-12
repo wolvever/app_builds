@@ -2,7 +2,7 @@
 // Generated from PRD #190 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 190, "name": "食品/美妆临期品预警与调拨", "domain": "08", "pain": "效期红黄绿灯、临期品自动推送折扣渠道", "base": "Bagisto", "arch": "admin", "features": ["效期红黄绿灯", "临期品自动推送折扣渠道"], "oss": [["Bagisto", "https://github.com/bagisto/bagisto"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 190, "name": "食品/美妆临期品预警与调拨", "domain": "08", "pain": "效期红黄绿灯、临期品自动推送折扣渠道", "base": "Django Oscar", "arch": "admin", "features": ["效期红黄绿灯", "临期品自动推送折扣渠道"], "oss": [["Django Oscar", "https://github.com/django-oscar/django-oscar"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

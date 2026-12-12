@@ -2,7 +2,7 @@
 // Generated from PRD #15 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 15, "name": "科研成果认领与年终统计", "domain": "01", "pain": "SCI/EI/专利/软著分区认领与学院绩效折算", "base": "Horilla", "arch": "admin", "features": ["SCI/EI/专利/软著分区认领与学院绩效折算"], "oss": [["Horilla", "https://github.com/horilla-opensource/horilla"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 15, "name": "科研成果认领与年终统计", "domain": "01", "pain": "SCI/EI/专利/软著分区认领与学院绩效折算", "base": "DHIS2", "arch": "dashboard", "features": ["SCI/EI/专利/软著分区认领与学院绩效折算"], "oss": [["DHIS2", "https://github.com/dhis2/dhis2-core"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

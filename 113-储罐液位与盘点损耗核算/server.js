@@ -2,7 +2,7 @@
 // Generated from PRD #113 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 113, "name": "储罐液位与盘点损耗核算", "domain": "05", "pain": "每日盘库、温压补偿计算、损耗率异常告警", "base": "OCS Inventory", "arch": "admin", "features": ["每日盘库", "温压补偿计算", "损耗率异常告警"], "oss": [["OCS Inventory", "https://github.com/OCSInventory-NG/OCSInventory-ocsreports"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 113, "name": "储罐液位与盘点损耗核算", "domain": "05", "pain": "每日盘库、温压补偿计算、损耗率异常告警", "base": "OpenBoxes", "arch": "admin", "features": ["每日盘库", "温压补偿计算", "损耗率异常告警"], "oss": [["OpenBoxes", "https://github.com/openboxes/openboxes"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #312 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 312, "name": "影视/广告拍摄通告单生成器", "domain": "13", "pain": "录入场次/演员/服装/道具/天气，自动生成通告单", "base": "Guns", "arch": "admin", "features": ["录入场次/演员/服装/道具/天气", "自动生成通告单"], "oss": [["Guns", "https://github.com/stylefeng/Guns"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 312, "name": "影视/广告拍摄通告单生成器", "domain": "13", "pain": "录入场次/演员/服装/道具/天气，自动生成通告单", "base": "go-admin", "arch": "admin", "features": ["录入场次/演员/服装/道具/天气", "自动生成通告单"], "oss": [["go-admin", "https://github.com/go-admin-team/go-admin"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

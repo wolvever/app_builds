@@ -2,7 +2,7 @@
 // Generated from PRD #214 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 214, "name": "金融反洗钱（AML）可疑案例库", "domain": "09", "pain": "预警工单分派、人工核查记录、上报材料归档", "base": "FreeScout", "arch": "admin", "features": ["预警工单分派", "人工核查记录", "上报材料归档"], "oss": [["FreeScout", "https://github.com/freescout-help-desk/freescout"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 214, "name": "金融反洗钱（AML）可疑案例库", "domain": "09", "pain": "预警工单分派、人工核查记录、上报材料归档", "base": "Trudesk", "arch": "admin", "features": ["预警工单分派", "人工核查记录", "上报材料归档"], "oss": [["Trudesk", "https://github.com/polonel/trudesk"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

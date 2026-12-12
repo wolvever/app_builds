@@ -2,7 +2,7 @@
 // Generated from PRD #249 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 249, "name": "园区孵化器工位租赁与服务单", "domain": "10", "pain": "创业团队工位图、法务/财税服务券核销", "base": "Yudao", "arch": "admin", "features": ["创业团队工位图", "法务/财税服务券核销"], "oss": [["Yudao", "https://github.com/YunaiV/ruoyi-vue-pro"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 249, "name": "园区孵化器工位租赁与服务单", "domain": "10", "pain": "创业团队工位图、法务/财税服务券核销", "base": "pig", "arch": "admin", "features": ["创业团队工位图", "法务/财税服务券核销"], "oss": [["pig", "https://github.com/pig-mesh/pig"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

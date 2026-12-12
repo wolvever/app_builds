@@ -2,7 +2,7 @@
 // Generated from PRD #201 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 201, "name": "电商视觉拍摄排期与样衣追踪", "domain": "08", "pain": "样衣借出给摄影棚、修图进度、成片入库归档", "base": "Bagisto", "arch": "admin", "features": ["样衣借出给摄影棚", "修图进度", "成片入库归档"], "oss": [["Bagisto", "https://github.com/bagisto/bagisto"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 201, "name": "电商视觉拍摄排期与样衣追踪", "domain": "08", "pain": "样衣借出给摄影棚、修图进度、成片入库归档", "base": "Medusa", "arch": "admin", "features": ["样衣借出给摄影棚", "修图进度", "成片入库归档"], "oss": [["Medusa", "https://github.com/medusajs/medusa"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

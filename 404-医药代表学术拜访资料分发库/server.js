@@ -2,7 +2,7 @@
 // Generated from PRD #404 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 404, "name": "医药代表学术拜访资料分发库", "domain": "16", "pain": "仅限合规审核通过的 PPT/文献、禁止随意修改", "base": "Halo", "arch": "portal", "features": ["仅限合规审核通过的 PPT/文献", "禁止随意修改"], "oss": [["Halo", "https://github.com/halo-dev/halo"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 404, "name": "医药代表学术拜访资料分发库", "domain": "16", "pain": "仅限合规审核通过的 PPT/文献、禁止随意修改", "base": "Ghost", "arch": "portal", "features": ["仅限合规审核通过的 PPT/文献", "禁止随意修改"], "oss": [["Ghost", "https://github.com/TryGhost/Ghost"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

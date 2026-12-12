@@ -2,7 +2,7 @@
 // Generated from PRD #400 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 400, "name": "医疗器械 UDI 赋码与标签管理", "domain": "16", "pain": "按药监局规则生成 UDI 条码、包装标签审核", "base": "RuoYi-Cloud", "arch": "admin", "features": ["按药监局规则生成 UDI 条码", "包装标签审核"], "oss": [["RuoYi-Cloud", "https://github.com/yangzongzhuan/RuoYi-Cloud"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 400, "name": "医疗器械 UDI 赋码与标签管理", "domain": "16", "pain": "按药监局规则生成 UDI 条码、包装标签审核", "base": "NocoDB", "arch": "admin", "features": ["按药监局规则生成 UDI 条码", "包装标签审核"], "oss": [["NocoDB", "https://github.com/nocodb/nocodb"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

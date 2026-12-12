@@ -2,7 +2,7 @@
 // Generated from PRD #29 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 29, "name": "素质教育综合评价成长册", "domain": "02", "pain": "德智体美劳多维雷达图、期末 PDF 成长报告导出", "base": "DataEase", "arch": "dashboard", "features": ["德智体美劳多维雷达图", "期末 PDF 成长报告导出"], "oss": [["DataEase", "https://github.com/dataease/dataease"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 29, "name": "素质教育综合评价成长册", "domain": "02", "pain": "德智体美劳多维雷达图、期末 PDF 成长报告导出", "base": "Stirling PDF", "arch": "dashboard", "features": ["德智体美劳多维雷达图", "期末 PDF 成长报告导出"], "oss": [["Stirling PDF", "https://github.com/Stirling-Tools/Stirling-PDF"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

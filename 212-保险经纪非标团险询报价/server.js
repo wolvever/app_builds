@@ -2,7 +2,7 @@
 // Generated from PRD #212 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 212, "name": "保险经纪非标团险询报价", "domain": "09", "pain": "收集企业员工年龄/职业表、向多家保司比价", "base": "OhMyForm", "arch": "form", "features": ["收集企业员工年龄/职业表", "向多家保司比价"], "oss": [["OhMyForm", "https://github.com/ohmyform/ohmyform"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 212, "name": "保险经纪非标团险询报价", "domain": "09", "pain": "收集企业员工年龄/职业表、向多家保司比价", "base": "HeyForm", "arch": "form", "features": ["收集企业员工年龄/职业表", "向多家保司比价"], "oss": [["HeyForm", "https://github.com/heyform/heyform"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

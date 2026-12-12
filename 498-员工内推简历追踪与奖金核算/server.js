@@ -2,7 +2,7 @@
 // Generated from PRD #498 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 498, "name": "员工内推简历追踪与奖金核算", "domain": "20", "pain": "内推码生成、面试进度透明、过试用期提醒发奖", "base": "OpenCATS", "arch": "admin", "features": ["内推码生成", "面试进度透明", "过试用期提醒发奖"], "oss": [["OpenCATS", "https://github.com/opencats/OpenCATS"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 498, "name": "员工内推简历追踪与奖金核算", "domain": "20", "pain": "内推码生成、面试进度透明、过试用期提醒发奖", "base": "eShop", "arch": "admin", "features": ["内推码生成", "面试进度透明", "过试用期提醒发奖"], "oss": [["eShop", "https://github.com/dotnet/eShop"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

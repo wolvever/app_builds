@@ -2,7 +2,7 @@
 // Generated from PRD #118 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 118, "name": "电力交易与负荷预测复盘", "domain": "05", "pain": "每日申报电量与实际偏差对比看板", "base": "Taiga", "arch": "dashboard", "features": ["每日申报电量与实际偏差对比看板"], "oss": [["Taiga", "https://github.com/taigaio/taiga"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 118, "name": "电力交易与负荷预测复盘", "domain": "05", "pain": "每日申报电量与实际偏差对比看板", "base": "Redash", "arch": "dashboard", "features": ["每日申报电量与实际偏差对比看板"], "oss": [["Redash", "https://github.com/getredash/redash"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

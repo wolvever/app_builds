@@ -2,7 +2,7 @@
 // Generated from PRD #262 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 262, "name": "养殖场（猪/牛/禽）免疫台账", "domain": "11", "pain": "批次疫苗接种提醒、兽药休药期管控", "base": "farmOS", "arch": "admin", "features": ["批次疫苗接种提醒", "兽药休药期管控"], "oss": [["farmOS", "https://github.com/farmOS/farmOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 262, "name": "养殖场（猪/牛/禽）免疫台账", "domain": "11", "pain": "批次疫苗接种提醒、兽药休药期管控", "base": "FISCO BCOS", "arch": "admin", "features": ["批次疫苗接种提醒", "兽药休药期管控"], "oss": [["FISCO BCOS", "https://github.com/FISCO-BCOS/FISCO-BCOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

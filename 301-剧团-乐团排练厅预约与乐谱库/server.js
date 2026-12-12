@@ -2,7 +2,7 @@
 // Generated from PRD #301 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 301, "name": "剧团/乐团排练厅预约与乐谱库", "domain": "12", "pain": "排练室排期、演出服/乐器借用、电子乐谱分发", "base": "Indico", "arch": "booking", "features": ["排练室排期", "演出服/乐器借用", "电子乐谱分发"], "oss": [["Indico", "https://github.com/indico/indico"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 301, "name": "剧团/乐团排练厅预约与乐谱库", "domain": "12", "pain": "排练室排期、演出服/乐器借用、电子乐谱分发", "base": "alf.io", "arch": "booking", "features": ["排练室排期", "演出服/乐器借用", "电子乐谱分发"], "oss": [["alf.io", "https://github.com/alfio-event/alf.io"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

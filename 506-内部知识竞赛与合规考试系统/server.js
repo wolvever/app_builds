@@ -2,7 +2,7 @@
 // Generated from PRD #506 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 506, "name": "内部知识竞赛与合规考试系统", "domain": "20", "pain": "信息安全/反舞弊/消防年度必修考试与未考催办", "base": "AppFlowy", "arch": "form", "features": ["信息安全/反舞弊/消防年度必修考试与未考催办"], "oss": [["AppFlowy", "https://github.com/AppFlowy-IO/AppFlowy"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 506, "name": "内部知识竞赛与合规考试系统", "domain": "20", "pain": "信息安全/反舞弊/消防年度必修考试与未考催办", "base": "SiYuan", "arch": "form", "features": ["信息安全/反舞弊/消防年度必修考试与未考催办"], "oss": [["SiYuan", "https://github.com/siyuan-note/siyuan"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

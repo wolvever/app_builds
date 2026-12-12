@@ -2,7 +2,7 @@
 // Generated from PRD #195 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 195, "name": "门店设备（咖啡机/冰柜）报修", "domain": "08", "pain": "门店扫码报修、维保商接单、配件费用审核", "base": "OSPOS", "arch": "admin", "features": ["门店扫码报修", "维保商接单", "配件费用审核"], "oss": [["OSPOS", "https://github.com/opensourcepos/opensourcepos"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 195, "name": "门店设备（咖啡机/冰柜）报修", "domain": "08", "pain": "门店扫码报修、维保商接单、配件费用审核", "base": "Shuup", "arch": "admin", "features": ["门店扫码报修", "维保商接单", "配件费用审核"], "oss": [["Shuup", "https://github.com/shuup/shuup"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

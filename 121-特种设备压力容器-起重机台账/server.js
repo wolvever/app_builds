@@ -2,7 +2,7 @@
 // Generated from PRD #121 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 121, "name": "特种设备（压力容器/起重机）台账", "domain": "05", "pain": "年检到期预警、操作证关联、维护记录", "base": "LibreNMS", "arch": "dashboard", "features": ["年检到期预警", "操作证关联", "维护记录"], "oss": [["LibreNMS", "https://github.com/librenms/librenms"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 121, "name": "特种设备（压力容器/起重机）台账", "domain": "05", "pain": "年检到期预警、操作证关联、维护记录", "base": "NocoBase", "arch": "admin", "features": ["年检到期预警", "操作证关联", "维护记录"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

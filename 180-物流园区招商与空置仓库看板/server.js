@@ -2,7 +2,7 @@
 // Generated from PRD #180 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 180, "name": "物流园区招商与空置仓库看板", "domain": "07", "pain": "库房面积/层高/月台参数展示与看库预约", "base": "Grafana", "arch": "booking", "features": ["库房面积/层高/月台参数展示与看库预约"], "oss": [["Grafana", "https://github.com/grafana/grafana"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 180, "name": "物流园区招商与空置仓库看板", "domain": "07", "pain": "库房面积/层高/月台参数展示与看库预约", "base": "Wekan", "arch": "booking", "features": ["库房面积/层高/月台参数展示与看库预约"], "oss": [["Wekan", "https://github.com/wekan/wekan"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

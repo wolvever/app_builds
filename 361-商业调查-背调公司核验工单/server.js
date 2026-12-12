@@ -2,7 +2,7 @@
 // Generated from PRD #361 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 361, "name": "商业调查/背调公司核验工单", "domain": "14", "pain": "学历/工作履历/诉讼核验分派、背调报告生成", "base": "UVdesk", "arch": "admin", "features": ["学历/工作履历/诉讼核验分派", "背调报告生成"], "oss": [["UVdesk", "https://github.com/uvdesk/community-skeleton"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 361, "name": "商业调查/背调公司核验工单", "domain": "14", "pain": "学历/工作履历/诉讼核验分派、背调报告生成", "base": "Trudesk", "arch": "admin", "features": ["学历/工作履历/诉讼核验分派", "背调报告生成"], "oss": [["Trudesk", "https://github.com/polonel/trudesk"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

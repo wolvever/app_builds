@@ -2,7 +2,7 @@
 // Generated from PRD #251 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 251, "name": "应急物资储备库效期管理", "domain": "10", "pain": "防汛/救灾物资入库、临期预警、调拨台账", "base": "NocoBase", "arch": "admin", "features": ["防汛/救灾物资入库", "临期预警", "调拨台账"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 251, "name": "应急物资储备库效期管理", "domain": "10", "pain": "防汛/救灾物资入库、临期预警、调拨台账", "base": "NocoDB", "arch": "admin", "features": ["防汛/救灾物资入库", "临期预警", "调拨台账"], "oss": [["NocoDB", "https://github.com/nocodb/nocodb"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #43 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 43, "name": "教师继续教育学分登记", "domain": "02", "pain": "外出培训证明上传、校内认定折算、年终汇总", "base": "Forma LMS", "arch": "form", "features": ["外出培训证明上传", "校内认定折算", "年终汇总"], "oss": [["Forma LMS", "https://github.com/formalms/formalms"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 43, "name": "教师继续教育学分登记", "domain": "02", "pain": "外出培训证明上传、校内认定折算、年终汇总", "base": "Frappe LMS", "arch": "form", "features": ["外出培训证明上传", "校内认定折算", "年终汇总"], "oss": [["Frappe LMS", "https://github.com/frappe/lms"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

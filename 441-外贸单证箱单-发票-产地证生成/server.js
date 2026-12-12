@@ -2,7 +2,7 @@
 // Generated from PRD #441 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 441, "name": "外贸单证（箱单/发票/产地证）生成", "domain": "18", "pain": "录入一次订单信息、自动套打多套报关/清关单据", "base": "Dolibarr", "arch": "admin", "features": ["录入一次订单信息", "自动套打多套报关/清关单据"], "oss": [["Dolibarr", "https://github.com/Dolibarr/dolibarr"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 441, "name": "外贸单证（箱单/发票/产地证）生成", "domain": "18", "pain": "录入一次订单信息、自动套打多套报关/清关单据", "base": "metasfresh", "arch": "admin", "features": ["录入一次订单信息", "自动套打多套报关/清关单据"], "oss": [["metasfresh", "https://github.com/metasfresh/metasfresh"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

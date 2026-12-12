@@ -2,7 +2,7 @@
 // Generated from PRD #318 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 318, "name": "MCN 达人分成与税务结算单", "domain": "13", "pain": "阶梯分成比例、代扣成本、自动生成月度对账单", "base": "Akaunting", "arch": "admin", "features": ["阶梯分成比例", "代扣成本", "自动生成月度对账单"], "oss": [["Akaunting", "https://github.com/akaunting/akaunting"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 318, "name": "MCN 达人分成与税务结算单", "domain": "13", "pain": "阶梯分成比例、代扣成本、自动生成月度对账单", "base": "Kill Bill", "arch": "admin", "features": ["阶梯分成比例", "代扣成本", "自动生成月度对账单"], "oss": [["Kill Bill", "https://github.com/killbill/killbill"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

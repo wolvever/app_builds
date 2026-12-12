@@ -2,7 +2,7 @@
 // Generated from PRD #72 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 72, "name": "养老院老人照护与交接班", "domain": "03", "pain": "用药提醒、翻身/饮食记录、家属端每日简报", "base": "Halo", "arch": "portal", "features": ["用药提醒", "翻身/饮食记录", "家属端每日简报"], "oss": [["Halo", "https://github.com/halo-dev/halo"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 72, "name": "养老院老人照护与交接班", "domain": "03", "pain": "用药提醒、翻身/饮食记录、家属端每日简报", "base": "Memos", "arch": "knowledge", "features": ["用药提醒", "翻身/饮食记录", "家属端每日简报"], "oss": [["Memos", "https://github.com/usememos/memos"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

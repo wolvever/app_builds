@@ -2,7 +2,7 @@
 // Generated from PRD #326 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 326, "name": "广告公司比稿（Pitch）复盘库", "domain": "13", "pain": "历史比稿方案归档、输赢原因分析、创意检索", "base": "pig", "arch": "admin", "features": ["历史比稿方案归档", "输赢原因分析", "创意检索"], "oss": [["pig", "https://github.com/pig-mesh/pig"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 326, "name": "广告公司比稿（Pitch）复盘库", "domain": "13", "pain": "历史比稿方案归档、输赢原因分析、创意检索", "base": "Meilisearch", "arch": "admin", "features": ["历史比稿方案归档", "输赢原因分析", "创意检索"], "oss": [["Meilisearch", "https://github.com/meilisearch/meilisearch"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

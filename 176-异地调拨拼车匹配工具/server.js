@@ -2,7 +2,7 @@
 // Generated from PRD #176 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 176, "name": "异地调拨拼车匹配工具", "domain": "07", "pain": "多门店/多仓零散调拨需求自动凑整车", "base": "OSPOS", "arch": "admin", "features": ["多门店/多仓零散调拨需求自动凑整车"], "oss": [["OSPOS", "https://github.com/opensourcepos/opensourcepos"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 176, "name": "异地调拨拼车匹配工具", "domain": "07", "pain": "多门店/多仓零散调拨需求自动凑整车", "base": "Yudao", "arch": "admin", "features": ["多门店/多仓零散调拨需求自动凑整车"], "oss": [["Yudao", "https://github.com/YunaiV/ruoyi-vue-pro"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

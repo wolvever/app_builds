@@ -2,7 +2,7 @@
 // Generated from PRD #236 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 236, "name": "政务大厅/园区办事预约叫号", "domain": "10", "pain": "分业务窗口预约、材料预审清单、排队叫号", "base": "Easy!Appointments", "arch": "booking", "features": ["分业务窗口预约", "材料预审清单", "排队叫号"], "oss": [["Easy!Appointments", "https://github.com/alextselegidis/easyappointments"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 236, "name": "政务大厅/园区办事预约叫号", "domain": "10", "pain": "分业务窗口预约、材料预审清单、排队叫号", "base": "pretix", "arch": "booking", "features": ["分业务窗口预约", "材料预审清单", "排队叫号"], "oss": [["pretix", "https://github.com/pretix/pretix"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

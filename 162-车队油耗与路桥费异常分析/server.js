@@ -2,7 +2,7 @@
 // Generated from PRD #162 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 162, "name": "车队油耗与路桥费异常分析", "domain": "07", "pain": "百公里油耗基线对比、加油卡与里程核对", "base": "Fleetbase", "arch": "admin", "features": ["百公里油耗基线对比", "加油卡与里程核对"], "oss": [["Fleetbase", "https://github.com/fleetbase/fleetbase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 162, "name": "车队油耗与路桥费异常分析", "domain": "07", "pain": "百公里油耗基线对比、加油卡与里程核对", "base": "GreaterWMS", "arch": "admin", "features": ["百公里油耗基线对比", "加油卡与里程核对"], "oss": [["GreaterWMS", "https://github.com/GreaterWMS/GreaterWMS"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

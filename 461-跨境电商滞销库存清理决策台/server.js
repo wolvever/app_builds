@@ -2,7 +2,7 @@
 // Generated from PRD #461 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 461, "name": "跨境电商滞销库存清理决策台", "domain": "18", "pain": "核算弃置费 vs 移仓费 vs 清仓价、辅助决策", "base": "Solidus", "arch": "admin", "features": ["核算弃置费 vs 移仓费 vs 清仓价", "辅助决策"], "oss": [["Solidus", "https://github.com/solidusio/solidus"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 461, "name": "跨境电商滞销库存清理决策台", "domain": "18", "pain": "核算弃置费 vs 移仓费 vs 清仓价、辅助决策", "base": "Loomio", "arch": "portal", "features": ["核算弃置费 vs 移仓费 vs 清仓价", "辅助决策"], "oss": [["Loomio", "https://github.com/loomio/loomio"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

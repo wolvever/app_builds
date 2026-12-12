@@ -2,7 +2,7 @@
 // Generated from PRD #412 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 412, "name": "化妆品功效测试志愿者招募台", "domain": "16", "pain": "肤质筛选、回访仪器测试排期、报酬核销", "base": "RuoYi-Cloud", "arch": "admin", "features": ["肤质筛选", "回访仪器测试排期", "报酬核销"], "oss": [["RuoYi-Cloud", "https://github.com/yangzongzhuan/RuoYi-Cloud"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 412, "name": "化妆品功效测试志愿者招募台", "domain": "16", "pain": "肤质筛选、回访仪器测试排期、报酬核销", "base": "Frappe Framework", "arch": "admin", "features": ["肤质筛选", "回访仪器测试排期", "报酬核销"], "oss": [["Frappe Framework", "https://github.com/frappe/frappe"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #382 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 382, "name": "汽车检测站（年检）预约与引流", "domain": "15", "pain": "分时段预约免排队、环保/安检复检提醒", "base": "ABP Framework", "arch": "booking", "features": ["分时段预约免排队", "环保/安检复检提醒"], "oss": [["ABP Framework", "https://github.com/abpframework/abp"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 382, "name": "汽车检测站（年检）预约与引流", "domain": "15", "pain": "分时段预约免排队、环保/安检复检提醒", "base": "Budibase", "arch": "booking", "features": ["分时段预约免排队", "环保/安检复检提醒"], "oss": [["Budibase", "https://github.com/Budibase/budibase"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

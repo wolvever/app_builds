@@ -2,7 +2,7 @@
 // Generated from PRD #9 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 9, "name": "奖助学金综合测评打分", "domain": "01", "pain": "各学院德育/智育/竞赛加分细则每年微调", "base": "LimeSurvey", "arch": "form", "features": ["各学院德育/智育/竞赛加分细则每年微调"], "oss": [["LimeSurvey", "https://github.com/LimeSurvey/LimeSurvey"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 9, "name": "奖助学金综合测评打分", "domain": "01", "pain": "各学院德育/智育/竞赛加分细则每年微调", "base": "HeyForm", "arch": "form", "features": ["各学院德育/智育/竞赛加分细则每年微调"], "oss": [["HeyForm", "https://github.com/heyform/heyform"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

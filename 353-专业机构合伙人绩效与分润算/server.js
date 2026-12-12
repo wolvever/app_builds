@@ -2,7 +2,7 @@
 // Generated from PRD #353 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 353, "name": "专业机构合伙人绩效与分润算", "domain": "14", "pain": "案源提成/办案提成/公共成本分摊复杂公式", "base": "OrangeHRM", "arch": "admin", "features": ["案源提成/办案提成/公共成本分摊复杂公式"], "oss": [["OrangeHRM", "https://github.com/orangehrm/orangehrm"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 353, "name": "专业机构合伙人绩效与分润算", "domain": "14", "pain": "案源提成/办案提成/公共成本分摊复杂公式", "base": "OpenL Tablets", "arch": "admin", "features": ["案源提成/办案提成/公共成本分摊复杂公式"], "oss": [["OpenL Tablets", "https://github.com/openl-tablets/openl-tablets"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

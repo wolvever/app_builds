@@ -2,7 +2,7 @@
 // Generated from PRD #154 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 154, "name": "房地产拿地测算与投拓模型", "domain": "06", "pain": "地块参数录入、动态回款与 IRR 测算看板", "base": "Wekan", "arch": "dashboard", "features": ["地块参数录入", "动态回款与 IRR 测算看板"], "oss": [["Wekan", "https://github.com/wekan/wekan"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 154, "name": "房地产拿地测算与投拓模型", "domain": "06", "pain": "地块参数录入、动态回款与 IRR 测算看板", "base": "Misskey", "arch": "dashboard", "features": ["地块参数录入", "动态回款与 IRR 测算看板"], "oss": [["Misskey", "https://github.com/misskey-dev/misskey"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #202 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 202, "name": "门店神秘顾客暗访报告系统", "domain": "08", "pain": "第三方暗访问卷录入、录音上传、门店申诉流", "base": "CRMEB", "arch": "form", "features": ["第三方暗访问卷录入", "录音上传", "门店申诉流"], "oss": [["CRMEB", "https://github.com/crmeb/CRMEB"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 202, "name": "门店神秘顾客暗访报告系统", "domain": "08", "pain": "第三方暗访问卷录入、录音上传、门店申诉流", "base": "Saleor", "arch": "form", "features": ["第三方暗访问卷录入", "录音上传", "门店申诉流"], "oss": [["Saleor", "https://github.com/saleor/saleor"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

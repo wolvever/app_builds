@@ -2,7 +2,7 @@
 // Generated from PRD #146 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 146, "name": "劳务分包商评价与黑名单库", "domain": "06", "pain": "履约评分、安全事故记录、招标前准入查询", "base": "Admidio", "arch": "admin", "features": ["履约评分", "安全事故记录", "招标前准入查询"], "oss": [["Admidio", "https://github.com/Admidio/admidio"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 146, "name": "劳务分包商评价与黑名单库", "domain": "06", "pain": "履约评分、安全事故记录、招标前准入查询", "base": "Infisical", "arch": "admin", "features": ["履约评分", "安全事故记录", "招标前准入查询"], "oss": [["Infisical", "https://github.com/Infisical/infisical"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

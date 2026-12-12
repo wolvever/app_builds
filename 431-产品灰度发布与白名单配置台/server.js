@@ -2,7 +2,7 @@
 // Generated from PRD #431 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 431, "name": "产品灰度发布与白名单配置台", "domain": "17", "pain": "运营手动增删灰度用户 ID、开关控制与操作日志", "base": "Admidio", "arch": "admin", "features": ["运营手动增删灰度用户 ID", "开关控制与操作日志"], "oss": [["Admidio", "https://github.com/Admidio/admidio"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 431, "name": "产品灰度发布与白名单配置台", "domain": "17", "pain": "运营手动增删灰度用户 ID、开关控制与操作日志", "base": "Unleash", "arch": "admin", "features": ["运营手动增删灰度用户 ID", "开关控制与操作日志"], "oss": [["Unleash", "https://github.com/Unleash/unleash"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

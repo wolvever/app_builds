@@ -2,7 +2,7 @@
 // Generated from PRD #87 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 87, "name": "8D 质量改善报告追踪系统", "domain": "04", "pain": "客诉立案、根因分析、纠正措施验证闭环", "base": "Odoo", "arch": "admin", "features": ["客诉立案", "根因分析", "纠正措施验证闭环"], "oss": [["Odoo", "https://github.com/odoo/odoo"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 87, "name": "8D 质量改善报告追踪系统", "domain": "04", "pain": "客诉立案、根因分析、纠正措施验证闭环", "base": "Apache OFBiz", "arch": "admin", "features": ["客诉立案", "根因分析", "纠正措施验证闭环"], "oss": [["Apache OFBiz", "https://github.com/apache/ofbiz-framework"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

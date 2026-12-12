@@ -2,7 +2,7 @@
 // Generated from PRD #383 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 383, "name": "两轮电动车换电柜运维工单", "domain": "15", "pain": "电池异常/柜门卡死派单、巡检换电", "base": "GLPI", "arch": "admin", "features": ["电池异常/柜门卡死派单", "巡检换电"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 383, "name": "两轮电动车换电柜运维工单", "domain": "15", "pain": "电池异常/柜门卡死派单、巡检换电", "base": "RustDesk", "arch": "admin", "features": ["电池异常/柜门卡死派单", "巡检换电"], "oss": [["RustDesk", "https://github.com/rustdesk/rustdesk"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #120 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 120, "name": "工业气体钢瓶流转追踪", "domain": "05", "pain": "气瓶扫码出厂、客户押金台账、超期未还催收", "base": "JeeSite", "arch": "admin", "features": ["气瓶扫码出厂", "客户押金台账", "超期未还催收"], "oss": [["JeeSite", "https://github.com/thinkgem/jeesite"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 120, "name": "工业气体钢瓶流转追踪", "domain": "05", "pain": "气瓶扫码出厂、客户押金台账、超期未还催收", "base": "NetBox", "arch": "admin", "features": ["气瓶扫码出厂", "客户押金台账", "超期未还催收"], "oss": [["NetBox", "https://github.com/netbox-community/netbox"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

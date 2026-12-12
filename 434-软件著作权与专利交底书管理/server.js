@@ -2,7 +2,7 @@
 // Generated from PRD #434 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 434, "name": "软件著作权与专利交底书管理", "domain": "17", "pain": "研发提交技术交底、代理所进度、奖金发放", "base": "ToolJet", "arch": "admin", "features": ["研发提交技术交底", "代理所进度", "奖金发放"], "oss": [["ToolJet", "https://github.com/ToolJet/ToolJet"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 434, "name": "软件著作权与专利交底书管理", "domain": "17", "pain": "研发提交技术交底、代理所进度、奖金发放", "base": "JHipster", "arch": "admin", "features": ["研发提交技术交底", "代理所进度", "奖金发放"], "oss": [["JHipster", "https://github.com/jhipster/generator-jhipster"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

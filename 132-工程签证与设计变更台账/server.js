@@ -2,7 +2,7 @@
 // Generated from PRD #132 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 132, "name": "工程签证与设计变更台账", "domain": "06", "pain": "变更原因留证、造价增减测算、甲方签认追踪", "base": "NocoBase", "arch": "admin", "features": ["变更原因留证", "造价增减测算", "甲方签认追踪"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 132, "name": "工程签证与设计变更台账", "domain": "06", "pain": "变更原因留证、造价增减测算、甲方签认追踪", "base": "Grist", "arch": "admin", "features": ["变更原因留证", "造价增减测算", "甲方签认追踪"], "oss": [["Grist", "https://github.com/gristlabs/grist-core"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

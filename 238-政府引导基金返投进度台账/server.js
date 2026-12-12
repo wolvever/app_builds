@@ -2,7 +2,7 @@
 // Generated from PRD #238 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 238, "name": "政府引导基金返投进度台账", "domain": "10", "pain": "子基金返投认定、项目落地园区税收统计", "base": "JeeSite", "arch": "admin", "features": ["子基金返投认定", "项目落地园区税收统计"], "oss": [["JeeSite", "https://github.com/thinkgem/jeesite"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 238, "name": "政府引导基金返投进度台账", "domain": "10", "pain": "子基金返投认定、项目落地园区税收统计", "base": "DHIS2", "arch": "dashboard", "features": ["子基金返投认定", "项目落地园区税收统计"], "oss": [["DHIS2", "https://github.com/dhis2/dhis2-core"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

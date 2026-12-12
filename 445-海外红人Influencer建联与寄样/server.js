@@ -2,7 +2,7 @@
 // Generated from PRD #445 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 445, "name": "海外红人（Influencer）建联与寄样", "domain": "18", "pain": "批量跟进邮件、寄样物流追踪、佣金/固定费结算", "base": "listmonk", "arch": "admin", "features": ["批量跟进邮件", "寄样物流追踪", "佣金/固定费结算"], "oss": [["listmonk", "https://github.com/knadh/listmonk"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 445, "name": "海外红人（Influencer）建联与寄样", "domain": "18", "pain": "批量跟进邮件、寄样物流追踪、佣金/固定费结算", "base": "Mailtrain", "arch": "admin", "features": ["批量跟进邮件", "寄样物流追踪", "佣金/固定费结算"], "oss": [["Mailtrain", "https://github.com/Mailtrain-org/mailtrain"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

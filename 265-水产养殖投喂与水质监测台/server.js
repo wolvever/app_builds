@@ -2,7 +2,7 @@
 // Generated from PRD #265 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 265, "name": "水产养殖投喂与水质监测台", "domain": "11", "pain": "塘口溶氧/pH 录入、饵料系数自动测算", "base": "farmOS", "arch": "admin", "features": ["塘口溶氧/pH 录入", "饵料系数自动测算"], "oss": [["farmOS", "https://github.com/farmOS/farmOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 265, "name": "水产养殖投喂与水质监测台", "domain": "11", "pain": "塘口溶氧/pH 录入、饵料系数自动测算", "base": "pig", "arch": "admin", "features": ["塘口溶氧/pH 录入", "饵料系数自动测算"], "oss": [["pig", "https://github.com/pig-mesh/pig"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

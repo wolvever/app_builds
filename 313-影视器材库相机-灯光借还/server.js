@@ -2,7 +2,7 @@
 // Generated from PRD #313 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 313, "name": "影视器材库（相机/灯光）借还", "domain": "13", "pain": "剧组扫码借出、归还验收、损坏定责与外租对账", "base": "Guns", "arch": "admin", "features": ["剧组扫码借出", "归还验收", "损坏定责与外租对账"], "oss": [["Guns", "https://github.com/stylefeng/Guns"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 313, "name": "影视器材库（相机/灯光）借还", "domain": "13", "pain": "剧组扫码借出、归还验收、损坏定责与外租对账", "base": "RuoYi-Cloud", "arch": "admin", "features": ["剧组扫码借出", "归还验收", "损坏定责与外租对账"], "oss": [["RuoYi-Cloud", "https://github.com/yangzongzhuan/RuoYi-Cloud"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

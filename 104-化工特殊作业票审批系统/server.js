@@ -2,7 +2,7 @@
 // Generated from PRD #104 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 104, "name": "化工特殊作业票审批系统", "domain": "05", "pain": "动火/受限空间/高处作业电子票、气体检测录入", "base": "Activiti", "arch": "admin", "features": ["动火/受限空间/高处作业电子票", "气体检测录入"], "oss": [["Activiti", "https://github.com/Activiti/Activiti"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 104, "name": "化工特殊作业票审批系统", "domain": "05", "pain": "动火/受限空间/高处作业电子票、气体检测录入", "base": "jBPM", "arch": "admin", "features": ["动火/受限空间/高处作业电子票", "气体检测录入"], "oss": [["jBPM", "https://github.com/kiegroup/jbpm"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

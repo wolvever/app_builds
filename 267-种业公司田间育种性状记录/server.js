@@ -2,7 +2,7 @@
 // Generated from PRD #267 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 267, "name": "种业公司田间育种性状记录", "domain": "11", "pain": "手机端田间录入株高/抗病性/产量、照片关联", "base": "FISCO BCOS", "arch": "mobile", "features": ["手机端田间录入株高/抗病性/产量", "照片关联"], "oss": [["FISCO BCOS", "https://github.com/FISCO-BCOS/FISCO-BCOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 267, "name": "种业公司田间育种性状记录", "domain": "11", "pain": "手机端田间录入株高/抗病性/产量、照片关联", "base": "PhotoPrism", "arch": "portal", "features": ["手机端田间录入株高/抗病性/产量", "照片关联"], "oss": [["PhotoPrism", "https://github.com/photoprism/photoprism"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

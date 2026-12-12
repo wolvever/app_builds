@@ -2,7 +2,7 @@
 // Generated from PRD #465 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 465, "name": "行业协会会员名录与会费催缴", "domain": "19", "pain": "理事/副会长/普通会员分级、年度会费提醒与开票", "base": "Galette", "arch": "admin", "features": ["理事/副会长/普通会员分级", "年度会费提醒与开票"], "oss": [["Galette", "https://github.com/galette/galette"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 465, "name": "行业协会会员名录与会费催缴", "domain": "19", "pain": "理事/副会长/普通会员分级、年度会费提醒与开票", "base": "CommCare", "arch": "admin", "features": ["理事/副会长/普通会员分级", "年度会费提醒与开票"], "oss": [["CommCare", "https://github.com/dimagi/commcare-hq"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

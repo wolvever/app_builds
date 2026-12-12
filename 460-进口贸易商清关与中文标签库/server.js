@@ -2,7 +2,7 @@
 // Generated from PRD #460 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 460, "name": "进口贸易商清关与中文标签库", "domain": "18", "pain": "进口食品/美妆中文背标审核与印刷管理", "base": "ABP Framework", "arch": "admin", "features": ["进口食品/美妆中文背标审核与印刷管理"], "oss": [["ABP Framework", "https://github.com/abpframework/abp"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 460, "name": "进口贸易商清关与中文标签库", "domain": "18", "pain": "进口食品/美妆中文背标审核与印刷管理", "base": "Refine", "arch": "admin", "features": ["进口食品/美妆中文背标审核与印刷管理"], "oss": [["Refine", "https://github.com/refinedev/refine"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

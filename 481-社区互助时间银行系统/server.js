@@ -2,7 +2,7 @@
 // Generated from PRD #481 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 481, "name": "社区互助时间银行系统", "domain": "19", "pain": "邻里互助积分记录、服务兑换核销", "base": "DiscuzX", "arch": "portal", "features": ["邻里互助积分记录", "服务兑换核销"], "oss": [["DiscuzX", "https://gitee.com/ComsenzDiscuz/DiscuzX"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 481, "name": "社区互助时间银行系统", "domain": "19", "pain": "邻里互助积分记录、服务兑换核销", "base": "Answer", "arch": "portal", "features": ["邻里互助积分记录", "服务兑换核销"], "oss": [["Answer", "https://github.com/apache/answer"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

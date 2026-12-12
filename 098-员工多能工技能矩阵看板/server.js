@@ -2,7 +2,7 @@
 // Generated from PRD #98 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 98, "name": "员工多能工技能矩阵看板", "domain": "04", "pain": "工序认证等级、顶岗人员快速检索", "base": "Supabase", "arch": "dashboard", "features": ["工序认证等级", "顶岗人员快速检索"], "oss": [["Supabase", "https://github.com/supabase/supabase"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 98, "name": "员工多能工技能矩阵看板", "domain": "04", "pain": "工序认证等级、顶岗人员快速检索", "base": "Lightdash", "arch": "dashboard", "features": ["工序认证等级", "顶岗人员快速检索"], "oss": [["Lightdash", "https://github.com/lightdash/lightdash"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

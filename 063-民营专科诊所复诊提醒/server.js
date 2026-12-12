@@ -2,7 +2,7 @@
 // Generated from PRD #63 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 63, "name": "民营专科诊所复诊提醒", "domain": "03", "pain": "口腔/医美/眼科术后回访 SOP 与微信提醒", "base": "RuoYi", "arch": "admin", "features": ["口腔/医美/眼科术后回访 SOP 与微信提醒"], "oss": [["RuoYi", "https://github.com/yangzongzhuan/RuoYi-Vue"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 63, "name": "民营专科诊所复诊提醒", "domain": "03", "pain": "口腔/医美/眼科术后回访 SOP 与微信提醒", "base": "JeecgBoot", "arch": "admin", "features": ["口腔/医美/眼科术后回访 SOP 与微信提醒"], "oss": [["JeecgBoot", "https://github.com/jeecgboot/JeecgBoot"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

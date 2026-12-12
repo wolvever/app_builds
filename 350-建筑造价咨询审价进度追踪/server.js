@@ -2,7 +2,7 @@
 // Generated from PRD #350 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 350, "name": "建筑造价咨询审价进度追踪", "domain": "14", "pain": "送审金额/审定金额/核减率统计、绩效提成核算", "base": "Chatwoot", "arch": "admin", "features": ["送审金额/审定金额/核减率统计", "绩效提成核算"], "oss": [["Chatwoot", "https://github.com/chatwoot/chatwoot"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 350, "name": "建筑造价咨询审价进度追踪", "domain": "14", "pain": "送审金额/审定金额/核减率统计、绩效提成核算", "base": "Horilla", "arch": "admin", "features": ["送审金额/审定金额/核减率统计", "绩效提成核算"], "oss": [["Horilla", "https://github.com/horilla-opensource/horilla"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

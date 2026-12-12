@@ -2,7 +2,7 @@
 // Generated from PRD #340 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 340, "name": "会计师事务所审计底稿进度台", "domain": "14", "pain": "按科目分配审计员、三级复核状态、缺失件追踪", "base": "lamp-cloud", "arch": "admin", "features": ["按科目分配审计员", "三级复核状态", "缺失件追踪"], "oss": [["lamp-cloud", "https://github.com/zuihou/lamp-cloud"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 340, "name": "会计师事务所审计底稿进度台", "domain": "14", "pain": "按科目分配审计员、三级复核状态、缺失件追踪", "base": "Frappe Books", "arch": "admin", "features": ["按科目分配审计员", "三级复核状态", "缺失件追踪"], "oss": [["Frappe Books", "https://github.com/frappe/books"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

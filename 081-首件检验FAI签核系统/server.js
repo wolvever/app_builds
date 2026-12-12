@@ -2,7 +2,7 @@
 // Generated from PRD #81 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 81, "name": "首件检验（FAI）签核系统", "domain": "04", "pain": "换线首件参数录入、质量/工程双签放行", "base": "Odoo", "arch": "admin", "features": ["换线首件参数录入", "质量/工程双签放行"], "oss": [["Odoo", "https://github.com/odoo/odoo"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 81, "name": "首件检验（FAI）签核系统", "domain": "04", "pain": "换线首件参数录入、质量/工程双签放行", "base": "Chainlit", "arch": "portal", "features": ["换线首件参数录入", "质量/工程双签放行"], "oss": [["Chainlit", "https://github.com/Chainlit/chainlit"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

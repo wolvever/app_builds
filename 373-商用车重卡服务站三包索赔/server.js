@@ -2,7 +2,7 @@
 // Generated from PRD #373 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 373, "name": "商用车（重卡）服务站三包索赔", "domain": "15", "pain": "故障件拍照、旧件返厂追踪、主机厂索赔核销", "base": "go-admin", "arch": "admin", "features": ["故障件拍照", "旧件返厂追踪", "主机厂索赔核销"], "oss": [["go-admin", "https://github.com/go-admin-team/go-admin"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 373, "name": "商用车（重卡）服务站三包索赔", "domain": "15", "pain": "故障件拍照、旧件返厂追踪、主机厂索赔核销", "base": "ToolJet", "arch": "admin", "features": ["故障件拍照", "旧件返厂追踪", "主机厂索赔核销"], "oss": [["ToolJet", "https://github.com/ToolJet/ToolJet"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

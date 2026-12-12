@@ -2,7 +2,7 @@
 // Generated from PRD #143 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 143, "name": "社区车位租赁与临停月卡", "domain": "06", "pain": "车位绑定多车、到期续费提醒、访客车放行", "base": "Discourse", "arch": "portal", "features": ["车位绑定多车", "到期续费提醒", "访客车放行"], "oss": [["Discourse", "https://github.com/discourse/discourse"]], "color": "#92400E", "colorLight": "#F2E8E2"};
+const INFO = {"no": 143, "name": "社区车位租赁与临停月卡", "domain": "06", "pain": "车位绑定多车、到期续费提醒、访客车放行", "base": "Answer", "arch": "portal", "features": ["车位绑定多车", "到期续费提醒", "访客车放行"], "oss": [["Answer", "https://github.com/apache/answer"]], "color": "#92400E", "colorLight": "#F2E8E2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

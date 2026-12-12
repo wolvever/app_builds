@@ -2,7 +2,7 @@
 // Generated from PRD #55 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 55, "name": "医疗设备预防性维护（PM）", "domain": "03", "pain": "计量强检周期提醒、巡检扫码、故障报修", "base": "Zabbix", "arch": "dashboard", "features": ["计量强检周期提醒", "巡检扫码", "故障报修"], "oss": [["Zabbix", "https://github.com/zabbix/zabbix"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 55, "name": "医疗设备预防性维护（PM）", "domain": "03", "pain": "计量强检周期提醒、巡检扫码、故障报修", "base": "Icinga", "arch": "dashboard", "features": ["计量强检周期提醒", "巡检扫码", "故障报修"], "oss": [["Icinga", "https://github.com/Icinga/icinga2"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #219 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 219, "name": "量化私募策略回测结果看板", "domain": "09", "pain": "内部研究员提交策略绩效、参数对比与归档", "base": "Horilla", "arch": "dashboard", "features": ["内部研究员提交策略绩效", "参数对比与归档"], "oss": [["Horilla", "https://github.com/horilla-opensource/horilla"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 219, "name": "量化私募策略回测结果看板", "domain": "09", "pain": "内部研究员提交策略绩效、参数对比与归档", "base": "DataEase", "arch": "dashboard", "features": ["内部研究员提交策略绩效", "参数对比与归档"], "oss": [["DataEase", "https://github.com/dataease/dataease"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

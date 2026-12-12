@@ -2,7 +2,7 @@
 // Generated from PRD #485 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 485, "name": "行业协会专家智库与媒体约访", "domain": "19", "pain": "专家擅长领域标签、媒体采访对接记录", "base": "RuoYi-Vue-Plus", "arch": "admin", "features": ["专家擅长领域标签", "媒体采访对接记录"], "oss": [["RuoYi-Vue-Plus", "https://github.com/dromara/RuoYi-Vue-Plus"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 485, "name": "行业协会专家智库与媒体约访", "domain": "19", "pain": "专家擅长领域标签、媒体采访对接记录", "base": "Vben Admin", "arch": "admin", "features": ["专家擅长领域标签", "媒体采访对接记录"], "oss": [["Vben Admin", "https://github.com/vbenjs/vue-vben-admin"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

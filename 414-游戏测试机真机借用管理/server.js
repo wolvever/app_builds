@@ -2,7 +2,7 @@
 // Generated from PRD #414 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 414, "name": "游戏测试机（真机）借用管理", "domain": "17", "pain": "几百台安卓/iOS 测试机扫码借还、系统版本标注", "base": "Budibase", "arch": "admin", "features": ["几百台安卓/iOS 测试机扫码借还", "系统版本标注"], "oss": [["Budibase", "https://github.com/Budibase/budibase"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 414, "name": "游戏测试机（真机）借用管理", "domain": "17", "pain": "几百台安卓/iOS 测试机扫码借还、系统版本标注", "base": "SonarQube", "arch": "admin", "features": ["几百台安卓/iOS 测试机扫码借还", "系统版本标注"], "oss": [["SonarQube", "https://github.com/SonarSource/sonarqube"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

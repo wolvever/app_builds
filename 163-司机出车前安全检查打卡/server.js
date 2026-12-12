@@ -2,7 +2,7 @@
 // Generated from PRD #163 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 163, "name": "司机出车前安全检查打卡", "domain": "07", "pain": "轮胎/刹车/灭火器拍照打卡、隐患拦截", "base": "Fleetbase", "arch": "mobile", "features": ["轮胎/刹车/灭火器拍照打卡", "隐患拦截"], "oss": [["Fleetbase", "https://github.com/fleetbase/fleetbase"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 163, "name": "司机出车前安全检查打卡", "domain": "07", "pain": "轮胎/刹车/灭火器拍照打卡、隐患拦截", "base": "OpenBoxes", "arch": "mobile", "features": ["轮胎/刹车/灭火器拍照打卡", "隐患拦截"], "oss": [["OpenBoxes", "https://github.com/openboxes/openboxes"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

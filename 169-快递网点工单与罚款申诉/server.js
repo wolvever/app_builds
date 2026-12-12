@@ -2,7 +2,7 @@
 // Generated from PRD #169 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 169, "name": "快递网点工单与罚款申诉", "domain": "07", "pain": "拦截件/虚假签收申诉材料归集与时效追踪", "base": "UVdesk", "arch": "admin", "features": ["拦截件/虚假签收申诉材料归集与时效追踪"], "oss": [["UVdesk", "https://github.com/uvdesk/community-skeleton"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 169, "name": "快递网点工单与罚款申诉", "domain": "07", "pain": "拦截件/虚假签收申诉材料归集与时效追踪", "base": "Peppermint", "arch": "admin", "features": ["拦截件/虚假签收申诉材料归集与时效追踪"], "oss": [["Peppermint", "https://github.com/Peppermint-Lab/peppermint"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

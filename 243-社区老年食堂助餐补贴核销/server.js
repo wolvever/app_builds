@@ -2,7 +2,7 @@
 // Generated from PRD #243 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 243, "name": "社区老年食堂助餐补贴核销", "domain": "10", "pain": "老人身份核验、每日餐补限额、民政对账单", "base": "Flarum", "arch": "portal", "features": ["老人身份核验", "每日餐补限额", "民政对账单"], "oss": [["Flarum", "https://github.com/flarum/flarum"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 243, "name": "社区老年食堂助餐补贴核销", "domain": "10", "pain": "老人身份核验、每日餐补限额、民政对账单", "base": "Keycloak", "arch": "portal", "features": ["老人身份核验", "每日餐补限额", "民政对账单"], "oss": [["Keycloak", "https://github.com/keycloak/keycloak"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

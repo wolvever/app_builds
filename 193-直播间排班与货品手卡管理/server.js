@@ -2,7 +2,7 @@
 // Generated from PRD #193 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 193, "name": "直播间排班与货品手卡管理", "domain": "08", "pain": "主播/助播排班、当场商品卖点/价格/库存手卡", "base": "Medusa", "arch": "booking", "features": ["主播/助播排班", "当场商品卖点/价格/库存手卡"], "oss": [["Medusa", "https://github.com/medusajs/medusa"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 193, "name": "直播间排班与货品手卡管理", "domain": "08", "pain": "主播/助播排班、当场商品卖点/价格/库存手卡", "base": "Saleor", "arch": "booking", "features": ["主播/助播排班", "当场商品卖点/价格/库存手卡"], "oss": [["Saleor", "https://github.com/saleor/saleor"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

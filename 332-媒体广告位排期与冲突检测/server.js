@@ -2,7 +2,7 @@
 // Generated from PRD #332 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 332, "name": "媒体广告位排期与冲突检测", "domain": "13", "pain": "报纸/电视/App 开屏资源位锁位与释放", "base": "pig", "arch": "admin", "features": ["报纸/电视/App 开屏资源位锁位与释放"], "oss": [["pig", "https://github.com/pig-mesh/pig"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 332, "name": "媒体广告位排期与冲突检测", "domain": "13", "pain": "报纸/电视/App 开屏资源位锁位与释放", "base": "ABP Framework", "arch": "admin", "features": ["报纸/电视/App 开屏资源位锁位与释放"], "oss": [["ABP Framework", "https://github.com/abpframework/abp"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

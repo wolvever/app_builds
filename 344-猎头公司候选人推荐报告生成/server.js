@@ -2,7 +2,7 @@
 // Generated from PRD #344 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 344, "name": "猎头公司候选人推荐报告生成", "domain": "14", "pain": "简历解析、去敏感信息、一键生成统一格式推荐信", "base": "OpenCATS", "arch": "admin", "features": ["简历解析", "去敏感信息", "一键生成统一格式推荐信"], "oss": [["OpenCATS", "https://github.com/opencats/OpenCATS"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 344, "name": "猎头公司候选人推荐报告生成", "domain": "14", "pain": "简历解析、去敏感信息、一键生成统一格式推荐信", "base": "ABP Framework", "arch": "admin", "features": ["简历解析", "去敏感信息", "一键生成统一格式推荐信"], "oss": [["ABP Framework", "https://github.com/abpframework/abp"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

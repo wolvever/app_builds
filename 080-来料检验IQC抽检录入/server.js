@@ -2,7 +2,7 @@
 // Generated from PRD #80 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 80, "name": "来料检验（IQC）抽检录入", "domain": "04", "pain": "按物料定制 AQL 抽检项、拍照留证、特采审批", "base": "Flowable", "arch": "admin", "features": ["按物料定制 AQL 抽检项", "拍照留证", "特采审批"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 80, "name": "来料检验（IQC）抽检录入", "domain": "04", "pain": "按物料定制 AQL 抽检项、拍照留证、特采审批", "base": "qcadoo MES", "arch": "admin", "features": ["按物料定制 AQL 抽检项", "拍照留证", "特采审批"], "oss": [["qcadoo MES", "https://github.com/qcadoo/mes"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

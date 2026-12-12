@@ -2,7 +2,7 @@
 // Generated from PRD #221 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 221, "name": "金融监管发文与合规自查库", "domain": "09", "pain": "监管新规拆解到部门、整改落实进度追踪", "base": "Yudao", "arch": "admin", "features": ["监管新规拆解到部门", "整改落实进度追踪"], "oss": [["Yudao", "https://github.com/YunaiV/ruoyi-vue-pro"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 221, "name": "金融监管发文与合规自查库", "domain": "09", "pain": "监管新规拆解到部门、整改落实进度追踪", "base": "Guns", "arch": "admin", "features": ["监管新规拆解到部门", "整改落实进度追踪"], "oss": [["Guns", "https://github.com/stylefeng/Guns"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

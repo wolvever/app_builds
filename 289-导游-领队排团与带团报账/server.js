@@ -2,7 +2,7 @@
 // Generated from PRD #289 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 289, "name": "导游/领队排团与带团报账", "domain": "12", "pain": "团期日历、备用金领用、回团票据核销", "base": "QloApps", "arch": "booking", "features": ["团期日历", "备用金领用", "回团票据核销"], "oss": [["QloApps", "https://github.com/Qloapps/QloApps"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 289, "name": "导游/领队排团与带团报账", "domain": "12", "pain": "团期日历、备用金领用、回团票据核销", "base": "OSEM", "arch": "booking", "features": ["团期日历", "备用金领用", "回团票据核销"], "oss": [["OSEM", "https://github.com/openSUSE/osem"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

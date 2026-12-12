@@ -2,7 +2,7 @@
 // Generated from PRD #427 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 427, "name": "游戏本地化（LQA）截图标注台", "domain": "17", "pain": "测试员传界面爆框/错译截图、直接关联研发修复", "base": "ToolJet", "arch": "admin", "features": ["测试员传界面爆框/错译截图", "直接关联研发修复"], "oss": [["ToolJet", "https://github.com/ToolJet/ToolJet"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 427, "name": "游戏本地化（LQA）截图标注台", "domain": "17", "pain": "测试员传界面爆框/错译截图、直接关联研发修复", "base": "SonarQube", "arch": "admin", "features": ["测试员传界面爆框/错译截图", "直接关联研发修复"], "oss": [["SonarQube", "https://github.com/SonarSource/sonarqube"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

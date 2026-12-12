@@ -2,7 +2,7 @@
 // Generated from PRD #125 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 125, "name": "化工 MSDS 化学品安全库", "domain": "05", "pain": "车间扫码查急救措施、理化性质与防护要求", "base": "Activiti", "arch": "admin", "features": ["车间扫码查急救措施", "理化性质与防护要求"], "oss": [["Activiti", "https://github.com/Activiti/Activiti"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 125, "name": "化工 MSDS 化学品安全库", "domain": "05", "pain": "车间扫码查急救措施、理化性质与防护要求", "base": "Infisical", "arch": "admin", "features": ["车间扫码查急救措施", "理化性质与防护要求"], "oss": [["Infisical", "https://github.com/Infisical/infisical"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #115 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 115, "name": "应急预案演练与物资管理", "domain": "05", "pain": "消防/防化物资效期预警、演练记录与评估", "base": "openEMS", "arch": "dashboard", "features": ["消防/防化物资效期预警", "演练记录与评估"], "oss": [["openEMS", "https://github.com/OpenEMS/openems"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 115, "name": "应急预案演练与物资管理", "domain": "05", "pain": "消防/防化物资效期预警、演练记录与评估", "base": "Activiti", "arch": "admin", "features": ["消防/防化物资效期预警", "演练记录与评估"], "oss": [["Activiti", "https://github.com/Activiti/Activiti"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

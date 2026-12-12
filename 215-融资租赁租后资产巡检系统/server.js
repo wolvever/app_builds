@@ -2,7 +2,7 @@
 // Generated from PRD #215 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 215, "name": "融资租赁租后资产巡检系统", "domain": "09", "pain": "设备实地拍照定位、运行状态评估、风险预警", "base": "Zabbix", "arch": "dashboard", "features": ["设备实地拍照定位", "运行状态评估", "风险预警"], "oss": [["Zabbix", "https://github.com/zabbix/zabbix"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 215, "name": "融资租赁租后资产巡检系统", "domain": "09", "pain": "设备实地拍照定位、运行状态评估、风险预警", "base": "Checkmk", "arch": "dashboard", "features": ["设备实地拍照定位", "运行状态评估", "风险预警"], "oss": [["Checkmk", "https://github.com/Checkmk/checkmk"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

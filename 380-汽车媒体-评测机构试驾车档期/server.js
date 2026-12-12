@@ -2,7 +2,7 @@
 // Generated from PRD #380 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 380, "name": "汽车媒体/评测机构试驾车档期", "domain": "15", "pain": "厂商媒体车借还日历、违章/油费/损伤交接", "base": "Indico", "arch": "booking", "features": ["厂商媒体车借还日历", "违章/油费/损伤交接"], "oss": [["Indico", "https://github.com/indico/indico"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 380, "name": "汽车媒体/评测机构试驾车档期", "domain": "15", "pain": "厂商媒体车借还日历、违章/油费/损伤交接", "base": "Blitz.js", "arch": "booking", "features": ["厂商媒体车借还日历", "违章/油费/损伤交接"], "oss": [["Blitz.js", "https://github.com/blitz-js/blitz"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

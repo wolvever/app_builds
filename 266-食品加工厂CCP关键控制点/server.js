@@ -2,7 +2,7 @@
 // Generated from PRD #266 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 266, "name": "食品加工厂 CCP 关键控制点", "domain": "11", "pain": "杀菌温度/金属探测定时记录、超标拦截", "base": "FISCO BCOS", "arch": "admin", "features": ["杀菌温度/金属探测定时记录", "超标拦截"], "oss": [["FISCO BCOS", "https://github.com/FISCO-BCOS/FISCO-BCOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 266, "name": "食品加工厂 CCP 关键控制点", "domain": "11", "pain": "杀菌温度/金属探测定时记录、超标拦截", "base": "pig", "arch": "admin", "features": ["杀菌温度/金属探测定时记录", "超标拦截"], "oss": [["pig", "https://github.com/pig-mesh/pig"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

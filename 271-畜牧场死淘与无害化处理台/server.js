@@ -2,7 +2,7 @@
 // Generated from PRD #271 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 271, "name": "畜牧场死淘与无害化处理台", "domain": "11", "pain": "耳标核销、无害化收集车交接拍照、保险理赔", "base": "OhMyForm", "arch": "form", "features": ["耳标核销", "无害化收集车交接拍照", "保险理赔"], "oss": [["OhMyForm", "https://github.com/ohmyform/ohmyform"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 271, "name": "畜牧场死淘与无害化处理台", "domain": "11", "pain": "耳标核销、无害化收集车交接拍照、保险理赔", "base": "lamp-cloud", "arch": "admin", "features": ["耳标核销", "无害化收集车交接拍照", "保险理赔"], "oss": [["lamp-cloud", "https://github.com/zuihou/lamp-cloud"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

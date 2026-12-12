@@ -2,7 +2,7 @@
 // Generated from PRD #187 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 187, "name": "品牌防伪窜货扫码稽查系统", "domain": "08", "pain": "经销商暗码追踪、异地扫码告警、罚单记录", "base": "Vendure", "arch": "admin", "features": ["经销商暗码追踪", "异地扫码告警", "罚单记录"], "oss": [["Vendure", "https://github.com/vendure-ecommerce/vendure"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 187, "name": "品牌防伪窜货扫码稽查系统", "domain": "08", "pain": "经销商暗码追踪、异地扫码告警、罚单记录", "base": "Spree", "arch": "admin", "features": ["经销商暗码追踪", "异地扫码告警", "罚单记录"], "oss": [["Spree", "https://github.com/spree/spree"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

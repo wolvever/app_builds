@@ -2,7 +2,7 @@
 // Generated from PRD #335 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 335, "name": "印刷品（画册/礼盒）打样核价", "domain": "13", "pain": "纸张/工艺/印数自动询价、色差签样留档", "base": "pig", "arch": "admin", "features": ["纸张/工艺/印数自动询价", "色差签样留档"], "oss": [["pig", "https://github.com/pig-mesh/pig"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 335, "name": "印刷品（画册/礼盒）打样核价", "domain": "13", "pain": "纸张/工艺/印数自动询价、色差签样留档", "base": "ABP Framework", "arch": "admin", "features": ["纸张/工艺/印数自动询价", "色差签样留档"], "oss": [["ABP Framework", "https://github.com/abpframework/abp"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

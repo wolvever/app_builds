@@ -2,7 +2,7 @@
 // Generated from PRD #428 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 428, "name": "内部域名、SSL 证书与账号台账", "domain": "17", "pain": "几百个域名/第三方 API Key 到期自动提醒续费", "base": "Appsmith", "arch": "admin", "features": ["几百个域名/第三方 API Key 到期自动提醒续费"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 428, "name": "内部域名、SSL 证书与账号台账", "domain": "17", "pain": "几百个域名/第三方 API Key 到期自动提醒续费", "base": "Cube", "arch": "dashboard", "features": ["几百个域名/第三方 API Key 到期自动提醒续费"], "oss": [["Cube", "https://github.com/cube-js/cube"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

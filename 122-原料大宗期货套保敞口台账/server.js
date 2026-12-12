@@ -2,7 +2,7 @@
 // Generated from PRD #122 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 122, "name": "原料大宗期货套保敞口台账", "domain": "05", "pain": "现货库存与期货头寸匹配、盈亏测算", "base": "NetBox", "arch": "admin", "features": ["现货库存与期货头寸匹配", "盈亏测算"], "oss": [["NetBox", "https://github.com/netbox-community/netbox"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 122, "name": "原料大宗期货套保敞口台账", "domain": "05", "pain": "现货库存与期货头寸匹配、盈亏测算", "base": "NocoDB", "arch": "admin", "features": ["现货库存与期货头寸匹配", "盈亏测算"], "oss": [["NocoDB", "https://github.com/nocodb/nocodb"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

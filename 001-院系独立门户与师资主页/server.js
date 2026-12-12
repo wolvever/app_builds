@@ -2,7 +2,7 @@
 // Generated from PRD #1 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 1, "name": "院系独立门户与师资主页", "domain": "01", "pain": "各学院排版、职称展示、论文自动拉取规则不同", "base": "Drupal", "arch": "portal", "features": ["各学院排版", "职称展示", "论文自动拉取规则不同"], "oss": [["Drupal", "https://github.com/drupal/drupal"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 1, "name": "院系独立门户与师资主页", "domain": "01", "pain": "各学院排版、职称展示、论文自动拉取规则不同", "base": "Crafter CMS", "arch": "portal", "features": ["各学院排版", "职称展示", "论文自动拉取规则不同"], "oss": [["Crafter CMS", "https://github.com/craftercms/craftercms"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #14 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 14, "name": "教室与报告厅借用审批", "domain": "01", "pain": "归属学院不同、多媒体设备需求、冲突日历", "base": "MRBS", "arch": "booking", "features": ["归属学院不同", "多媒体设备需求", "冲突日历"], "oss": [["MRBS", "https://github.com/meeting-room-booking-system/mrbs"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 14, "name": "教室与报告厅借用审批", "domain": "01", "pain": "归属学院不同、多媒体设备需求、冲突日历", "base": "Camunda", "arch": "admin", "features": ["归属学院不同", "多媒体设备需求", "冲突日历"], "oss": [["Camunda", "https://github.com/camunda/camunda-bpm-platform"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

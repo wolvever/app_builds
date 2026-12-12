@@ -2,7 +2,7 @@
 // Generated from PRD #283 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 283, "name": "农业科普基地研学课程预约", "domain": "11", "pain": "学校团体排期、导师分配、物资准备单", "base": "Chamilo", "arch": "booking", "features": ["学校团体排期", "导师分配", "物资准备单"], "oss": [["Chamilo", "https://github.com/chamilo/chamilo-lms"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 283, "name": "农业科普基地研学课程预约", "domain": "11", "pain": "学校团体排期、导师分配、物资准备单", "base": "Oppia", "arch": "booking", "features": ["学校团体排期", "导师分配", "物资准备单"], "oss": [["Oppia", "https://github.com/oppia/oppia"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

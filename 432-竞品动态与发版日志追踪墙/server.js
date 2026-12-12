@@ -2,7 +2,7 @@
 // Generated from PRD #432 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 432, "name": "竞品动态与发版日志追踪墙", "domain": "17", "pain": "自动抓取竞品更新日志/定价变更、AI 生成周报", "base": "Sentry", "arch": "dashboard", "features": ["自动抓取竞品更新日志/定价变更", "AI 生成周报"], "oss": [["Sentry", "https://github.com/getsentry/sentry"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 432, "name": "竞品动态与发版日志追踪墙", "domain": "17", "pain": "自动抓取竞品更新日志/定价变更、AI 生成周报", "base": "Lobe Chat", "arch": "portal", "features": ["自动抓取竞品更新日志/定价变更", "AI 生成周报"], "oss": [["Lobe Chat", "https://github.com/lobehub/lobe-chat"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #34 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 34, "name": "心理健康普查与咨询预约", "domain": "02", "pain": "匿名量表测评、高危预警、心理咨询室预约", "base": "Easy!Appointments", "arch": "booking", "features": ["匿名量表测评", "高危预警", "心理咨询室预约"], "oss": [["Easy!Appointments", "https://github.com/alextselegidis/easyappointments"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 34, "name": "心理健康普查与咨询预约", "domain": "02", "pain": "匿名量表测评、高危预警、心理咨询室预约", "base": "Chatwoot", "arch": "booking", "features": ["匿名量表测评", "高危预警", "心理咨询室预约"], "oss": [["Chatwoot", "https://github.com/chatwoot/chatwoot"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

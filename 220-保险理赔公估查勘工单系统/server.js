@@ -2,7 +2,7 @@
 // Generated from PRD #220 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 220, "name": "保险理赔公估查勘工单系统", "domain": "09", "pain": "查勘员现场拍照、定损单生成、审核流转", "base": "Redmine", "arch": "admin", "features": ["查勘员现场拍照", "定损单生成", "审核流转"], "oss": [["Redmine", "https://github.com/redmine/redmine"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 220, "name": "保险理赔公估查勘工单系统", "domain": "09", "pain": "查勘员现场拍照、定损单生成、审核流转", "base": "Dify", "arch": "admin", "features": ["查勘员现场拍照", "定损单生成", "审核流转"], "oss": [["Dify", "https://github.com/langgenius/dify"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

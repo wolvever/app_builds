@@ -2,7 +2,7 @@
 // Generated from PRD #67 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 67, "name": "医院后勤被服洗涤交接", "domain": "03", "pain": "科室清点扫码、洗涤厂交接单、破损报废统计", "base": "Metabase", "arch": "dashboard", "features": ["科室清点扫码", "洗涤厂交接单", "破损报废统计"], "oss": [["Metabase", "https://github.com/metabase/metabase"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 67, "name": "医院后勤被服洗涤交接", "domain": "03", "pain": "科室清点扫码、洗涤厂交接单、破损报废统计", "base": "Umami", "arch": "dashboard", "features": ["科室清点扫码", "洗涤厂交接单", "破损报废统计"], "oss": [["Umami", "https://github.com/umami-software/umami"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

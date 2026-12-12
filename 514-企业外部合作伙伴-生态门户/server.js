@@ -2,7 +2,7 @@
 // Generated from PRD #514 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 514, "name": "企业外部合作伙伴/生态门户", "domain": "20", "pain": "渠道商/供应商统一登录下载资料、查政策、提工单", "base": "Drupal", "arch": "portal", "features": ["渠道商/供应商统一登录下载资料", "查政策", "提工单"], "oss": [["Drupal", "https://github.com/drupal/drupal"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 514, "name": "企业外部合作伙伴/生态门户", "domain": "20", "pain": "渠道商/供应商统一登录下载资料、查政策、提工单", "base": "Crafter CMS", "arch": "portal", "features": ["渠道商/供应商统一登录下载资料", "查政策", "提工单"], "oss": [["Crafter CMS", "https://github.com/craftercms/craftercms"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

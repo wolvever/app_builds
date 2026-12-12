@@ -2,7 +2,7 @@
 // Generated from PRD #26 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 26, "name": "迎新报到与绿色通道系统", "domain": "01", "pain": "宿舍分配、军训服尺码收集、助学贷款预审", "base": "Home Assistant", "arch": "dashboard", "features": ["宿舍分配", "军训服尺码收集", "助学贷款预审"], "oss": [["Home Assistant", "https://github.com/home-assistant/core"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 26, "name": "迎新报到与绿色通道系统", "domain": "01", "pain": "宿舍分配、军训服尺码收集、助学贷款预审", "base": "Apache Fineract", "arch": "admin", "features": ["宿舍分配", "军训服尺码收集", "助学贷款预审"], "oss": [["Apache Fineract", "https://github.com/apache/fineract"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

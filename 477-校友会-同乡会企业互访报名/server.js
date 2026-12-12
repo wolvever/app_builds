@@ -2,7 +2,7 @@
 // Generated from PRD #477 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 477, "name": "校友会/同乡会企业互访报名", "domain": "19", "pain": "走进名企活动报名、名额审核、车位与餐位统计", "base": "Tendenci", "arch": "admin", "features": ["走进名企活动报名", "名额审核", "车位与餐位统计"], "oss": [["Tendenci", "https://github.com/tendenci/tendenci"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 477, "name": "校友会/同乡会企业互访报名", "domain": "19", "pain": "走进名企活动报名、名额审核、车位与餐位统计", "base": "DHIS2", "arch": "dashboard", "features": ["走进名企活动报名", "名额审核", "车位与餐位统计"], "oss": [["DHIS2", "https://github.com/dhis2/dhis2-core"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

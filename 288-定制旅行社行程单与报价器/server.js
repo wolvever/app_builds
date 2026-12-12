@@ -2,7 +2,7 @@
 // Generated from PRD #288 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 288, "name": "定制旅行社行程单与报价器", "domain": "12", "pain": "机酒/车导/门票组合报价、一键生成精美 H5 路书", "base": "QloApps", "arch": "booking", "features": ["机酒/车导/门票组合报价", "一键生成精美 H5 路书"], "oss": [["QloApps", "https://github.com/Qloapps/QloApps"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 288, "name": "定制旅行社行程单与报价器", "domain": "12", "pain": "机酒/车导/门票组合报价、一键生成精美 H5 路书", "base": "OpenTripPlanner", "arch": "mobile", "features": ["机酒/车导/门票组合报价", "一键生成精美 H5 路书"], "oss": [["OpenTripPlanner", "https://github.com/opentripplanner/OpenTripPlanner"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

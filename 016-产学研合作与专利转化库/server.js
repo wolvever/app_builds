@@ -2,7 +2,7 @@
 // Generated from PRD #16 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 16, "name": "产学研合作与专利转化库", "domain": "01", "pain": "专利展示门户、企业需求对接、转化收益分配", "base": "Grav", "arch": "portal", "features": ["专利展示门户", "企业需求对接", "转化收益分配"], "oss": [["Grav", "https://github.com/getgrav/grav"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
+const INFO = {"no": 16, "name": "产学研合作与专利转化库", "domain": "01", "pain": "专利展示门户、企业需求对接、转化收益分配", "base": "Halo", "arch": "portal", "features": ["专利展示门户", "企业需求对接", "转化收益分配"], "oss": [["Halo", "https://github.com/halo-dev/halo"]], "color": "#1E40AF", "colorLight": "#E4E8F5"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #473 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 473, "name": "协会年度论坛与理事会签到表", "domain": "19", "pain": "扫码签到、现场电子投票表决、会议纪要归档", "base": "Discourse", "arch": "portal", "features": ["扫码签到", "现场电子投票表决", "会议纪要归档"], "oss": [["Discourse", "https://github.com/discourse/discourse"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 473, "name": "协会年度论坛与理事会签到表", "domain": "19", "pain": "扫码签到、现场电子投票表决、会议纪要归档", "base": "NodeBB", "arch": "portal", "features": ["扫码签到", "现场电子投票表决", "会议纪要归档"], "oss": [["NodeBB", "https://github.com/NodeBB/NodeBB"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

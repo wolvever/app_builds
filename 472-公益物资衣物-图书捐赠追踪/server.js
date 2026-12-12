@@ -2,7 +2,7 @@
 // Generated from PRD #472 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 472, "name": "公益物资（衣物/图书）捐赠追踪", "domain": "19", "pain": "捐赠人填写物流、仓库验收拍照、受助地签收", "base": "CiviCRM", "arch": "admin", "features": ["捐赠人填写物流", "仓库验收拍照", "受助地签收"], "oss": [["CiviCRM", "https://github.com/civicrm/civicrm-core"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 472, "name": "公益物资（衣物/图书）捐赠追踪", "domain": "19", "pain": "捐赠人填写物流、仓库验收拍照、受助地签收", "base": "Harbor", "arch": "admin", "features": ["捐赠人填写物流", "仓库验收拍照", "受助地签收"], "oss": [["Harbor", "https://github.com/goharbor/harbor"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #254 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 254, "name": "事业单位值班排班与应急点名", "domain": "10", "pain": "节假日带班领导/值班员排班、换班审批", "base": "Camunda", "arch": "booking", "features": ["节假日带班领导/值班员排班", "换班审批"], "oss": [["Camunda", "https://github.com/camunda/camunda-bpm-platform"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 254, "name": "事业单位值班排班与应急点名", "domain": "10", "pain": "节假日带班领导/值班员排班、换班审批", "base": "Flowable", "arch": "booking", "features": ["节假日带班领导/值班员排班", "换班审批"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

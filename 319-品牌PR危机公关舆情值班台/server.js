@@ -2,7 +2,7 @@
 // Generated from PRD #319 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 319, "name": "品牌 PR 危机公关舆情值班台", "domain": "13", "pain": "负面信息分级、响应口径库、处置进度追踪", "base": "Guns", "arch": "admin", "features": ["负面信息分级", "响应口径库", "处置进度追踪"], "oss": [["Guns", "https://github.com/stylefeng/Guns"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 319, "name": "品牌 PR 危机公关舆情值班台", "domain": "13", "pain": "负面信息分级、响应口径库、处置进度追踪", "base": "RuoYi-Cloud", "arch": "admin", "features": ["负面信息分级", "响应口径库", "处置进度追踪"], "oss": [["RuoYi-Cloud", "https://github.com/yangzongzhuan/RuoYi-Cloud"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

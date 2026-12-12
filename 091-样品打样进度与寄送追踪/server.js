@@ -2,7 +2,7 @@
 // Generated from PRD #91 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 91, "name": "样品打样进度与寄送追踪", "domain": "04", "pain": "业务下单、工程打样、快递单号回传与客户反馈", "base": "SuiteCRM", "arch": "admin", "features": ["业务下单", "工程打样", "快递单号回传与客户反馈"], "oss": [["SuiteCRM", "https://github.com/salesagility/SuiteCRM"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 91, "name": "样品打样进度与寄送追踪", "domain": "04", "pain": "业务下单、工程打样、快递单号回传与客户反馈", "base": "Senaite", "arch": "admin", "features": ["业务下单", "工程打样", "快递单号回传与客户反馈"], "oss": [["Senaite", "https://github.com/senaite/senaite.core"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

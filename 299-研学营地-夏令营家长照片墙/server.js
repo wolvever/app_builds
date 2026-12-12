@@ -2,7 +2,7 @@
 // Generated from PRD #299 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 299, "name": "研学营地/夏令营家长照片墙", "domain": "12", "pain": "领队传图、AI 人脸识别按孩子自动分类推送", "base": "Dify", "arch": "portal", "features": ["领队传图", "AI 人脸识别按孩子自动分类推送"], "oss": [["Dify", "https://github.com/langgenius/dify"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 299, "name": "研学营地/夏令营家长照片墙", "domain": "12", "pain": "领队传图、AI 人脸识别按孩子自动分类推送", "base": "PhotoPrism", "arch": "portal", "features": ["领队传图", "AI 人脸识别按孩子自动分类推送"], "oss": [["PhotoPrism", "https://github.com/photoprism/photoprism"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

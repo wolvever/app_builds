@@ -2,7 +2,7 @@
 // Generated from PRD #339 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 339, "name": "律所电子用印与所函审批系统", "domain": "14", "pain": "关联案件编号、用印份数审核、盖章拍照归档", "base": "Flowable", "arch": "admin", "features": ["关联案件编号", "用印份数审核", "盖章拍照归档"], "oss": [["Flowable", "https://github.com/flowable/flowable-engine"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
+const INFO = {"no": 339, "name": "律所电子用印与所函审批系统", "domain": "14", "pain": "关联案件编号、用印份数审核、盖章拍照归档", "base": "Bigcapital", "arch": "admin", "features": ["关联案件编号", "用印份数审核", "盖章拍照归档"], "oss": [["Bigcapital", "https://github.com/bigcapitalhq/bigcapital"]], "color": "#1F2937", "colorLight": "#E4E5E7"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

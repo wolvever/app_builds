@@ -2,7 +2,7 @@
 // Generated from PRD #167 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 167, "name": "供应链采购寻源与比价大厅", "domain": "07", "pain": "多家供应商加密报价、自动生成比价矩阵", "base": "Invoice Ninja", "arch": "portal", "features": ["多家供应商加密报价", "自动生成比价矩阵"], "oss": [["Invoice Ninja", "https://github.com/invoiceninja/invoiceninja"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 167, "name": "供应链采购寻源与比价大厅", "domain": "07", "pain": "多家供应商加密报价、自动生成比价矩阵", "base": "Halo", "arch": "portal", "features": ["多家供应商加密报价", "自动生成比价矩阵"], "oss": [["Halo", "https://github.com/halo-dev/halo"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

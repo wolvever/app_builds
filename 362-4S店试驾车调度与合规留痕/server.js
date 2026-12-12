@@ -2,7 +2,7 @@
 // Generated from PRD #362 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 362, "name": "4S 店试驾车调度与合规留痕", "domain": "15", "pain": "驾照拍照核验、试驾协议电子签、试驾路线记录", "base": "OpenSign", "arch": "admin", "features": ["驾照拍照核验", "试驾协议电子签", "试驾路线记录"], "oss": [["OpenSign", "https://github.com/OpenSignLabs/OpenSign"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 362, "name": "4S 店试驾车调度与合规留痕", "domain": "15", "pain": "驾照拍照核验、试驾协议电子签、试驾路线记录", "base": "GraphHopper", "arch": "admin", "features": ["驾照拍照核验", "试驾协议电子签", "试驾路线记录"], "oss": [["GraphHopper", "https://github.com/graphhopper/graphhopper"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

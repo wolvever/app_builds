@@ -2,7 +2,7 @@
 // Generated from PRD #511 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 511, "name": "企业 ESG 与绿色办公数据台", "domain": "20", "pain": "纸张/水电/差旅碳足迹月度统计与公示", "base": "Apache Superset", "arch": "dashboard", "features": ["纸张/水电/差旅碳足迹月度统计与公示"], "oss": [["Apache Superset", "https://github.com/apache/superset"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 511, "name": "企业 ESG 与绿色办公数据台", "domain": "20", "pain": "纸张/水电/差旅碳足迹月度统计与公示", "base": "Plausible", "arch": "dashboard", "features": ["纸张/水电/差旅碳足迹月度统计与公示"], "oss": [["Plausible", "https://github.com/plausible/analytics"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

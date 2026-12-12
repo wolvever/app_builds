@@ -2,7 +2,7 @@
 // Generated from PRD #102 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 102, "name": "呆滞料内部调剂与处理平台", "domain": "04", "pain": "各工厂呆滞库存展示、内部认领与折价处理", "base": "Odoo", "arch": "admin", "features": ["各工厂呆滞库存展示", "内部认领与折价处理"], "oss": [["Odoo", "https://github.com/odoo/odoo"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 102, "name": "呆滞料内部调剂与处理平台", "domain": "04", "pain": "各工厂呆滞库存展示、内部认领与折价处理", "base": "Apache OFBiz", "arch": "admin", "features": ["各工厂呆滞库存展示", "内部认领与折价处理"], "oss": [["Apache OFBiz", "https://github.com/apache/ofbiz-framework"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #476 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 476, "name": "行业白皮书调研问卷与数据台", "domain": "19", "pain": "面向会员企业发深度调研、自动生成统计图表", "base": "Tendenci", "arch": "form", "features": ["面向会员企业发深度调研", "自动生成统计图表"], "oss": [["Tendenci", "https://github.com/tendenci/tendenci"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
+const INFO = {"no": 476, "name": "行业白皮书调研问卷与数据台", "domain": "19", "pain": "面向会员企业发深度调研、自动生成统计图表", "base": "KoboToolbox", "arch": "form", "features": ["面向会员企业发深度调研", "自动生成统计图表"], "oss": [["KoboToolbox", "https://github.com/kobotoolbox/kpi"]], "color": "#E11D48", "colorLight": "#FBE4E9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

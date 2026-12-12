@@ -2,7 +2,7 @@
 // Generated from PRD #84 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 84, "name": "设备点检与 TPM 保养日历", "domain": "04", "pain": "扫码看点检标准、异常转维修工单、备件消耗", "base": "FreeScout", "arch": "admin", "features": ["扫码看点检标准", "异常转维修工单", "备件消耗"], "oss": [["FreeScout", "https://github.com/freescout-help-desk/freescout"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 84, "name": "设备点检与 TPM 保养日历", "domain": "04", "pain": "扫码看点检标准、异常转维修工单、备件消耗", "base": "Kaa", "arch": "dashboard", "features": ["扫码看点检标准", "异常转维修工单", "备件消耗"], "oss": [["Kaa", "https://github.com/kaaproject/kaa"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #273 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 273, "name": "农资经销商赊销与秋后算账", "domain": "11", "pain": "农户赊账台账、签字留证、到期催收", "base": "farmOS", "arch": "admin", "features": ["农户赊账台账", "签字留证", "到期催收"], "oss": [["farmOS", "https://github.com/farmOS/farmOS"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
+const INFO = {"no": 273, "name": "农资经销商赊销与秋后算账", "domain": "11", "pain": "农户赊账台账、签字留证、到期催收", "base": "Grist", "arch": "admin", "features": ["农户赊账台账", "签字留证", "到期催收"], "oss": [["Grist", "https://github.com/gristlabs/grist-core"]], "color": "#4D7C0F", "colorLight": "#EAEFE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

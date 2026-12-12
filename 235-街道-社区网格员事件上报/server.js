@@ -2,7 +2,7 @@
 // Generated from PRD #235 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 235, "name": "街道/社区网格员事件上报", "domain": "10", "pain": "占道/环保/安全随手拍、派单处理与销号", "base": "DiscuzX", "arch": "portal", "features": ["占道/环保/安全随手拍", "派单处理与销号"], "oss": [["DiscuzX", "https://gitee.com/ComsenzDiscuz/DiscuzX"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
+const INFO = {"no": 235, "name": "街道/社区网格员事件上报", "domain": "10", "pain": "占道/环保/安全随手拍、派单处理与销号", "base": "Discourse", "arch": "portal", "features": ["占道/环保/安全随手拍", "派单处理与销号"], "oss": [["Discourse", "https://github.com/discourse/discourse"]], "color": "#B91C1C", "colorLight": "#F7E4E4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

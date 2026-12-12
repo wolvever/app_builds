@@ -2,7 +2,7 @@
 // Generated from PRD #444 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 444, "name": "外贸信用证（L/C）审单核对表", "domain": "18", "pain": "逐条核对不符点、交单期倒计时、防银行拒付", "base": "Fecmall", "arch": "admin", "features": ["逐条核对不符点", "交单期倒计时", "防银行拒付"], "oss": [["Fecmall", "https://github.com/fecshop/yii2_fecshop"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 444, "name": "外贸信用证（L/C）审单核对表", "domain": "18", "pain": "逐条核对不符点、交单期倒计时、防银行拒付", "base": "Flipt", "arch": "admin", "features": ["逐条核对不符点", "交单期倒计时", "防银行拒付"], "oss": [["Flipt", "https://github.com/flipt-io/flipt"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

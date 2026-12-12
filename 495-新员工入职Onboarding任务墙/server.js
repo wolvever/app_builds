@@ -2,7 +2,7 @@
 // Generated from PRD #495 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 495, "name": "新员工入职（Onboarding）任务墙", "domain": "20", "pain": "跨 HR/IT/行政/导师的自动化入职清单追踪", "base": "OrangeHRM", "arch": "admin", "features": ["跨 HR/IT/行政/导师的自动化入职清单追踪"], "oss": [["OrangeHRM", "https://github.com/orangehrm/orangehrm"]], "color": "#57534E", "colorLight": "#EBEAEA"};
+const INFO = {"no": 495, "name": "新员工入职（Onboarding）任务墙", "domain": "20", "pain": "跨 HR/IT/行政/导师的自动化入职清单追踪", "base": "Wekan", "arch": "admin", "features": ["跨 HR/IT/行政/导师的自动化入职清单追踪"], "oss": [["Wekan", "https://github.com/wekan/wekan"]], "color": "#57534E", "colorLight": "#EBEAEA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #287 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 287, "name": "演出场馆志愿者招募与排班", "domain": "12", "pain": "岗位分配、签到核销、志愿时长证书自动生成", "base": "pretix", "arch": "booking", "features": ["岗位分配", "签到核销", "志愿时长证书自动生成"], "oss": [["pretix", "https://github.com/pretix/pretix"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 287, "name": "演出场馆志愿者招募与排班", "domain": "12", "pain": "岗位分配、签到核销、志愿时长证书自动生成", "base": "eventyay", "arch": "booking", "features": ["岗位分配", "签到核销", "志愿时长证书自动生成"], "oss": [["eventyay", "https://github.com/fossasia/eventyay"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

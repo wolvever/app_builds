@@ -2,7 +2,7 @@
 // Generated from PRD #209 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 209, "name": "LP 投资者门户与季报分发", "domain": "09", "pain": "不同 LP 仅见所投基金净值、带水印 PDF 下载", "base": "Joomla", "arch": "portal", "features": ["不同 LP 仅见所投基金净值", "带水印 PDF 下载"], "oss": [["Joomla", "https://github.com/joomla/joomla-cms"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 209, "name": "LP 投资者门户与季报分发", "domain": "09", "pain": "不同 LP 仅见所投基金净值、带水印 PDF 下载", "base": "Next.js", "arch": "portal", "features": ["不同 LP 仅见所投基金净值", "带水印 PDF 下载"], "oss": [["Next.js", "https://github.com/vercel/next.js"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

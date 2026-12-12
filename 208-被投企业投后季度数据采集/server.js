@@ -2,7 +2,7 @@
 // Generated from PRD #208 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 208, "name": "被投企业投后季度数据采集", "domain": "09", "pain": "被投公司 CFO 定时填报财报、自动生成组合看板", "base": "Apache Superset", "arch": "dashboard", "features": ["被投公司 CFO 定时填报财报", "自动生成组合看板"], "oss": [["Apache Superset", "https://github.com/apache/superset"]], "color": "#065F46", "colorLight": "#E1ECE9"};
+const INFO = {"no": 208, "name": "被投企业投后季度数据采集", "domain": "09", "pain": "被投公司 CFO 定时填报财报、自动生成组合看板", "base": "CommCare", "arch": "dashboard", "features": ["被投公司 CFO 定时填报财报", "自动生成组合看板"], "oss": [["CommCare", "https://github.com/dimagi/commcare-hq"]], "color": "#065F46", "colorLight": "#E1ECE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

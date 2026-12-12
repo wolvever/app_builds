@@ -2,7 +2,7 @@
 // Generated from PRD #367 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 367, "name": "汽配城/汽配商非标退换货台", "domain": "15", "pain": "错发/装车不匹配退货审核、供应商索赔核销", "base": "lamp-cloud", "arch": "admin", "features": ["错发/装车不匹配退货审核", "供应商索赔核销"], "oss": [["lamp-cloud", "https://github.com/zuihou/lamp-cloud"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 367, "name": "汽配城/汽配商非标退换货台", "domain": "15", "pain": "错发/装车不匹配退货审核、供应商索赔核销", "base": "RuoYi-Vue-Plus", "arch": "admin", "features": ["错发/装车不匹配退货审核", "供应商索赔核销"], "oss": [["RuoYi-Vue-Plus", "https://github.com/dromara/RuoYi-Vue-Plus"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

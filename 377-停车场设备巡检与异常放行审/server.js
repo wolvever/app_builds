@@ -2,7 +2,7 @@
 // Generated from PRD #377 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 377, "name": "停车场设备巡检与异常放行审", "domain": "15", "pain": "抬杆异常拍照、免费放行原因复核、防跑冒滴漏", "base": "Zabbix", "arch": "dashboard", "features": ["抬杆异常拍照", "免费放行原因复核", "防跑冒滴漏"], "oss": [["Zabbix", "https://github.com/zabbix/zabbix"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 377, "name": "停车场设备巡检与异常放行审", "domain": "15", "pain": "抬杆异常拍照、免费放行原因复核、防跑冒滴漏", "base": "ThingsBoard", "arch": "dashboard", "features": ["抬杆异常拍照", "免费放行原因复核", "防跑冒滴漏"], "oss": [["ThingsBoard", "https://github.com/thingsboard/thingsboard"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

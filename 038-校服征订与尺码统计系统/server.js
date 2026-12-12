@@ -2,7 +2,7 @@
 // Generated from PRD #38 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 38, "name": "校服征订与尺码统计系统", "domain": "02", "pain": "分男女款式、增订补订、班级汇总与收款核对", "base": "Metabase", "arch": "dashboard", "features": ["分男女款式", "增订补订", "班级汇总与收款核对"], "oss": [["Metabase", "https://github.com/metabase/metabase"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 38, "name": "校服征订与尺码统计系统", "domain": "02", "pain": "分男女款式、增订补订、班级汇总与收款核对", "base": "Plausible", "arch": "dashboard", "features": ["分男女款式", "增订补订", "班级汇总与收款核对"], "oss": [["Plausible", "https://github.com/plausible/analytics"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

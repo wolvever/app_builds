@@ -2,7 +2,7 @@
 // Generated from PRD #458 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 458, "name": "跨境独立站促销活动日历", "domain": "18", "pain": "黑五/网一/圣诞等海外节日倒计时与物料准备", "base": "alf.io", "arch": "admin", "features": ["黑五/网一/圣诞等海外节日倒计时与物料准备"], "oss": [["alf.io", "https://github.com/alfio-event/alf.io"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
+const INFO = {"no": 458, "name": "跨境独立站促销活动日历", "domain": "18", "pain": "黑五/网一/圣诞等海外节日倒计时与物料准备", "base": "RedwoodJS", "arch": "admin", "features": ["黑五/网一/圣诞等海外节日倒计时与物料准备"], "oss": [["RedwoodJS", "https://github.com/redwoodjs/graphql"]], "color": "#EA580C", "colorLight": "#FCEBE2"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

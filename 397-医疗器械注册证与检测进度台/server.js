@@ -2,7 +2,7 @@
 // Generated from PRD #397 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 397, "name": "医疗器械注册证与检测进度台", "domain": "16", "pain": "型检/临床/发补/取证全周期节点与资料归档", "base": "RuoYi-Cloud", "arch": "admin", "features": ["型检/临床/发补/取证全周期节点与资料归档"], "oss": [["RuoYi-Cloud", "https://github.com/yangzongzhuan/RuoYi-Cloud"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
+const INFO = {"no": 397, "name": "医疗器械注册证与检测进度台", "domain": "16", "pain": "型检/临床/发补/取证全周期节点与资料归档", "base": "Directus", "arch": "admin", "features": ["型检/临床/发补/取证全周期节点与资料归档"], "oss": [["Directus", "https://github.com/directus/directus"]], "color": "#134E4A", "colorLight": "#E3EAE9"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

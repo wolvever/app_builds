@@ -2,7 +2,7 @@
 // Generated from PRD #374 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 374, "name": "驾校教练车排班与约考进度", "domain": "15", "pain": "学员科目二/三练车预约、教练通过率考核", "base": "Indico", "arch": "booking", "features": ["学员科目二/三练车预约", "教练通过率考核"], "oss": [["Indico", "https://github.com/indico/indico"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 374, "name": "驾校教练车排班与约考进度", "domain": "15", "pain": "学员科目二/三练车预约、教练通过率考核", "base": "Amplication", "arch": "booking", "features": ["学员科目二/三练车预约", "教练通过率考核"], "oss": [["Amplication", "https://github.com/amplication/amplication"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #371 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 371, "name": "汽车美容/洗车会员次卡核销", "domain": "15", "pain": "定制套餐、技师提成核算、到期唤醒", "base": "CiviCRM", "arch": "admin", "features": ["定制套餐", "技师提成核算", "到期唤醒"], "oss": [["CiviCRM", "https://github.com/civicrm/civicrm-core"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 371, "name": "汽车美容/洗车会员次卡核销", "domain": "15", "pain": "定制套餐、技师提成核算、到期唤醒", "base": "Appsmith", "arch": "admin", "features": ["定制套餐", "技师提成核算", "到期唤醒"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

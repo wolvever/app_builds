@@ -2,7 +2,7 @@
 // Generated from PRD #52 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 52, "name": "科室内部排班与倒班系统", "domain": "03", "pain": "医护资质搭配、夜班轮休规则、调班申请", "base": "Easy!Appointments", "arch": "booking", "features": ["医护资质搭配", "夜班轮休规则", "调班申请"], "oss": [["Easy!Appointments", "https://github.com/alextselegidis/easyappointments"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
+const INFO = {"no": 52, "name": "科室内部排班与倒班系统", "domain": "03", "pain": "医护资质搭配、夜班轮休规则、调班申请", "base": "Indico", "arch": "booking", "features": ["医护资质搭配", "夜班轮休规则", "调班申请"], "oss": [["Indico", "https://github.com/indico/indico"]], "color": "#0891B2", "colorLight": "#E1F2F6"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

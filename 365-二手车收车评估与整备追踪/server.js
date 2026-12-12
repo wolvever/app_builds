@@ -2,7 +2,7 @@
 // Generated from PRD #365 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 365, "name": "二手车收车评估与整备追踪", "domain": "15", "pain": "车况检测打分、整备费用归集、单车毛利测算", "base": "lamp-cloud", "arch": "admin", "features": ["车况检测打分", "整备费用归集", "单车毛利测算"], "oss": [["lamp-cloud", "https://github.com/zuihou/lamp-cloud"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 365, "name": "二手车收车评估与整备追踪", "domain": "15", "pain": "车况检测打分、整备费用归集、单车毛利测算", "base": "OpenTripPlanner", "arch": "admin", "features": ["车况检测打分", "整备费用归集", "单车毛利测算"], "oss": [["OpenTripPlanner", "https://github.com/opentripplanner/OpenTripPlanner"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

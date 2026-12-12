@@ -2,7 +2,7 @@
 // Generated from PRD #316 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 316, "name": "公关公司媒体记者库与发稿台", "domain": "13", "pain": "记者口线标签、发稿链接回收、传播声量汇总", "base": "Guns", "arch": "admin", "features": ["记者口线标签", "发稿链接回收", "传播声量汇总"], "oss": [["Guns", "https://github.com/stylefeng/Guns"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
+const INFO = {"no": 316, "name": "公关公司媒体记者库与发稿台", "domain": "13", "pain": "记者口线标签、发稿链接回收、传播声量汇总", "base": "Lemmy", "arch": "portal", "features": ["记者口线标签", "发稿链接回收", "传播声量汇总"], "oss": [["Lemmy", "https://github.com/LemmyNet/lemmy"]], "color": "#7C3AED", "colorLight": "#EFE7FD"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #119 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 119, "name": "充电桩运营商站点运维工单", "domain": "05", "pain": "离线故障派单、物业电费分摊核对", "base": "GLPI", "arch": "admin", "features": ["离线故障派单", "物业电费分摊核对"], "oss": [["GLPI", "https://github.com/glpi-project/glpi"]], "color": "#B45309", "colorLight": "#F6EAE1"};
+const INFO = {"no": 119, "name": "充电桩运营商站点运维工单", "domain": "05", "pain": "离线故障派单、物业电费分摊核对", "base": "openEMS", "arch": "dashboard", "features": ["离线故障派单", "物业电费分摊核对"], "oss": [["openEMS", "https://github.com/OpenEMS/openems"]], "color": "#B45309", "colorLight": "#F6EAE1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

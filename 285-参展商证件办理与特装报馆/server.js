@@ -2,7 +2,7 @@
 // Generated from PRD #285 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 285, "name": "参展商证件办理与特装报馆", "domain": "12", "pain": "展商提交搭建图纸、安全审核、施工证核发", "base": "QloApps", "arch": "booking", "features": ["展商提交搭建图纸", "安全审核", "施工证核发"], "oss": [["QloApps", "https://github.com/Qloapps/QloApps"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 285, "name": "参展商证件办理与特装报馆", "domain": "12", "pain": "展商提交搭建图纸、安全审核、施工证核发", "base": "Dify", "arch": "admin", "features": ["展商提交搭建图纸", "安全审核", "施工证核发"], "oss": [["Dify", "https://github.com/langgenius/dify"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

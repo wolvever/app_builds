@@ -2,7 +2,7 @@
 // Generated from PRD #438 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 438, "name": "安全漏洞赏金（SRC）内部响应台", "domain": "17", "pain": "白帽子提交漏洞、安全团队定级定损与发奖金", "base": "Appsmith", "arch": "admin", "features": ["白帽子提交漏洞", "安全团队定级定损与发奖金"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 438, "name": "安全漏洞赏金（SRC）内部响应台", "domain": "17", "pain": "白帽子提交漏洞、安全团队定级定损与发奖金", "base": "Casdoor", "arch": "admin", "features": ["白帽子提交漏洞", "安全团队定级定损与发奖金"], "oss": [["Casdoor", "https://github.com/casdoor/casdoor"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

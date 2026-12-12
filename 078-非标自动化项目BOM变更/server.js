@@ -2,7 +2,7 @@
 // Generated from PRD #78 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 78, "name": "非标自动化项目 BOM 变更", "domain": "04", "pain": "研发频繁改图、版本比对、采购齐套缺料预警", "base": "ERPNext", "arch": "admin", "features": ["研发频繁改图", "版本比对", "采购齐套缺料预警"], "oss": [["ERPNext", "https://github.com/frappe/erpnext"]], "color": "#334155", "colorLight": "#E7E8EB"};
+const INFO = {"no": 78, "name": "非标自动化项目 BOM 变更", "domain": "04", "pain": "研发频繁改图、版本比对、采购齐套缺料预警", "base": "qcadoo MES", "arch": "admin", "features": ["研发频繁改图", "版本比对", "采购齐套缺料预警"], "oss": [["qcadoo MES", "https://github.com/qcadoo/mes"]], "color": "#334155", "colorLight": "#E7E8EB"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

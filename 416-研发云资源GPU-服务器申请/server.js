@@ -2,7 +2,7 @@
 // Generated from PRD #416 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 416, "name": "研发云资源（GPU/服务器）申请", "domain": "17", "pain": "按项目组审批算力额度、闲置机器自动回收提醒", "base": "Appsmith", "arch": "admin", "features": ["按项目组审批算力额度", "闲置机器自动回收提醒"], "oss": [["Appsmith", "https://github.com/appsmithorg/appsmith"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 416, "name": "研发云资源（GPU/服务器）申请", "domain": "17", "pain": "按项目组审批算力额度、闲置机器自动回收提醒", "base": "Plane", "arch": "admin", "features": ["按项目组审批算力额度", "闲置机器自动回收提醒"], "oss": [["Plane", "https://github.com/makeplane/plane"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

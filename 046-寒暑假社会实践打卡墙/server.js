@@ -2,7 +2,7 @@
 // Generated from PRD #46 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 46, "name": "寒暑假社会实践打卡墙", "domain": "02", "pain": "图文打卡、地图点亮、优秀作品展示与点赞", "base": "Halo", "arch": "portal", "features": ["图文打卡", "地图点亮", "优秀作品展示与点赞"], "oss": [["Halo", "https://github.com/halo-dev/halo"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
+const INFO = {"no": 46, "name": "寒暑假社会实践打卡墙", "domain": "02", "pain": "图文打卡、地图点亮、优秀作品展示与点赞", "base": "GeoServer", "arch": "dashboard", "features": ["图文打卡", "地图点亮", "优秀作品展示与点赞"], "oss": [["GeoServer", "https://github.com/geoserver/geoserver"]], "color": "#0D9488", "colorLight": "#E2F2F1"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

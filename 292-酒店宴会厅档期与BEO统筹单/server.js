@@ -2,7 +2,7 @@
 // Generated from PRD #292 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 292, "name": "酒店宴会厅档期与 BEO 统筹单", "domain": "12", "pain": "婚宴/会议档期冲突检测、餐饮/工程/AV 协同单", "base": "OSEM", "arch": "booking", "features": ["婚宴/会议档期冲突检测", "餐饮/工程/AV 协同单"], "oss": [["OSEM", "https://github.com/openSUSE/osem"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
+const INFO = {"no": 292, "name": "酒店宴会厅档期与 BEO 统筹单", "domain": "12", "pain": "婚宴/会议档期冲突检测、餐饮/工程/AV 协同单", "base": "AFFiNE", "arch": "booking", "features": ["婚宴/会议档期冲突检测", "餐饮/工程/AV 协同单"], "oss": [["AFFiNE", "https://github.com/toeverything/AFFiNE"]], "color": "#C026D3", "colorLight": "#F7E5FA"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

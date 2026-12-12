@@ -2,7 +2,7 @@
 // Generated from PRD #179 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 179, "name": "供应链金融应收账款确权单", "domain": "07", "pain": "供应商上传发票/送货单、核心企业在线确权", "base": "Dolibarr", "arch": "admin", "features": ["供应商上传发票/送货单", "核心企业在线确权"], "oss": [["Dolibarr", "https://github.com/Dolibarr/dolibarr"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
+const INFO = {"no": 179, "name": "供应链金融应收账款确权单", "domain": "07", "pain": "供应商上传发票/送货单、核心企业在线确权", "base": "Bigcapital", "arch": "admin", "features": ["供应商上传发票/送货单", "核心企业在线确权"], "oss": [["Bigcapital", "https://github.com/bigcapitalhq/bigcapital"]], "color": "#0F766E", "colorLight": "#E2EFEE"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

@@ -2,7 +2,7 @@
 // Generated from PRD #415 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 415, "name": "SaaS 客户私有化部署台账", "domain": "17", "pain": "记录各客户版本号、License 到期日、专属补丁", "base": "ToolJet", "arch": "admin", "features": ["记录各客户版本号", "License 到期日", "专属补丁"], "oss": [["ToolJet", "https://github.com/ToolJet/ToolJet"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
+const INFO = {"no": 415, "name": "SaaS 客户私有化部署台账", "domain": "17", "pain": "记录各客户版本号、License 到期日、专属补丁", "base": "GitLab", "arch": "admin", "features": ["记录各客户版本号", "License 到期日", "专属补丁"], "oss": [["GitLab", "https://github.com/gitlabhq/gitlabhq"]], "color": "#4F46E5", "colorLight": "#EAE9FC"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

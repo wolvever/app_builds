@@ -2,7 +2,7 @@
 // Generated from PRD #376 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 376, "name": "电池回收/梯次利用检测台账", "domain": "15", "pain": "退役电池扫码建档、容量分选、去向合规追溯", "base": "go-admin", "arch": "admin", "features": ["退役电池扫码建档", "容量分选", "去向合规追溯"], "oss": [["go-admin", "https://github.com/go-admin-team/go-admin"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
+const INFO = {"no": 376, "name": "电池回收/梯次利用检测台账", "domain": "15", "pain": "退役电池扫码建档、容量分选、去向合规追溯", "base": "NocoBase", "arch": "admin", "features": ["退役电池扫码建档", "容量分选", "去向合规追溯"], "oss": [["NocoBase", "https://github.com/nocobase/nocobase"]], "color": "#0369A1", "colorLight": "#E1EDF4"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

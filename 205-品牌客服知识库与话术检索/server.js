@@ -2,7 +2,7 @@
 // Generated from PRD #205 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 205, "name": "品牌客服知识库与话术检索", "domain": "08", "pain": "新品参数/售后政策快速检索、AI 辅助生成回复", "base": "Medusa", "arch": "knowledge", "features": ["新品参数/售后政策快速检索", "AI 辅助生成回复"], "oss": [["Medusa", "https://github.com/medusajs/medusa"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 205, "name": "品牌客服知识库与话术检索", "domain": "08", "pain": "新品参数/售后政策快速检索、AI 辅助生成回复", "base": "FastGPT", "arch": "knowledge", "features": ["新品参数/售后政策快速检索", "AI 辅助生成回复"], "oss": [["FastGPT", "https://github.com/labring/FastGPT"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];

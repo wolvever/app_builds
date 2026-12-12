@@ -2,7 +2,7 @@
 // Generated from PRD #185 (app_templates). Zero-dependency Node server.
 const http = require('http');
 const querystring = require('querystring');
-const INFO = {"no": 185, "name": "达人寄样与带货 ROI 追踪", "domain": "08", "pain": "寄样申请、物流签收、排期提醒、产出复盘", "base": "Saleor", "arch": "admin", "features": ["寄样申请", "物流签收", "排期提醒", "产出复盘"], "oss": [["Saleor", "https://github.com/saleor/saleor"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
+const INFO = {"no": 185, "name": "达人寄样与带货 ROI 追踪", "domain": "08", "pain": "寄样申请、物流签收、排期提醒、产出复盘", "base": "Shopizer", "arch": "admin", "features": ["寄样申请", "物流签收", "排期提醒", "产出复盘"], "oss": [["Shopizer", "https://github.com/shopizer-ecommerce/shopizer"]], "color": "#DB2777", "colorLight": "#FBE5EF"};
 
 const PORT = process.env.PORT || 3000;
 const items = [];
