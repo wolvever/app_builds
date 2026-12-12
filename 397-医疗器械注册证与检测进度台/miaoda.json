@@ -5,6 +5,9 @@
   "deploy": {
     "startCommand": "node server.js",
     "healthcheckPath": "/healthz",
-    "healthcheckTimeout": 600
+    "healthcheckTimeout": 600,
+    "numReplicas": 2,
+    "cpu": "1000m",
+    "memory": "1Gi"
   }
 }
